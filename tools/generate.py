@@ -119,7 +119,7 @@ for n in sorted(codec_names):
  codecs.append(f'inline Value Codec<{n}>::write(Call& c,const {n}& out,Handle parent) {{')
  codecs+=nested_write(REC[n]['fields'],'out');codecs+=['return obj0;','}']
 codecs+=['}']
-(ROOT/'native/src/iminiaudio/codecs.generated.hpp').write_text('\n'.join(codecs)+'\n',encoding='utf-8')
+(ROOT/'native/src/iminiaudio/codecs.generated.hpp').write_text('\n'.join(codecs)+'\n',encoding='utf-8',newline='\n')
 
 OUT_NAMES={'pMajor','pMinor','pRevision','pVolume','pGainDB','pVolumeDB','pFormat','pChannels','pSampleRate','pCursor','pLength','pHeapSizeInBytes','pAngleInRadiansInner','pAngleInRadiansOuter','pOuterGain','pAngleInRadians','pRangeBeg','pRangeEnd','pLoopBeg','pLoopEnd','pBeg','pEnd','pResult','pTime','pCursorInFrames','pLengthInFrames','pRelativePos','pRelativeDir','pHeapSize','pFramesRead','pFramesWritten','pRangeBegInFrames','pRangeEndInFrames','pLoopBegInFrames','pLoopEndInFrames','pInputFrameCount','pOutputFrameCount','pFramesSeeked','pSecondsSeeked','pBackend','pSlot'}
 # Platform-specific or blocking synchronization calls need explicit platform/control adapters.
@@ -213,7 +213,7 @@ for n,f in sorted(FUN.items()):
   dispatch.append(f'if(name=="{n}") {{ if(c.args.size()!={len(params)}) throw BindingError("{n}: argument count mismatch");')
   dispatch+=lines+['}'];entries.append((n,params))
 dispatch+=['throw BindingError("API has no validated adapter in this build: "+std::string(name));','}','}']
-(ROOT/'native/src/iminiaudio/dispatch.generated.cpp').write_text('\n'.join(dispatch)+'\n',encoding='utf-8')
-(ROOT/'bindings/coverage.json').write_text(json.dumps({'schemaVersion':1,'publicFunctionCount':len(FUN),'functions':coverage},indent=2)+'\n',encoding='utf-8')
-(ROOT/'bindings/facade.json').write_text(json.dumps(dict(entries),indent=2)+'\n',encoding='utf-8')
+(ROOT/'native/src/iminiaudio/dispatch.generated.cpp').write_text('\n'.join(dispatch)+'\n',encoding='utf-8',newline='\n')
+(ROOT/'bindings/coverage.json').write_text(json.dumps({'schemaVersion':1,'publicFunctionCount':len(FUN),'functions':coverage},indent=2)+'\n',encoding='utf-8',newline='\n')
+(ROOT/'bindings/facade.json').write_text(json.dumps(dict(entries),indent=2)+'\n',encoding='utf-8',newline='\n')
 print('Generated',len(entries),'function adapters;',len(MANUAL),'manual;',sum(x['state']=='planned' for x in coverage),'remaining')

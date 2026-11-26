@@ -31,7 +31,7 @@ for name,fn in f.items():
     heapargs=args[:len(hparams)-1]
     lines+=['size_t required=0;',f'auto result={heap}('+','.join(heapargs+['&required'])+');',f'if(result!=MA_SUCCESS)return status(result,"object",0);if({heapvar}->bytes.size()<required)throw BindingError("Preallocated heap is too small");',f'if(required && reinterpret_cast<std::uintptr_t>({heapvar}->bytes.data())%16)throw BindingError("Preallocated heap is not aligned");',f'auto object=std::make_unique<{typ}>();result={name}('+','.join(args+['object.get()'])+');',f'Handle h=0;if(result==MA_SUCCESS) {{h=c.adopt<{typ}>(std::move(object),[]({typ}* p){{{uninit}(p'+(',nullptr' if len(up)==2 else '')+');});'+f'c.runtime.registry.inspect(h).capabilities={flags(typ)};}}', 'return status(result,"object",h);']
     code += [f'if(name=="{name}") {{']+lines+['}'];names.append(name);facade[name]=pnames
-(ROOT/'native/src/iminiaudio/preallocated.generated.inc').write_text('\n'.join(code)+'\n')
-(ROOT/'bindings/manual.json').write_text(json.dumps(sorted(set(names)),indent=2)+'\n')
-(ROOT/'bindings/extra-facade.json').write_text(json.dumps(facade,indent=2)+'\n')
+(ROOT/'native/src/iminiaudio/preallocated.generated.inc').write_text('\n'.join(code)+'\n',newline='\n')
+(ROOT/'bindings/manual.json').write_text(json.dumps(sorted(set(names)),indent=2)+'\n',newline='\n')
+(ROOT/'bindings/extra-facade.json').write_text(json.dumps(facade,indent=2)+'\n',newline='\n')
 print('Preallocated adapters',len(code))

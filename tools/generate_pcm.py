@@ -52,7 +52,7 @@ for n,f in sorted(functions.items()):
     out.append(f'if(name=="{n}") {{ if(c.args.size()!={len(params)}) throw BindingError("Argument count mismatch");')
     out+=body+['}'];facade[n]=params
     if n not in manual:manual.append(n)
-(ROOT/'native/src/iminiaudio/pcm.generated.inc').write_text('\n'.join(out)+'\n',encoding='utf-8')
-(ROOT/'bindings/manual.json').write_text(json.dumps(sorted(manual),indent=2)+'\n')
-(ROOT/'bindings/pcm-facade.json').write_text(json.dumps(facade,indent=2)+'\n')
+(ROOT/'native/src/iminiaudio/pcm.generated.inc').write_text('\n'.join(out)+'\n',encoding='utf-8',newline='\n')
+(ROOT/'bindings/manual.json').write_text(json.dumps(sorted(manual),indent=2)+'\n',newline='\n')
+(ROOT/'bindings/pcm-facade.json').write_text(json.dumps(facade,indent=2)+'\n',newline='\n')
 print('Checked PCM adapters:',len(facade))

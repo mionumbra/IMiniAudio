@@ -35,6 +35,6 @@ def main():
         text.append('function i'+name+'('+args+') { return(__ima_call("'+name+'", '+array+')); };')
         docs.append('- `i'+name+'('+', '.join(params)+')`')
     (ROOT/'project/scripts/IMiniAudio_API/IMiniAudio_API.gml').write_text('\n'.join(text)+'\n',encoding='utf-8',newline='\n')
-    (ROOT/'docs/generated/public-api.md').write_text('\n'.join(docs)+'\n',encoding='utf-8')
+    (ROOT/'docs/generated/public-api.md').write_text('\n'.join(docs)+'\n',encoding='utf-8',newline='\n')
     print('GML facade:',len(bindings),'upstream APIs')
 if __name__=='__main__':main()

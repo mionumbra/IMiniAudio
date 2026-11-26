@@ -53,5 +53,5 @@ for tag,prefix in enumerate(['ma_mutex','ma_event','ma_semaphore'],1):
    for i,p in enumerate(fn['parameters'][1:],1):params.append(p['name']);args.append(f'c.arg({i}).number<{p["type"]}>()')
    call=name+'('+','.join(args)+')';body.append(call+';return {};' if fn['return']=='void' else 'return '+call+';')
   code+=[f'if(name=="{name}"){{']+body+['}'];fac[name]=params;manual.append(name)
-code+=['handled=false;return {};','}','}'];(ROOT/'native/src/iminiaudio/control.generated.cpp').write_text('\n'.join(code)+'\n')
-(ROOT/'bindings/manual.json').write_text(json.dumps(sorted(set(manual)),indent=2)+'\n');(ROOT/'bindings/extra-facade.json').write_text(json.dumps(fac,indent=2)+'\n')
+code+=['handled=false;return {};','}','}'];(ROOT/'native/src/iminiaudio/control.generated.cpp').write_text('\n'.join(code)+'\n',newline='\n')
+(ROOT/'bindings/manual.json').write_text(json.dumps(sorted(set(manual)),indent=2)+'\n',newline='\n');(ROOT/'bindings/extra-facade.json').write_text(json.dumps(fac,indent=2)+'\n',newline='\n')

@@ -37,5 +37,5 @@ for name,f in m['functions'].items():
   lines.append('return Value::Object{'+','.join(fields)+'};')
  else:lines.append('return {};' if f['return']=='void' else 'return result;')
  code+=[f'if(name=="{name}") {{if(c.args.size()!={len(names)})throw BindingError("Argument count mismatch");']+lines+['}'];manual.append(name);facade[name]=names
-(ROOT/'native/src/iminiaudio/channels.generated.inc').write_text('\n'.join(code)+'\n')
-(ROOT/'bindings/manual.json').write_text(json.dumps(sorted(set(manual)),indent=2)+'\n');(ROOT/'bindings/extra-facade.json').write_text(json.dumps(facade,indent=2)+'\n')
+(ROOT/'native/src/iminiaudio/channels.generated.inc').write_text('\n'.join(code)+'\n',newline='\n')
+(ROOT/'bindings/manual.json').write_text(json.dumps(sorted(set(manual)),indent=2)+'\n',newline='\n');(ROOT/'bindings/extra-facade.json').write_text(json.dumps(facade,indent=2)+'\n',newline='\n')

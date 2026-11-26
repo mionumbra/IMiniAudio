@@ -33,7 +33,7 @@ def main():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(data)
         lock["sources"].append({"path": local, "url": base + remote, "sha256": digest})
-    (ROOT / "third_party/lock.json").write_text(json.dumps(lock, indent=2) + "\n", encoding="utf-8")
+    (ROOT / "third_party/lock.json").write_text(json.dumps(lock, indent=2) + "\n", encoding="utf-8",newline='\n')
     print("Pinned sources fetched and checksummed", flush=True)
 if __name__ == "__main__":
     main()

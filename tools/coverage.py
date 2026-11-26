@@ -19,6 +19,6 @@ def main():
     for kind in ('generated','manual'):text.append('| '+kind+' | '+str(sum(x['adapter']==kind for x in rows))+' |')
     text+=['','| Upstream | Adapter | Test source references |','|---|---|---|']
     for row in rows:text.append('| `'+row['upstream']+'` | '+str(row['adapter'])+' | '+', '.join(references[row['upstream']])+' |')
-    (ROOT/'docs/generated/coverage.md').write_text('\n'.join(text)+'\n')
+    (ROOT/'docs/generated/coverage.md').write_text('\n'.join(text)+'\n',newline='\n')
     print('Inventory',len(rows),'adapters; host references',sum('host source' in x for x in references.values()),'; Runner references',sum('Runner source' in x for x in references.values()))
 if __name__=='__main__':main()

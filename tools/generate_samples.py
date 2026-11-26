@@ -45,6 +45,6 @@ for name,f in sorted(func.items()):
    continue
   continue
  code += [f'if(name=="{name}") {{if(c.args.size()!={len(params)})throw BindingError("Argument count mismatch");']+lines+['}'];manual.append(name);facade[name]=params
-(ROOT/'native/src/iminiaudio/samples.generated.inc').write_text('\n'.join(code)+'\n')
-(ROOT/'bindings/manual.json').write_text(json.dumps(sorted(set(manual)),indent=2)+'\n');(ROOT/'bindings/extra-facade.json').write_text(json.dumps(facade,indent=2)+'\n')
+(ROOT/'native/src/iminiaudio/samples.generated.inc').write_text('\n'.join(code)+'\n',newline='\n')
+(ROOT/'bindings/manual.json').write_text(json.dumps(sorted(set(manual)),indent=2)+'\n',newline='\n');(ROOT/'bindings/extra-facade.json').write_text(json.dumps(facade,indent=2)+'\n',newline='\n')
 print('Sample helpers',sum(1 for x in code if x.startswith('if(name')))
