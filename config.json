@@ -1,0 +1,50 @@
+{
+  "$schema": "./extgen.schema.json",
+  "input": "./api.gmidl",
+  "root": "./",
+  "profile": "Full",
+  "gamemaker": {
+    "wrappers": {
+      "enabled": true,
+      "outputFile": "./project/scripts/IMiniAudio/IMiniAudio_API.gml"
+    },
+    "extension": {
+      "enabled": true,
+      "mode": "patch",
+      "outputFile": "./project/extensions/IMiniAudio/IMiniAudio.yy",
+      "extensionName": "IMiniAudio",
+      "extensionFileName": "IMiniAudio.ext",
+      "patchFrameworks": true
+    },
+    "injectors": {
+      "enabled": true,
+      "outputFolder": "./project/extensions/IMiniAudio/injectors"
+    }
+  },
+  "targets": {
+    "sourceFolder": "./native",
+    "sourceFile": "{0}_native",
+    "windows": {
+      "enabled": true,
+      "outputFolder": "./project/extensions/IMiniAudio"
+    }
+  },
+  "extras": {
+    "docs": {
+      "enabled": true,
+      "outputFile": "api.md",
+      "outputFolder": "./docs",
+      "overwrite": true
+    }
+  },
+  "build": {
+    "emitCmake": true,
+    "cmake": {
+      "cppStandard": 17,
+      "cppExtensions": false,
+      "strictWarnings": true,
+      "useThirdParty": true,
+      "emitPresets": true
+    }
+  }
+}

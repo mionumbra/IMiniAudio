@@ -1,0 +1,25 @@
+# Local tools, build and evidence output
+.artifacts/
+.cache/
+.worktrees/
+**/.gmcache/
+**/out/
+**/build/
+**/Build/
+**/__pycache__/
+*.pyc
+*.pdb
+*.ilk
+*.obj
+*.lib
+*.exp
+*.dll
+*.so
+*.apk
+*.aab
+*.zip
+CMakeUserPresets.json
+.env
+.env.*
+!.env.example
+**/.claude/settings.local.json
