@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"IMiniAudio_Internal",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"IMiniAudio_Internal",
+  "parent":{
+    "name":"IMiniAudio",
+    "path":"folders/Extensions/IMiniAudio.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,20 @@
+{
+  "miniaudioVersion": "0.11.26",
+  "sources": [
+    {
+      "path": "third_party/miniaudio/miniaudio.h",
+      "url": "https://raw.githubusercontent.com/mackron/miniaudio/0.11.26/miniaudio.h",
+      "sha256": "6b376c7fbb1352ba1e0e432ab66069b335ea9405e45cb6c30b97ef0f3c9c3e0e"
+    },
+    {
+      "path": "third_party/miniaudio/LICENSE",
+      "url": "https://raw.githubusercontent.com/mackron/miniaudio/0.11.26/LICENSE",
+      "sha256": "457f1b500e0adf6bc059edddfa78a2f62012e7c3bb43476c20e0bd23b25ba0eb"
+    },
+    {
+      "path": "third_party/stb_vorbis/stb_vorbis.c",
+      "url": "https://raw.githubusercontent.com/mackron/miniaudio/0.11.26/extras/stb_vorbis.c",
+      "sha256": "4c7cb2ff1f7011e9d67950446b7eb9ca044f2e464d76bfbb0b84dd2e23e65636"
+    }
+  ]
+}

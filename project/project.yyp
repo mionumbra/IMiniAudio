@@ -29,6 +29,7 @@
     {"id":{"name":"ExtensionCore_api","path":"scripts/ExtensionCore_api/ExtensionCore_api.yy",},},
     {"id":{"name":"ExtensionCore_exports","path":"scripts/ExtensionCore_exports/ExtensionCore_exports.yy",},},
     {"id":{"name":"IMiniAudio_API","path":"scripts/IMiniAudio_API/IMiniAudio_API.yy",},},
+    {"id":{"name":"IMiniAudio_Internal","path":"scripts/IMiniAudio_Internal/IMiniAudio_Internal.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",

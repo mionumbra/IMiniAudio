@@ -1,0 +1,970 @@
+{
+  "ma_node_attach_output_bus": [
+    "node",
+    "outputBusIndex",
+    "otherNode",
+    "otherNodeInputBusIndex"
+  ],
+  "ma_node_detach_output_bus": [
+    "node",
+    "outputBusIndex"
+  ],
+  "ma_node_detach_all_output_buses": [
+    "node"
+  ],
+  "ma_data_source_set_next": [
+    "dataSource",
+    "nextDataSource"
+  ],
+  "ma_data_source_set_current": [
+    "dataSource",
+    "currentDataSource"
+  ],
+  "ma_context_init": [
+    "backends",
+    "config"
+  ],
+  "ma_device_init": [
+    "context",
+    "config",
+    "playbackQueue",
+    "captureQueue"
+  ],
+  "ma_sound_set_end_callback": [
+    "sound",
+    "token"
+  ],
+  "ma_context_get_devices": [
+    "context",
+    "offset",
+    "limit"
+  ],
+  "ma_get_enabled_backends": [],
+  "ma_data_source_read_pcm_frames": [
+    "dataSource",
+    "framesOut",
+    "frameCount"
+  ],
+  "ma_node_graph_read_pcm_frames": [
+    "nodeGraph",
+    "framesOut",
+    "frameCount"
+  ],
+  "ma_data_source_get_data_format": [
+    "object"
+  ],
+  "ma_decoder_get_data_format": [
+    "object"
+  ],
+  "ma_resource_manager_data_buffer_get_data_format": [
+    "object"
+  ],
+  "ma_resource_manager_data_source_get_data_format": [
+    "object"
+  ],
+  "ma_resource_manager_data_stream_get_data_format": [
+    "object"
+  ],
+  "ma_sound_get_data_format": [
+    "object"
+  ],
+  "ma_biquad_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_bpf2_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_bpf_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_channel_converter_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_data_converter_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_engine_node_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_gainer_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_hishelf2_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_hpf1_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_hpf2_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_hpf_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_job_queue_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_linear_resampler_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_loshelf2_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_lpf1_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_lpf2_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_lpf_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_node_init_preallocated": [
+    "nodegraph",
+    "config",
+    "heap"
+  ],
+  "ma_noise_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_notch2_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_peak2_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_resampler_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_slot_allocator_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_spatializer_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_spatializer_listener_init_preallocated": [
+    "config",
+    "heap"
+  ],
+  "ma_malloc": [
+    "bytes"
+  ],
+  "ma_calloc": [
+    "count",
+    "bytesEach"
+  ],
+  "ma_aligned_malloc": [
+    "bytes",
+    "alignment"
+  ],
+  "ma_free": [
+    "memory"
+  ],
+  "ma_aligned_free": [
+    "memory"
+  ],
+  "ma_realloc": [
+    "memory",
+    "bytes"
+  ],
+  "ma_apply_volume_factor_f32": [
+    "samples",
+    "sampleCount",
+    "factor"
+  ],
+  "ma_apply_volume_factor_pcm_frames": [
+    "frames",
+    "frameCount",
+    "format",
+    "channels",
+    "factor"
+  ],
+  "ma_apply_volume_factor_pcm_frames_f32": [
+    "frames",
+    "frameCount",
+    "channels",
+    "factor"
+  ],
+  "ma_apply_volume_factor_pcm_frames_s16": [
+    "frames",
+    "frameCount",
+    "channels",
+    "factor"
+  ],
+  "ma_apply_volume_factor_pcm_frames_s24": [
+    "frames",
+    "frameCount",
+    "channels",
+    "factor"
+  ],
+  "ma_apply_volume_factor_pcm_frames_s32": [
+    "frames",
+    "frameCount",
+    "channels",
+    "factor"
+  ],
+  "ma_apply_volume_factor_pcm_frames_u8": [
+    "frames",
+    "frameCount",
+    "channels",
+    "factor"
+  ],
+  "ma_apply_volume_factor_s16": [
+    "samples",
+    "sampleCount",
+    "factor"
+  ],
+  "ma_apply_volume_factor_s24": [
+    "samples",
+    "sampleCount",
+    "factor"
+  ],
+  "ma_apply_volume_factor_s32": [
+    "samples",
+    "sampleCount",
+    "factor"
+  ],
+  "ma_apply_volume_factor_u8": [
+    "samples",
+    "sampleCount",
+    "factor"
+  ],
+  "ma_blend_f32": [
+    "out",
+    "inA",
+    "inB",
+    "factor",
+    "channels"
+  ],
+  "ma_clip_pcm_frames": [
+    "dst",
+    "src",
+    "frameCount",
+    "format",
+    "channels"
+  ],
+  "ma_clip_samples_f32": [
+    "dst",
+    "src",
+    "count"
+  ],
+  "ma_clip_samples_s16": [
+    "dst",
+    "src",
+    "count"
+  ],
+  "ma_clip_samples_s24": [
+    "dst",
+    "src",
+    "count"
+  ],
+  "ma_clip_samples_s32": [
+    "dst",
+    "src",
+    "count"
+  ],
+  "ma_clip_samples_u8": [
+    "dst",
+    "src",
+    "count"
+  ],
+  "ma_convert_pcm_frames_format": [
+    "out",
+    "formatOut",
+    "in",
+    "formatIn",
+    "frameCount",
+    "channels",
+    "ditherMode"
+  ],
+  "ma_copy_and_apply_volume_and_clip_pcm_frames": [
+    "dst",
+    "src",
+    "frameCount",
+    "format",
+    "channels",
+    "volume"
+  ],
+  "ma_copy_and_apply_volume_and_clip_samples_f32": [
+    "dst",
+    "src",
+    "count",
+    "volume"
+  ],
+  "ma_copy_and_apply_volume_and_clip_samples_s16": [
+    "dst",
+    "src",
+    "count",
+    "volume"
+  ],
+  "ma_copy_and_apply_volume_and_clip_samples_s24": [
+    "dst",
+    "src",
+    "count",
+    "volume"
+  ],
+  "ma_copy_and_apply_volume_and_clip_samples_s32": [
+    "dst",
+    "src",
+    "count",
+    "volume"
+  ],
+  "ma_copy_and_apply_volume_and_clip_samples_u8": [
+    "dst",
+    "src",
+    "count",
+    "volume"
+  ],
+  "ma_copy_and_apply_volume_factor_f32": [
+    "samplesOut",
+    "samplesIn",
+    "sampleCount",
+    "factor"
+  ],
+  "ma_copy_and_apply_volume_factor_pcm_frames": [
+    "framesOut",
+    "framesIn",
+    "frameCount",
+    "format",
+    "channels",
+    "factor"
+  ],
+  "ma_copy_and_apply_volume_factor_pcm_frames_f32": [
+    "framesOut",
+    "framesIn",
+    "frameCount",
+    "channels",
+    "factor"
+  ],
+  "ma_copy_and_apply_volume_factor_pcm_frames_s16": [
+    "framesOut",
+    "framesIn",
+    "frameCount",
+    "channels",
+    "factor"
+  ],
+  "ma_copy_and_apply_volume_factor_pcm_frames_s24": [
+    "framesOut",
+    "framesIn",
+    "frameCount",
+    "channels",
+    "factor"
+  ],
+  "ma_copy_and_apply_volume_factor_pcm_frames_s32": [
+    "framesOut",
+    "framesIn",
+    "frameCount",
+    "channels",
+    "factor"
+  ],
+  "ma_copy_and_apply_volume_factor_pcm_frames_u8": [
+    "framesOut",
+    "framesIn",
+    "frameCount",
+    "channels",
+    "factor"
+  ],
+  "ma_copy_and_apply_volume_factor_per_channel_f32": [
+    "framesOut",
+    "framesIn",
+    "frameCount",
+    "channels",
+    "channelGains"
+  ],
+  "ma_copy_and_apply_volume_factor_s16": [
+    "samplesOut",
+    "samplesIn",
+    "sampleCount",
+    "factor"
+  ],
+  "ma_copy_and_apply_volume_factor_s24": [
+    "samplesOut",
+    "samplesIn",
+    "sampleCount",
+    "factor"
+  ],
+  "ma_copy_and_apply_volume_factor_s32": [
+    "samplesOut",
+    "samplesIn",
+    "sampleCount",
+    "factor"
+  ],
+  "ma_copy_and_apply_volume_factor_u8": [
+    "samplesOut",
+    "samplesIn",
+    "sampleCount",
+    "factor"
+  ],
+  "ma_deinterleave_pcm_frames": [
+    "format",
+    "channels",
+    "frameCount",
+    "interleavedPCMFrames",
+    "ppDeinterleavedPCMFrames"
+  ],
+  "ma_interleave_pcm_frames": [
+    "format",
+    "channels",
+    "frameCount",
+    "ppDeinterleavedPCMFrames",
+    "interleavedPCMFrames"
+  ],
+  "ma_mix_pcm_frames_f32": [
+    "dst",
+    "src",
+    "frameCount",
+    "channels",
+    "volume"
+  ],
+  "ma_convert_frames": [
+    "out",
+    "frameCountOut",
+    "formatOut",
+    "channelsOut",
+    "sampleRateOut",
+    "in",
+    "frameCountIn",
+    "formatIn",
+    "channelsIn",
+    "sampleRateIn"
+  ],
+  "ma_convert_frames_ex": [
+    "out",
+    "frameCountOut",
+    "in",
+    "frameCountIn",
+    "config"
+  ],
+  "ma_channel_map_contains_channel_position": [
+    "channels",
+    "channelMap",
+    "channelPosition"
+  ],
+  "ma_channel_map_copy": [
+    "in",
+    "channels"
+  ],
+  "ma_channel_map_copy_or_default": [
+    "in",
+    "channels"
+  ],
+  "ma_channel_map_find_channel_position": [
+    "channels",
+    "channelMap",
+    "channelPosition"
+  ],
+  "ma_channel_map_get_channel": [
+    "channelMap",
+    "channelCount",
+    "channelIndex"
+  ],
+  "ma_channel_map_init_blank": [
+    "channels"
+  ],
+  "ma_channel_map_init_standard": [
+    "standardChannelMap",
+    "channels"
+  ],
+  "ma_channel_map_is_blank": [
+    "channelMap",
+    "channels"
+  ],
+  "ma_channel_map_is_equal": [
+    "channelMapA",
+    "channelMapB",
+    "channels"
+  ],
+  "ma_channel_map_is_valid": [
+    "channelMap",
+    "channels"
+  ],
+  "ma_channel_map_to_string": [
+    "channelMap",
+    "channels"
+  ],
+  "ma_default_vfs_init": [],
+  "ma_vfs_open": [
+    "vfs",
+    "filePath",
+    "mode"
+  ],
+  "ma_vfs_open_w": [
+    "vfs",
+    "filePath",
+    "mode"
+  ],
+  "ma_vfs_close": [
+    "vfs",
+    "file"
+  ],
+  "ma_vfs_read": [
+    "vfs",
+    "file",
+    "output",
+    "bytes"
+  ],
+  "ma_vfs_write": [
+    "vfs",
+    "file",
+    "input",
+    "bytes"
+  ],
+  "ma_vfs_seek": [
+    "vfs",
+    "file",
+    "offset",
+    "origin"
+  ],
+  "ma_vfs_tell": [
+    "vfs",
+    "file"
+  ],
+  "ma_vfs_info": [
+    "vfs",
+    "file"
+  ],
+  "ma_vfs_open_and_read_file": [
+    "vfs",
+    "filePath"
+  ],
+  "ma_decode_file": [
+    "filePath",
+    "config"
+  ],
+  "ma_decode_memory": [
+    "data",
+    "dataSize",
+    "config"
+  ],
+  "ma_decode_from_vfs": [
+    "vfs",
+    "filePath",
+    "config"
+  ],
+  "ma_audio_buffer_config_init": [
+    "format",
+    "channels",
+    "sizeInFrames",
+    "data"
+  ],
+  "ma_audio_buffer_alloc_and_init": [
+    "config"
+  ],
+  "ma_audio_buffer_uninit_and_free": [
+    "audioBuffer"
+  ],
+  "ma_audio_buffer_ref_init": [
+    "format",
+    "channels",
+    "data",
+    "sizeInFrames"
+  ],
+  "ma_audio_buffer_ref_set_data": [
+    "audioBufferRef",
+    "data",
+    "sizeInFrames"
+  ],
+  "ma_data_source_init": [
+    "config"
+  ],
+  "ma_node_init": [
+    "nodeGraph",
+    "config"
+  ],
+  "ma_data_source_uninit": [
+    "dataSource"
+  ],
+  "ma_node_uninit": [
+    "node"
+  ],
+  "ma_channel_converter_config_init": [
+    "format",
+    "channelsIn",
+    "channelMapIn",
+    "channelsOut",
+    "channelMapOut",
+    "mixingMode"
+  ],
+  "ma_log_callback_init": [
+    "callback",
+    "userData"
+  ],
+  "ma_data_source_node_config_init": [
+    "dataSource"
+  ],
+  "ma_gainer_set_gains": [
+    "gainer",
+    "gains"
+  ],
+  "ma_spatializer_process_pcm_frames": [
+    "spatializer",
+    "listener",
+    "framesOut",
+    "framesIn",
+    "frameCount"
+  ],
+  "ma_rb_acquire_read": [
+    "ringBuffer",
+    "count"
+  ],
+  "ma_rb_acquire_write": [
+    "ringBuffer",
+    "count"
+  ],
+  "ma_rb_available_read": [
+    "ringBuffer"
+  ],
+  "ma_rb_available_write": [
+    "ringBuffer"
+  ],
+  "ma_rb_commit_read": [
+    "ringBuffer",
+    "count"
+  ],
+  "ma_rb_commit_write": [
+    "ringBuffer",
+    "count"
+  ],
+  "ma_rb_get_subbuffer_offset": [
+    "ringBuffer",
+    "subbufferIndex"
+  ],
+  "ma_rb_get_subbuffer_size": [
+    "ringBuffer"
+  ],
+  "ma_rb_get_subbuffer_stride": [
+    "ringBuffer"
+  ],
+  "ma_rb_init": [
+    "capacity",
+    "memory"
+  ],
+  "ma_rb_init_ex": [
+    "subbufferSize",
+    "subbufferCount",
+    "subbufferStride",
+    "memory"
+  ],
+  "ma_rb_pointer_distance": [
+    "ringBuffer"
+  ],
+  "ma_rb_reset": [
+    "ringBuffer"
+  ],
+  "ma_rb_seek_read": [
+    "ringBuffer",
+    "offsetInBytes"
+  ],
+  "ma_rb_seek_write": [
+    "ringBuffer",
+    "offsetInBytes"
+  ],
+  "ma_rb_uninit": [
+    "ringBuffer"
+  ],
+  "ma_pcm_rb_acquire_read": [
+    "ringBuffer",
+    "count"
+  ],
+  "ma_pcm_rb_acquire_write": [
+    "ringBuffer",
+    "count"
+  ],
+  "ma_pcm_rb_available_read": [
+    "ringBuffer"
+  ],
+  "ma_pcm_rb_available_write": [
+    "ringBuffer"
+  ],
+  "ma_pcm_rb_commit_read": [
+    "ringBuffer",
+    "count"
+  ],
+  "ma_pcm_rb_commit_write": [
+    "ringBuffer",
+    "count"
+  ],
+  "ma_pcm_rb_get_channels": [
+    "ringBuffer"
+  ],
+  "ma_pcm_rb_get_format": [
+    "ringBuffer"
+  ],
+  "ma_pcm_rb_get_sample_rate": [
+    "ringBuffer"
+  ],
+  "ma_pcm_rb_get_subbuffer_offset": [
+    "ringBuffer",
+    "subbufferIndex"
+  ],
+  "ma_pcm_rb_get_subbuffer_size": [
+    "ringBuffer"
+  ],
+  "ma_pcm_rb_get_subbuffer_stride": [
+    "ringBuffer"
+  ],
+  "ma_pcm_rb_init": [
+    "format",
+    "channels",
+    "capacity",
+    "memory"
+  ],
+  "ma_pcm_rb_init_ex": [
+    "format",
+    "channels",
+    "subbufferSize",
+    "subbufferCount",
+    "subbufferStride",
+    "memory"
+  ],
+  "ma_pcm_rb_pointer_distance": [
+    "ringBuffer"
+  ],
+  "ma_pcm_rb_reset": [
+    "ringBuffer"
+  ],
+  "ma_pcm_rb_seek_read": [
+    "ringBuffer",
+    "offsetInFrames"
+  ],
+  "ma_pcm_rb_seek_write": [
+    "ringBuffer",
+    "offsetInFrames"
+  ],
+  "ma_pcm_rb_set_sample_rate": [
+    "ringBuffer",
+    "sampleRate"
+  ],
+  "ma_pcm_rb_uninit": [
+    "ringBuffer"
+  ],
+  "ma_mutex_init": [],
+  "ma_mutex_lock": [
+    "object"
+  ],
+  "ma_mutex_uninit": [
+    "object"
+  ],
+  "ma_mutex_unlock": [
+    "object"
+  ],
+  "ma_event_init": [],
+  "ma_event_signal": [
+    "object"
+  ],
+  "ma_event_uninit": [
+    "object"
+  ],
+  "ma_event_wait": [
+    "object"
+  ],
+  "ma_semaphore_init": [
+    "initialValue"
+  ],
+  "ma_semaphore_release": [
+    "object"
+  ],
+  "ma_semaphore_uninit": [
+    "object"
+  ],
+  "ma_semaphore_wait": [
+    "object"
+  ],
+  "ma_async_notification_poll_init": [],
+  "ma_async_notification_signal": [
+    "notification"
+  ],
+  "ma_spinlock_lock": [
+    "spinlock"
+  ],
+  "ma_spinlock_lock_noyield": [
+    "spinlock"
+  ],
+  "ma_spinlock_unlock": [
+    "spinlock"
+  ],
+  "ma_data_source_get_next_callback": [
+    "dataSource"
+  ],
+  "ma_device_init_ex": [
+    "backends",
+    "contextConfig",
+    "config"
+  ],
+  "ma_device_get_name": [
+    "device",
+    "type"
+  ],
+  "ma_device_get_info": [
+    "device",
+    "type"
+  ],
+  "ma_device_handle_backend_data_callback": [
+    "device",
+    "output",
+    "input",
+    "frameCount"
+  ],
+  "ma_job_init": [
+    "code"
+  ],
+  "ma_job_queue_next": [
+    "queue"
+  ],
+  "ma_audio_buffer_map": [
+    "audioBuffer",
+    "frameCount"
+  ],
+  "ma_audio_buffer_ref_map": [
+    "audioBufferRef",
+    "frameCount"
+  ],
+  "ma_audio_buffer_unmap": [
+    "audioBuffer",
+    "frameCount"
+  ],
+  "ma_audio_buffer_ref_unmap": [
+    "audioBufferRef",
+    "frameCount"
+  ],
+  "ma_offset_pcm_frames_ptr": [
+    "memory",
+    "offsetInFrames",
+    "format",
+    "channels"
+  ],
+  "ma_offset_pcm_frames_const_ptr": [
+    "memory",
+    "offsetInFrames",
+    "format",
+    "channels"
+  ],
+  "ma_rb_get_subbuffer_ptr": [
+    "ringBuffer",
+    "subbufferIndex",
+    "memory"
+  ],
+  "ma_pcm_rb_get_subbuffer_ptr": [
+    "ringBuffer",
+    "subbufferIndex",
+    "memory"
+  ],
+  "ma_spatializer_listener_get_channel_map": [
+    "listener"
+  ],
+  "ma_paged_audio_buffer_data_allocate_page": [
+    "data",
+    "pageSizeInFrames",
+    "initialData"
+  ],
+  "ma_paged_audio_buffer_data_allocate_and_append_page": [
+    "data",
+    "pageSizeInFrames",
+    "initialData"
+  ],
+  "ma_paged_audio_buffer_data_append_page": [
+    "data",
+    "page"
+  ],
+  "ma_paged_audio_buffer_data_free_page": [
+    "data",
+    "page"
+  ],
+  "ma_channel_converter_get_input_channel_map": [
+    "converter"
+  ],
+  "ma_channel_converter_get_output_channel_map": [
+    "converter"
+  ],
+  "ma_data_converter_get_input_channel_map": [
+    "converter"
+  ],
+  "ma_data_converter_get_output_channel_map": [
+    "converter"
+  ],
+  "ma_resource_manager_register_encoded_data": [
+    "resourceManager",
+    "name",
+    "data",
+    "sizeInBytes"
+  ],
+  "ma_resource_manager_register_decoded_data": [
+    "resourceManager",
+    "name",
+    "data",
+    "frameCount",
+    "format",
+    "channels",
+    "sampleRate"
+  ],
+  "ma_resource_manager_register_encoded_data_w": [
+    "resourceManager",
+    "name",
+    "data",
+    "sizeInBytes"
+  ],
+  "ma_resource_manager_register_decoded_data_w": [
+    "resourceManager",
+    "name",
+    "data",
+    "frameCount",
+    "format",
+    "channels",
+    "sampleRate"
+  ],
+  "ma_log_postf": [
+    "log",
+    "level",
+    "format",
+    "values"
+  ],
+  "ma_log_postv": [
+    "log",
+    "level",
+    "format",
+    "nativeVaListProvider"
+  ],
+  "ma_device_start": [
+    "device"
+  ],
+  "ma_device_stop": [
+    "device"
+  ],
+  "ma_engine_start": [
+    "engine"
+  ],
+  "ma_engine_stop": [
+    "engine"
+  ],
+  "ma_device_set_master_volume": [
+    "device",
+    "volume"
+  ],
+  "ma_device_set_master_volume_db": [
+    "device",
+    "gainDB"
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "ma_audio_buffer_read_pcm_frames": [
+    "source",
+    "framesOut",
+    "frameCount",
+    "loop"
+  ],
+  "ma_audio_buffer_ref_read_pcm_frames": [
+    "source",
+    "framesOut",
+    "frameCount",
+    "loop"
+  ],
+  "ma_biquad_process_pcm_frames": [
+    "processor",
+    "framesOut",
+    "framesIn",
+    "frameCount"
+  ],
+  "ma_bpf2_process_pcm_frames": [
+    "processor",
+    "framesOut",
+    "framesIn",
+    "frameCount"
+  ],
+  "ma_bpf_process_pcm_frames": [
+    "processor",
+    "framesOut",
+    "framesIn",
+    "frameCount"
+  ],
+  "ma_channel_converter_process_pcm_frames": [
+    "processor",
+    "framesOut",
+    "framesIn",
+    "frameCount"
+  ],
+  "ma_copy_pcm_frames": [
+    "destination",
+    "source",
+    "frameCount",
+    "format",
+    "channels"
+  ],
+  "ma_data_converter_process_pcm_frames": [
+    "converter",
+    "framesIn",
+    "frameCountIn",
+    "framesOut",
+    "frameCountOut"
+  ],
+  "ma_delay_process_pcm_frames": [
+    "processor",
+    "framesOut",
+    "framesIn",
+    "frameCount"
+  ],
+  "ma_fader_process_pcm_frames": [
+    "processor",
+    "framesOut",
+    "framesIn",
+    "frameCount"
+  ],
+  "ma_gainer_process_pcm_frames": [
+    "processor",
+    "framesOut",
+    "framesIn",
+    "frameCount"
+  ],
+  "ma_hishelf2_process_pcm_frames": [
+    "processor",
+    "framesOut",
+    "framesIn",
+    "frameCount"
+  ],
+  "ma_hpf1_process_pcm_frames": [
+    "processor",
+    "framesOut",
+    "framesIn",
+    "frameCount"
+  ],
+  "ma_hpf2_process_pcm_frames": [
+    "processor",
+    "framesOut",
+    "framesIn",
+    "frameCount"
+  ],
+  "ma_hpf_process_pcm_frames": [
+    "processor",
+    "framesOut",
+    "framesIn",
+    "frameCount"
+  ],
+  "ma_linear_resampler_process_pcm_frames": [
+    "converter",
+    "framesIn",
+    "frameCountIn",
+    "framesOut",
+    "frameCountOut"
+  ],
+  "ma_loshelf2_process_pcm_frames": [
+    "processor",
+    "framesOut",
+    "framesIn",
+    "frameCount"
+  ],
+  "ma_lpf1_process_pcm_frames": [
+    "processor",
+    "framesOut",
+    "framesIn",
+    "frameCount"
+  ],
+  "ma_lpf2_process_pcm_frames": [
+    "processor",
+    "framesOut",
+    "framesIn",
+    "frameCount"
+  ],
+  "ma_lpf_process_pcm_frames": [
+    "processor",
+    "framesOut",
+    "framesIn",
+    "frameCount"
+  ],
+  "ma_notch2_process_pcm_frames": [
+    "processor",
+    "framesOut",
+    "framesIn",
+    "frameCount"
+  ],
+  "ma_paged_audio_buffer_read_pcm_frames": [
+    "source",
+    "framesOut",
+    "frameCount"
+  ],
+  "ma_panner_process_pcm_frames": [
+    "processor",
+    "framesOut",
+    "framesIn",
+    "frameCount"
+  ],
+  "ma_pcm_convert": [
+    "out",
+    "formatOut",
+    "input",
+    "formatIn",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_pcm_f32_to_s16": [
+    "out",
+    "input",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_pcm_f32_to_s24": [
+    "out",
+    "input",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_pcm_f32_to_s32": [
+    "out",
+    "input",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_pcm_f32_to_u8": [
+    "out",
+    "input",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_pcm_s16_to_f32": [
+    "out",
+    "input",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_pcm_s16_to_s24": [
+    "out",
+    "input",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_pcm_s16_to_s32": [
+    "out",
+    "input",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_pcm_s16_to_u8": [
+    "out",
+    "input",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_pcm_s24_to_f32": [
+    "out",
+    "input",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_pcm_s24_to_s16": [
+    "out",
+    "input",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_pcm_s24_to_s32": [
+    "out",
+    "input",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_pcm_s24_to_u8": [
+    "out",
+    "input",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_pcm_s32_to_f32": [
+    "out",
+    "input",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_pcm_s32_to_s16": [
+    "out",
+    "input",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_pcm_s32_to_s24": [
+    "out",
+    "input",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_pcm_s32_to_u8": [
+    "out",
+    "input",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_pcm_u8_to_f32": [
+    "out",
+    "input",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_pcm_u8_to_s16": [
+    "out",
+    "input",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_pcm_u8_to_s24": [
+    "out",
+    "input",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_pcm_u8_to_s32": [
+    "out",
+    "input",
+    "sampleCount",
+    "ditherMode"
+  ],
+  "ma_peak2_process_pcm_frames": [
+    "processor",
+    "framesOut",
+    "framesIn",
+    "frameCount"
+  ],
+  "ma_pulsewave_read_pcm_frames": [
+    "source",
+    "framesOut",
+    "frameCount"
+  ],
+  "ma_resampler_process_pcm_frames": [
+    "converter",
+    "framesIn",
+    "frameCountIn",
+    "framesOut",
+    "frameCountOut"
+  ],
+  "ma_resource_manager_data_buffer_read_pcm_frames": [
+    "source",
+    "framesOut",
+    "frameCount"
+  ],
+  "ma_resource_manager_data_source_read_pcm_frames": [
+    "source",
+    "framesOut",
+    "frameCount"
+  ],
+  "ma_resource_manager_data_stream_read_pcm_frames": [
+    "source",
+    "framesOut",
+    "frameCount"
+  ],
+  "ma_silence_pcm_frames": [
+    "output",
+    "frameCount",
+    "format",
+    "channels"
+  ]
+}

@@ -1,0 +1,6523 @@
+{
+  "schemaVersion": 1,
+  "publicFunctionCount": 931,
+  "functions": [
+    {
+      "upstream": "ma_aligned_free",
+      "gml": "ima_aligned_free",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_aligned_malloc",
+      "gml": "ima_aligned_malloc",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_apply_volume_factor_f32",
+      "gml": "ima_apply_volume_factor_f32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_apply_volume_factor_pcm_frames",
+      "gml": "ima_apply_volume_factor_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_apply_volume_factor_pcm_frames_f32",
+      "gml": "ima_apply_volume_factor_pcm_frames_f32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_apply_volume_factor_pcm_frames_s16",
+      "gml": "ima_apply_volume_factor_pcm_frames_s16",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_apply_volume_factor_pcm_frames_s24",
+      "gml": "ima_apply_volume_factor_pcm_frames_s24",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_apply_volume_factor_pcm_frames_s32",
+      "gml": "ima_apply_volume_factor_pcm_frames_s32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_apply_volume_factor_pcm_frames_u8",
+      "gml": "ima_apply_volume_factor_pcm_frames_u8",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_apply_volume_factor_s16",
+      "gml": "ima_apply_volume_factor_s16",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_apply_volume_factor_s24",
+      "gml": "ima_apply_volume_factor_s24",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_apply_volume_factor_s32",
+      "gml": "ima_apply_volume_factor_s32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_apply_volume_factor_u8",
+      "gml": "ima_apply_volume_factor_u8",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_async_notification_event_init",
+      "gml": "ima_async_notification_event_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_async_notification_event_signal",
+      "gml": "ima_async_notification_event_signal",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_async_notification_event_uninit",
+      "gml": "ima_async_notification_event_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_async_notification_event_wait",
+      "gml": "ima_async_notification_event_wait",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_async_notification_poll_init",
+      "gml": "ima_async_notification_poll_init",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_async_notification_poll_is_signalled",
+      "gml": "ima_async_notification_poll_is_signalled",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_async_notification_signal",
+      "gml": "ima_async_notification_signal",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_alloc_and_init",
+      "gml": "ima_audio_buffer_alloc_and_init",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_at_end",
+      "gml": "ima_audio_buffer_at_end",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_config_init",
+      "gml": "ima_audio_buffer_config_init",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_get_available_frames",
+      "gml": "ima_audio_buffer_get_available_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_get_cursor_in_pcm_frames",
+      "gml": "ima_audio_buffer_get_cursor_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_get_length_in_pcm_frames",
+      "gml": "ima_audio_buffer_get_length_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_init",
+      "gml": "ima_audio_buffer_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_init_copy",
+      "gml": "ima_audio_buffer_init_copy",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_map",
+      "gml": "ima_audio_buffer_map",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_read_pcm_frames",
+      "gml": "ima_audio_buffer_read_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_ref_at_end",
+      "gml": "ima_audio_buffer_ref_at_end",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_ref_get_available_frames",
+      "gml": "ima_audio_buffer_ref_get_available_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_ref_get_cursor_in_pcm_frames",
+      "gml": "ima_audio_buffer_ref_get_cursor_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_ref_get_length_in_pcm_frames",
+      "gml": "ima_audio_buffer_ref_get_length_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_ref_init",
+      "gml": "ima_audio_buffer_ref_init",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_ref_map",
+      "gml": "ima_audio_buffer_ref_map",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_ref_read_pcm_frames",
+      "gml": "ima_audio_buffer_ref_read_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_ref_seek_to_pcm_frame",
+      "gml": "ima_audio_buffer_ref_seek_to_pcm_frame",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_ref_set_data",
+      "gml": "ima_audio_buffer_ref_set_data",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_ref_uninit",
+      "gml": "ima_audio_buffer_ref_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_ref_unmap",
+      "gml": "ima_audio_buffer_ref_unmap",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_seek_to_pcm_frame",
+      "gml": "ima_audio_buffer_seek_to_pcm_frame",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_uninit",
+      "gml": "ima_audio_buffer_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_uninit_and_free",
+      "gml": "ima_audio_buffer_uninit_and_free",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_audio_buffer_unmap",
+      "gml": "ima_audio_buffer_unmap",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_biquad_clear_cache",
+      "gml": "ima_biquad_clear_cache",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_biquad_config_init",
+      "gml": "ima_biquad_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_biquad_get_heap_size",
+      "gml": "ima_biquad_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_biquad_get_latency",
+      "gml": "ima_biquad_get_latency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_biquad_init",
+      "gml": "ima_biquad_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_biquad_init_preallocated",
+      "gml": "ima_biquad_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_biquad_node_config_init",
+      "gml": "ima_biquad_node_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_biquad_node_init",
+      "gml": "ima_biquad_node_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_biquad_node_reinit",
+      "gml": "ima_biquad_node_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_biquad_node_uninit",
+      "gml": "ima_biquad_node_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_biquad_process_pcm_frames",
+      "gml": "ima_biquad_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_biquad_reinit",
+      "gml": "ima_biquad_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_biquad_uninit",
+      "gml": "ima_biquad_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_blend_f32",
+      "gml": "ima_blend_f32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_bpf2_config_init",
+      "gml": "ima_bpf2_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_bpf2_get_heap_size",
+      "gml": "ima_bpf2_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_bpf2_get_latency",
+      "gml": "ima_bpf2_get_latency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_bpf2_init",
+      "gml": "ima_bpf2_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_bpf2_init_preallocated",
+      "gml": "ima_bpf2_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_bpf2_process_pcm_frames",
+      "gml": "ima_bpf2_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_bpf2_reinit",
+      "gml": "ima_bpf2_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_bpf2_uninit",
+      "gml": "ima_bpf2_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_bpf_config_init",
+      "gml": "ima_bpf_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_bpf_get_heap_size",
+      "gml": "ima_bpf_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_bpf_get_latency",
+      "gml": "ima_bpf_get_latency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_bpf_init",
+      "gml": "ima_bpf_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_bpf_init_preallocated",
+      "gml": "ima_bpf_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_bpf_node_config_init",
+      "gml": "ima_bpf_node_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_bpf_node_init",
+      "gml": "ima_bpf_node_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_bpf_node_reinit",
+      "gml": "ima_bpf_node_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_bpf_node_uninit",
+      "gml": "ima_bpf_node_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_bpf_process_pcm_frames",
+      "gml": "ima_bpf_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_bpf_reinit",
+      "gml": "ima_bpf_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_bpf_uninit",
+      "gml": "ima_bpf_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_calculate_buffer_size_in_frames_from_descriptor",
+      "gml": "ima_calculate_buffer_size_in_frames_from_descriptor",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_calculate_buffer_size_in_frames_from_milliseconds",
+      "gml": "ima_calculate_buffer_size_in_frames_from_milliseconds",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_calculate_buffer_size_in_milliseconds_from_frames",
+      "gml": "ima_calculate_buffer_size_in_milliseconds_from_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_calloc",
+      "gml": "ima_calloc",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_channel_converter_config_init",
+      "gml": "ima_channel_converter_config_init",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_channel_converter_get_heap_size",
+      "gml": "ima_channel_converter_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_channel_converter_get_input_channel_map",
+      "gml": "ima_channel_converter_get_input_channel_map",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_channel_converter_get_output_channel_map",
+      "gml": "ima_channel_converter_get_output_channel_map",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_channel_converter_init",
+      "gml": "ima_channel_converter_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_channel_converter_init_preallocated",
+      "gml": "ima_channel_converter_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_channel_converter_process_pcm_frames",
+      "gml": "ima_channel_converter_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_channel_converter_uninit",
+      "gml": "ima_channel_converter_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_channel_map_contains_channel_position",
+      "gml": "ima_channel_map_contains_channel_position",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_channel_map_copy",
+      "gml": "ima_channel_map_copy",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_channel_map_copy_or_default",
+      "gml": "ima_channel_map_copy_or_default",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_channel_map_find_channel_position",
+      "gml": "ima_channel_map_find_channel_position",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_channel_map_get_channel",
+      "gml": "ima_channel_map_get_channel",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_channel_map_init_blank",
+      "gml": "ima_channel_map_init_blank",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_channel_map_init_standard",
+      "gml": "ima_channel_map_init_standard",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_channel_map_is_blank",
+      "gml": "ima_channel_map_is_blank",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_channel_map_is_equal",
+      "gml": "ima_channel_map_is_equal",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_channel_map_is_valid",
+      "gml": "ima_channel_map_is_valid",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_channel_map_to_string",
+      "gml": "ima_channel_map_to_string",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_channel_position_to_string",
+      "gml": "ima_channel_position_to_string",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_clip_pcm_frames",
+      "gml": "ima_clip_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_clip_samples_f32",
+      "gml": "ima_clip_samples_f32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_clip_samples_s16",
+      "gml": "ima_clip_samples_s16",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_clip_samples_s24",
+      "gml": "ima_clip_samples_s24",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_clip_samples_s32",
+      "gml": "ima_clip_samples_s32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_clip_samples_u8",
+      "gml": "ima_clip_samples_u8",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_context_config_init",
+      "gml": "ima_context_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_context_enumerate_devices",
+      "gml": "ima_context_enumerate_devices",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_context_get_device_info",
+      "gml": "ima_context_get_device_info",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_context_get_devices",
+      "gml": "ima_context_get_devices",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_context_get_log",
+      "gml": "ima_context_get_log",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_context_init",
+      "gml": "ima_context_init",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_context_is_loopback_supported",
+      "gml": "ima_context_is_loopback_supported",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_context_sizeof",
+      "gml": "ima_context_sizeof",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_context_uninit",
+      "gml": "ima_context_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_convert_frames",
+      "gml": "ima_convert_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_convert_frames_ex",
+      "gml": "ima_convert_frames_ex",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_convert_pcm_frames_format",
+      "gml": "ima_convert_pcm_frames_format",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_copy_and_apply_volume_and_clip_pcm_frames",
+      "gml": "ima_copy_and_apply_volume_and_clip_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_copy_and_apply_volume_and_clip_samples_f32",
+      "gml": "ima_copy_and_apply_volume_and_clip_samples_f32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_copy_and_apply_volume_and_clip_samples_s16",
+      "gml": "ima_copy_and_apply_volume_and_clip_samples_s16",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_copy_and_apply_volume_and_clip_samples_s24",
+      "gml": "ima_copy_and_apply_volume_and_clip_samples_s24",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_copy_and_apply_volume_and_clip_samples_s32",
+      "gml": "ima_copy_and_apply_volume_and_clip_samples_s32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_copy_and_apply_volume_and_clip_samples_u8",
+      "gml": "ima_copy_and_apply_volume_and_clip_samples_u8",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_copy_and_apply_volume_factor_f32",
+      "gml": "ima_copy_and_apply_volume_factor_f32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_copy_and_apply_volume_factor_pcm_frames",
+      "gml": "ima_copy_and_apply_volume_factor_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_copy_and_apply_volume_factor_pcm_frames_f32",
+      "gml": "ima_copy_and_apply_volume_factor_pcm_frames_f32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_copy_and_apply_volume_factor_pcm_frames_s16",
+      "gml": "ima_copy_and_apply_volume_factor_pcm_frames_s16",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_copy_and_apply_volume_factor_pcm_frames_s24",
+      "gml": "ima_copy_and_apply_volume_factor_pcm_frames_s24",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_copy_and_apply_volume_factor_pcm_frames_s32",
+      "gml": "ima_copy_and_apply_volume_factor_pcm_frames_s32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_copy_and_apply_volume_factor_pcm_frames_u8",
+      "gml": "ima_copy_and_apply_volume_factor_pcm_frames_u8",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_copy_and_apply_volume_factor_per_channel_f32",
+      "gml": "ima_copy_and_apply_volume_factor_per_channel_f32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_copy_and_apply_volume_factor_s16",
+      "gml": "ima_copy_and_apply_volume_factor_s16",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_copy_and_apply_volume_factor_s24",
+      "gml": "ima_copy_and_apply_volume_factor_s24",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_copy_and_apply_volume_factor_s32",
+      "gml": "ima_copy_and_apply_volume_factor_s32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_copy_and_apply_volume_factor_u8",
+      "gml": "ima_copy_and_apply_volume_factor_u8",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_copy_pcm_frames",
+      "gml": "ima_copy_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_converter_config_init",
+      "gml": "ima_data_converter_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_converter_config_init_default",
+      "gml": "ima_data_converter_config_init_default",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_converter_get_expected_output_frame_count",
+      "gml": "ima_data_converter_get_expected_output_frame_count",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_converter_get_heap_size",
+      "gml": "ima_data_converter_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_converter_get_input_channel_map",
+      "gml": "ima_data_converter_get_input_channel_map",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_converter_get_input_latency",
+      "gml": "ima_data_converter_get_input_latency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_converter_get_output_channel_map",
+      "gml": "ima_data_converter_get_output_channel_map",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_converter_get_output_latency",
+      "gml": "ima_data_converter_get_output_latency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_converter_get_required_input_frame_count",
+      "gml": "ima_data_converter_get_required_input_frame_count",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_converter_init",
+      "gml": "ima_data_converter_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_converter_init_preallocated",
+      "gml": "ima_data_converter_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_converter_process_pcm_frames",
+      "gml": "ima_data_converter_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_converter_reset",
+      "gml": "ima_data_converter_reset",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_converter_set_rate",
+      "gml": "ima_data_converter_set_rate",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_converter_set_rate_ratio",
+      "gml": "ima_data_converter_set_rate_ratio",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_converter_uninit",
+      "gml": "ima_data_converter_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_config_init",
+      "gml": "ima_data_source_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_get_current",
+      "gml": "ima_data_source_get_current",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_get_cursor_in_pcm_frames",
+      "gml": "ima_data_source_get_cursor_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_get_cursor_in_seconds",
+      "gml": "ima_data_source_get_cursor_in_seconds",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_get_data_format",
+      "gml": "ima_data_source_get_data_format",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_get_length_in_pcm_frames",
+      "gml": "ima_data_source_get_length_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_get_length_in_seconds",
+      "gml": "ima_data_source_get_length_in_seconds",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_get_loop_point_in_pcm_frames",
+      "gml": "ima_data_source_get_loop_point_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_get_next",
+      "gml": "ima_data_source_get_next",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_get_next_callback",
+      "gml": "ima_data_source_get_next_callback",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_get_range_in_pcm_frames",
+      "gml": "ima_data_source_get_range_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_init",
+      "gml": "ima_data_source_init",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_is_looping",
+      "gml": "ima_data_source_is_looping",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_node_config_init",
+      "gml": "ima_data_source_node_config_init",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_node_init",
+      "gml": "ima_data_source_node_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_node_is_looping",
+      "gml": "ima_data_source_node_is_looping",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_node_set_looping",
+      "gml": "ima_data_source_node_set_looping",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_node_uninit",
+      "gml": "ima_data_source_node_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_read_pcm_frames",
+      "gml": "ima_data_source_read_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_seek_pcm_frames",
+      "gml": "ima_data_source_seek_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_seek_seconds",
+      "gml": "ima_data_source_seek_seconds",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_seek_to_pcm_frame",
+      "gml": "ima_data_source_seek_to_pcm_frame",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_seek_to_second",
+      "gml": "ima_data_source_seek_to_second",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_set_current",
+      "gml": "ima_data_source_set_current",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_set_loop_point_in_pcm_frames",
+      "gml": "ima_data_source_set_loop_point_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_set_looping",
+      "gml": "ima_data_source_set_looping",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_set_next",
+      "gml": "ima_data_source_set_next",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_set_next_callback",
+      "gml": "ima_data_source_set_next_callback",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_set_range_in_pcm_frames",
+      "gml": "ima_data_source_set_range_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_data_source_uninit",
+      "gml": "ima_data_source_uninit",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_decode_file",
+      "gml": "ima_decode_file",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_decode_from_vfs",
+      "gml": "ima_decode_from_vfs",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_decode_memory",
+      "gml": "ima_decode_memory",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_decoder_config_init",
+      "gml": "ima_decoder_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_decoder_config_init_default",
+      "gml": "ima_decoder_config_init_default",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_decoder_get_available_frames",
+      "gml": "ima_decoder_get_available_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_decoder_get_cursor_in_pcm_frames",
+      "gml": "ima_decoder_get_cursor_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_decoder_get_data_format",
+      "gml": "ima_decoder_get_data_format",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_decoder_get_length_in_pcm_frames",
+      "gml": "ima_decoder_get_length_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_decoder_init",
+      "gml": "ima_decoder_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_decoder_init_file",
+      "gml": "ima_decoder_init_file",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_decoder_init_file_w",
+      "gml": "ima_decoder_init_file_w",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_decoder_init_memory",
+      "gml": "ima_decoder_init_memory",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_decoder_init_vfs",
+      "gml": "ima_decoder_init_vfs",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_decoder_init_vfs_w",
+      "gml": "ima_decoder_init_vfs_w",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_decoder_read_pcm_frames",
+      "gml": "ima_decoder_read_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_decoder_seek_to_pcm_frame",
+      "gml": "ima_decoder_seek_to_pcm_frame",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_decoder_uninit",
+      "gml": "ima_decoder_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_decoding_backend_config_init",
+      "gml": "ima_decoding_backend_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_default_vfs_init",
+      "gml": "ima_default_vfs_init",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_deinterleave_pcm_frames",
+      "gml": "ima_deinterleave_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_delay_config_init",
+      "gml": "ima_delay_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_delay_get_decay",
+      "gml": "ima_delay_get_decay",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_delay_get_dry",
+      "gml": "ima_delay_get_dry",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_delay_get_wet",
+      "gml": "ima_delay_get_wet",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_delay_init",
+      "gml": "ima_delay_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_delay_node_config_init",
+      "gml": "ima_delay_node_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_delay_node_get_decay",
+      "gml": "ima_delay_node_get_decay",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_delay_node_get_dry",
+      "gml": "ima_delay_node_get_dry",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_delay_node_get_wet",
+      "gml": "ima_delay_node_get_wet",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_delay_node_init",
+      "gml": "ima_delay_node_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_delay_node_set_decay",
+      "gml": "ima_delay_node_set_decay",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_delay_node_set_dry",
+      "gml": "ima_delay_node_set_dry",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_delay_node_set_wet",
+      "gml": "ima_delay_node_set_wet",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_delay_node_uninit",
+      "gml": "ima_delay_node_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_delay_process_pcm_frames",
+      "gml": "ima_delay_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_delay_set_decay",
+      "gml": "ima_delay_set_decay",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_delay_set_dry",
+      "gml": "ima_delay_set_dry",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_delay_set_wet",
+      "gml": "ima_delay_set_wet",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_delay_uninit",
+      "gml": "ima_delay_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_config_init",
+      "gml": "ima_device_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_get_context",
+      "gml": "ima_device_get_context",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_get_info",
+      "gml": "ima_device_get_info",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_get_log",
+      "gml": "ima_device_get_log",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_get_master_volume",
+      "gml": "ima_device_get_master_volume",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_get_master_volume_db",
+      "gml": "ima_device_get_master_volume_db",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_get_name",
+      "gml": "ima_device_get_name",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_get_state",
+      "gml": "ima_device_get_state",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_handle_backend_data_callback",
+      "gml": "ima_device_handle_backend_data_callback",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_id_equal",
+      "gml": "ima_device_id_equal",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_init",
+      "gml": "ima_device_init",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_init_ex",
+      "gml": "ima_device_init_ex",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_is_started",
+      "gml": "ima_device_is_started",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_job_thread_config_init",
+      "gml": "ima_device_job_thread_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_job_thread_init",
+      "gml": "ima_device_job_thread_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_job_thread_next",
+      "gml": "ima_device_job_thread_next",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_job_thread_post",
+      "gml": "ima_device_job_thread_post",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_job_thread_uninit",
+      "gml": "ima_device_job_thread_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_post_init",
+      "gml": "ima_device_post_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_set_master_volume",
+      "gml": "ima_device_set_master_volume",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_set_master_volume_db",
+      "gml": "ima_device_set_master_volume_db",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_start",
+      "gml": "ima_device_start",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_stop",
+      "gml": "ima_device_stop",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_device_uninit",
+      "gml": "ima_device_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_duplex_rb_init",
+      "gml": "ima_duplex_rb_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_duplex_rb_uninit",
+      "gml": "ima_duplex_rb_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_encoder_config_init",
+      "gml": "ima_encoder_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_encoder_init",
+      "gml": "ima_encoder_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_encoder_init_file",
+      "gml": "ima_encoder_init_file",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_encoder_init_file_w",
+      "gml": "ima_encoder_init_file_w",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_encoder_init_vfs",
+      "gml": "ima_encoder_init_vfs",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_encoder_init_vfs_w",
+      "gml": "ima_encoder_init_vfs_w",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_encoder_uninit",
+      "gml": "ima_encoder_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_encoder_write_pcm_frames",
+      "gml": "ima_encoder_write_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_config_init",
+      "gml": "ima_engine_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_find_closest_listener",
+      "gml": "ima_engine_find_closest_listener",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_get_channels",
+      "gml": "ima_engine_get_channels",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_get_device",
+      "gml": "ima_engine_get_device",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_get_endpoint",
+      "gml": "ima_engine_get_endpoint",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_get_gain_db",
+      "gml": "ima_engine_get_gain_db",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_get_listener_count",
+      "gml": "ima_engine_get_listener_count",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_get_log",
+      "gml": "ima_engine_get_log",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_get_node_graph",
+      "gml": "ima_engine_get_node_graph",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_get_resource_manager",
+      "gml": "ima_engine_get_resource_manager",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_get_sample_rate",
+      "gml": "ima_engine_get_sample_rate",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_get_time",
+      "gml": "ima_engine_get_time",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_get_time_in_milliseconds",
+      "gml": "ima_engine_get_time_in_milliseconds",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_get_time_in_pcm_frames",
+      "gml": "ima_engine_get_time_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_get_volume",
+      "gml": "ima_engine_get_volume",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_init",
+      "gml": "ima_engine_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_listener_get_cone",
+      "gml": "ima_engine_listener_get_cone",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_listener_get_direction",
+      "gml": "ima_engine_listener_get_direction",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_listener_get_position",
+      "gml": "ima_engine_listener_get_position",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_listener_get_velocity",
+      "gml": "ima_engine_listener_get_velocity",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_listener_get_world_up",
+      "gml": "ima_engine_listener_get_world_up",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_listener_is_enabled",
+      "gml": "ima_engine_listener_is_enabled",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_listener_set_cone",
+      "gml": "ima_engine_listener_set_cone",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_listener_set_direction",
+      "gml": "ima_engine_listener_set_direction",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_listener_set_enabled",
+      "gml": "ima_engine_listener_set_enabled",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_listener_set_position",
+      "gml": "ima_engine_listener_set_position",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_listener_set_velocity",
+      "gml": "ima_engine_listener_set_velocity",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_listener_set_world_up",
+      "gml": "ima_engine_listener_set_world_up",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_node_config_init",
+      "gml": "ima_engine_node_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_node_get_heap_size",
+      "gml": "ima_engine_node_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_node_init",
+      "gml": "ima_engine_node_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_node_init_preallocated",
+      "gml": "ima_engine_node_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_node_uninit",
+      "gml": "ima_engine_node_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_play_sound",
+      "gml": "ima_engine_play_sound",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_play_sound_ex",
+      "gml": "ima_engine_play_sound_ex",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_read_pcm_frames",
+      "gml": "ima_engine_read_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_set_gain_db",
+      "gml": "ima_engine_set_gain_db",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_set_time",
+      "gml": "ima_engine_set_time",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_set_time_in_milliseconds",
+      "gml": "ima_engine_set_time_in_milliseconds",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_set_time_in_pcm_frames",
+      "gml": "ima_engine_set_time_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_set_volume",
+      "gml": "ima_engine_set_volume",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_start",
+      "gml": "ima_engine_start",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_stop",
+      "gml": "ima_engine_stop",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_engine_uninit",
+      "gml": "ima_engine_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_event_init",
+      "gml": "ima_event_init",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_event_signal",
+      "gml": "ima_event_signal",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_event_uninit",
+      "gml": "ima_event_uninit",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_event_wait",
+      "gml": "ima_event_wait",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_fader_config_init",
+      "gml": "ima_fader_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_fader_get_current_volume",
+      "gml": "ima_fader_get_current_volume",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_fader_get_data_format",
+      "gml": "ima_fader_get_data_format",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_fader_init",
+      "gml": "ima_fader_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_fader_process_pcm_frames",
+      "gml": "ima_fader_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_fader_set_fade",
+      "gml": "ima_fader_set_fade",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_fader_set_fade_ex",
+      "gml": "ima_fader_set_fade_ex",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_fence_acquire",
+      "gml": "ima_fence_acquire",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_fence_init",
+      "gml": "ima_fence_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_fence_release",
+      "gml": "ima_fence_release",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_fence_uninit",
+      "gml": "ima_fence_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_fence_wait",
+      "gml": "ima_fence_wait",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_free",
+      "gml": "ima_free",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_gainer_config_init",
+      "gml": "ima_gainer_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_gainer_get_heap_size",
+      "gml": "ima_gainer_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_gainer_get_master_volume",
+      "gml": "ima_gainer_get_master_volume",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_gainer_init",
+      "gml": "ima_gainer_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_gainer_init_preallocated",
+      "gml": "ima_gainer_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_gainer_process_pcm_frames",
+      "gml": "ima_gainer_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_gainer_set_gain",
+      "gml": "ima_gainer_set_gain",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_gainer_set_gains",
+      "gml": "ima_gainer_set_gains",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_gainer_set_master_volume",
+      "gml": "ima_gainer_set_master_volume",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_gainer_uninit",
+      "gml": "ima_gainer_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_get_backend_from_name",
+      "gml": "ima_get_backend_from_name",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_get_backend_name",
+      "gml": "ima_get_backend_name",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_get_bytes_per_sample",
+      "gml": "ima_get_bytes_per_sample",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_get_enabled_backends",
+      "gml": "ima_get_enabled_backends",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_get_format_name",
+      "gml": "ima_get_format_name",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hishelf2_config_init",
+      "gml": "ima_hishelf2_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hishelf2_get_heap_size",
+      "gml": "ima_hishelf2_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hishelf2_get_latency",
+      "gml": "ima_hishelf2_get_latency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hishelf2_init",
+      "gml": "ima_hishelf2_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hishelf2_init_preallocated",
+      "gml": "ima_hishelf2_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hishelf2_process_pcm_frames",
+      "gml": "ima_hishelf2_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hishelf2_reinit",
+      "gml": "ima_hishelf2_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hishelf2_uninit",
+      "gml": "ima_hishelf2_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hishelf_node_config_init",
+      "gml": "ima_hishelf_node_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hishelf_node_init",
+      "gml": "ima_hishelf_node_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hishelf_node_reinit",
+      "gml": "ima_hishelf_node_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hishelf_node_uninit",
+      "gml": "ima_hishelf_node_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf1_config_init",
+      "gml": "ima_hpf1_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf1_get_heap_size",
+      "gml": "ima_hpf1_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf1_get_latency",
+      "gml": "ima_hpf1_get_latency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf1_init",
+      "gml": "ima_hpf1_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf1_init_preallocated",
+      "gml": "ima_hpf1_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf1_process_pcm_frames",
+      "gml": "ima_hpf1_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf1_reinit",
+      "gml": "ima_hpf1_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf1_uninit",
+      "gml": "ima_hpf1_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf2_config_init",
+      "gml": "ima_hpf2_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf2_get_heap_size",
+      "gml": "ima_hpf2_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf2_get_latency",
+      "gml": "ima_hpf2_get_latency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf2_init",
+      "gml": "ima_hpf2_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf2_init_preallocated",
+      "gml": "ima_hpf2_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf2_process_pcm_frames",
+      "gml": "ima_hpf2_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf2_reinit",
+      "gml": "ima_hpf2_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf2_uninit",
+      "gml": "ima_hpf2_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf_config_init",
+      "gml": "ima_hpf_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf_get_heap_size",
+      "gml": "ima_hpf_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf_get_latency",
+      "gml": "ima_hpf_get_latency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf_init",
+      "gml": "ima_hpf_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf_init_preallocated",
+      "gml": "ima_hpf_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf_node_config_init",
+      "gml": "ima_hpf_node_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf_node_init",
+      "gml": "ima_hpf_node_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf_node_reinit",
+      "gml": "ima_hpf_node_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf_node_uninit",
+      "gml": "ima_hpf_node_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf_process_pcm_frames",
+      "gml": "ima_hpf_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf_reinit",
+      "gml": "ima_hpf_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_hpf_uninit",
+      "gml": "ima_hpf_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_interleave_pcm_frames",
+      "gml": "ima_interleave_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_is_backend_enabled",
+      "gml": "ima_is_backend_enabled",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_is_loopback_supported",
+      "gml": "ima_is_loopback_supported",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_job_init",
+      "gml": "ima_job_init",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_job_process",
+      "gml": "ima_job_process",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_job_queue_config_init",
+      "gml": "ima_job_queue_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_job_queue_get_heap_size",
+      "gml": "ima_job_queue_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_job_queue_init",
+      "gml": "ima_job_queue_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_job_queue_init_preallocated",
+      "gml": "ima_job_queue_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_job_queue_next",
+      "gml": "ima_job_queue_next",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_job_queue_post",
+      "gml": "ima_job_queue_post",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_job_queue_uninit",
+      "gml": "ima_job_queue_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_linear_resampler_config_init",
+      "gml": "ima_linear_resampler_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_linear_resampler_get_expected_output_frame_count",
+      "gml": "ima_linear_resampler_get_expected_output_frame_count",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_linear_resampler_get_heap_size",
+      "gml": "ima_linear_resampler_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_linear_resampler_get_input_latency",
+      "gml": "ima_linear_resampler_get_input_latency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_linear_resampler_get_output_latency",
+      "gml": "ima_linear_resampler_get_output_latency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_linear_resampler_get_required_input_frame_count",
+      "gml": "ima_linear_resampler_get_required_input_frame_count",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_linear_resampler_init",
+      "gml": "ima_linear_resampler_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_linear_resampler_init_preallocated",
+      "gml": "ima_linear_resampler_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_linear_resampler_process_pcm_frames",
+      "gml": "ima_linear_resampler_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_linear_resampler_reset",
+      "gml": "ima_linear_resampler_reset",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_linear_resampler_set_rate",
+      "gml": "ima_linear_resampler_set_rate",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_linear_resampler_set_rate_ratio",
+      "gml": "ima_linear_resampler_set_rate_ratio",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_linear_resampler_uninit",
+      "gml": "ima_linear_resampler_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_log_callback_init",
+      "gml": "ima_log_callback_init",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_log_init",
+      "gml": "ima_log_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_log_level_to_string",
+      "gml": "ima_log_level_to_string",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_log_post",
+      "gml": "ima_log_post",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_log_postf",
+      "gml": "ima_log_postf",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_log_postv",
+      "gml": "ima_log_postv",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_log_register_callback",
+      "gml": "ima_log_register_callback",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_log_uninit",
+      "gml": "ima_log_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_log_unregister_callback",
+      "gml": "ima_log_unregister_callback",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_loshelf2_config_init",
+      "gml": "ima_loshelf2_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_loshelf2_get_heap_size",
+      "gml": "ima_loshelf2_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_loshelf2_get_latency",
+      "gml": "ima_loshelf2_get_latency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_loshelf2_init",
+      "gml": "ima_loshelf2_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_loshelf2_init_preallocated",
+      "gml": "ima_loshelf2_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_loshelf2_process_pcm_frames",
+      "gml": "ima_loshelf2_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_loshelf2_reinit",
+      "gml": "ima_loshelf2_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_loshelf2_uninit",
+      "gml": "ima_loshelf2_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_loshelf_node_config_init",
+      "gml": "ima_loshelf_node_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_loshelf_node_init",
+      "gml": "ima_loshelf_node_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_loshelf_node_reinit",
+      "gml": "ima_loshelf_node_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_loshelf_node_uninit",
+      "gml": "ima_loshelf_node_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf1_clear_cache",
+      "gml": "ima_lpf1_clear_cache",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf1_config_init",
+      "gml": "ima_lpf1_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf1_get_heap_size",
+      "gml": "ima_lpf1_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf1_get_latency",
+      "gml": "ima_lpf1_get_latency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf1_init",
+      "gml": "ima_lpf1_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf1_init_preallocated",
+      "gml": "ima_lpf1_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf1_process_pcm_frames",
+      "gml": "ima_lpf1_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf1_reinit",
+      "gml": "ima_lpf1_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf1_uninit",
+      "gml": "ima_lpf1_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf2_clear_cache",
+      "gml": "ima_lpf2_clear_cache",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf2_config_init",
+      "gml": "ima_lpf2_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf2_get_heap_size",
+      "gml": "ima_lpf2_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf2_get_latency",
+      "gml": "ima_lpf2_get_latency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf2_init",
+      "gml": "ima_lpf2_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf2_init_preallocated",
+      "gml": "ima_lpf2_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf2_process_pcm_frames",
+      "gml": "ima_lpf2_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf2_reinit",
+      "gml": "ima_lpf2_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf2_uninit",
+      "gml": "ima_lpf2_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf_clear_cache",
+      "gml": "ima_lpf_clear_cache",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf_config_init",
+      "gml": "ima_lpf_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf_get_heap_size",
+      "gml": "ima_lpf_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf_get_latency",
+      "gml": "ima_lpf_get_latency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf_init",
+      "gml": "ima_lpf_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf_init_preallocated",
+      "gml": "ima_lpf_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf_node_config_init",
+      "gml": "ima_lpf_node_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf_node_init",
+      "gml": "ima_lpf_node_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf_node_reinit",
+      "gml": "ima_lpf_node_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf_node_uninit",
+      "gml": "ima_lpf_node_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf_process_pcm_frames",
+      "gml": "ima_lpf_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf_reinit",
+      "gml": "ima_lpf_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_lpf_uninit",
+      "gml": "ima_lpf_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_malloc",
+      "gml": "ima_malloc",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_mix_pcm_frames_f32",
+      "gml": "ima_mix_pcm_frames_f32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_mutex_init",
+      "gml": "ima_mutex_init",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_mutex_lock",
+      "gml": "ima_mutex_lock",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_mutex_uninit",
+      "gml": "ima_mutex_uninit",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_mutex_unlock",
+      "gml": "ima_mutex_unlock",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_attach_output_bus",
+      "gml": "ima_node_attach_output_bus",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_config_init",
+      "gml": "ima_node_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_detach_all_output_buses",
+      "gml": "ima_node_detach_all_output_buses",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_detach_output_bus",
+      "gml": "ima_node_detach_output_bus",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_get_heap_size",
+      "gml": "ima_node_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_get_input_bus_count",
+      "gml": "ima_node_get_input_bus_count",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_get_input_channels",
+      "gml": "ima_node_get_input_channels",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_get_node_graph",
+      "gml": "ima_node_get_node_graph",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_get_output_bus_count",
+      "gml": "ima_node_get_output_bus_count",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_get_output_bus_volume",
+      "gml": "ima_node_get_output_bus_volume",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_get_output_channels",
+      "gml": "ima_node_get_output_channels",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_get_state",
+      "gml": "ima_node_get_state",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_get_state_by_time",
+      "gml": "ima_node_get_state_by_time",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_get_state_by_time_range",
+      "gml": "ima_node_get_state_by_time_range",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_get_state_time",
+      "gml": "ima_node_get_state_time",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_get_time",
+      "gml": "ima_node_get_time",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_graph_config_init",
+      "gml": "ima_node_graph_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_graph_get_channels",
+      "gml": "ima_node_graph_get_channels",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_graph_get_endpoint",
+      "gml": "ima_node_graph_get_endpoint",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_graph_get_processing_size_in_frames",
+      "gml": "ima_node_graph_get_processing_size_in_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_graph_get_time",
+      "gml": "ima_node_graph_get_time",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_graph_init",
+      "gml": "ima_node_graph_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_graph_read_pcm_frames",
+      "gml": "ima_node_graph_read_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_graph_set_time",
+      "gml": "ima_node_graph_set_time",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_graph_uninit",
+      "gml": "ima_node_graph_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_init",
+      "gml": "ima_node_init",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_init_preallocated",
+      "gml": "ima_node_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_set_output_bus_volume",
+      "gml": "ima_node_set_output_bus_volume",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_set_state",
+      "gml": "ima_node_set_state",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_set_state_time",
+      "gml": "ima_node_set_state_time",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_set_time",
+      "gml": "ima_node_set_time",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_node_uninit",
+      "gml": "ima_node_uninit",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_noise_config_init",
+      "gml": "ima_noise_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_noise_get_heap_size",
+      "gml": "ima_noise_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_noise_init",
+      "gml": "ima_noise_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_noise_init_preallocated",
+      "gml": "ima_noise_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_noise_read_pcm_frames",
+      "gml": "ima_noise_read_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_noise_set_amplitude",
+      "gml": "ima_noise_set_amplitude",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_noise_set_seed",
+      "gml": "ima_noise_set_seed",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_noise_set_type",
+      "gml": "ima_noise_set_type",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_noise_uninit",
+      "gml": "ima_noise_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_notch2_config_init",
+      "gml": "ima_notch2_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_notch2_get_heap_size",
+      "gml": "ima_notch2_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_notch2_get_latency",
+      "gml": "ima_notch2_get_latency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_notch2_init",
+      "gml": "ima_notch2_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_notch2_init_preallocated",
+      "gml": "ima_notch2_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_notch2_process_pcm_frames",
+      "gml": "ima_notch2_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_notch2_reinit",
+      "gml": "ima_notch2_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_notch2_uninit",
+      "gml": "ima_notch2_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_notch_node_config_init",
+      "gml": "ima_notch_node_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_notch_node_init",
+      "gml": "ima_notch_node_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_notch_node_reinit",
+      "gml": "ima_notch_node_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_notch_node_uninit",
+      "gml": "ima_notch_node_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_offset_pcm_frames_const_ptr",
+      "gml": "ima_offset_pcm_frames_const_ptr",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_offset_pcm_frames_ptr",
+      "gml": "ima_offset_pcm_frames_ptr",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_paged_audio_buffer_config_init",
+      "gml": "ima_paged_audio_buffer_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_paged_audio_buffer_data_allocate_and_append_page",
+      "gml": "ima_paged_audio_buffer_data_allocate_and_append_page",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_paged_audio_buffer_data_allocate_page",
+      "gml": "ima_paged_audio_buffer_data_allocate_page",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_paged_audio_buffer_data_append_page",
+      "gml": "ima_paged_audio_buffer_data_append_page",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_paged_audio_buffer_data_free_page",
+      "gml": "ima_paged_audio_buffer_data_free_page",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_paged_audio_buffer_data_get_head",
+      "gml": "ima_paged_audio_buffer_data_get_head",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_paged_audio_buffer_data_get_length_in_pcm_frames",
+      "gml": "ima_paged_audio_buffer_data_get_length_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_paged_audio_buffer_data_get_tail",
+      "gml": "ima_paged_audio_buffer_data_get_tail",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_paged_audio_buffer_data_init",
+      "gml": "ima_paged_audio_buffer_data_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_paged_audio_buffer_data_uninit",
+      "gml": "ima_paged_audio_buffer_data_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_paged_audio_buffer_get_cursor_in_pcm_frames",
+      "gml": "ima_paged_audio_buffer_get_cursor_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_paged_audio_buffer_get_length_in_pcm_frames",
+      "gml": "ima_paged_audio_buffer_get_length_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_paged_audio_buffer_init",
+      "gml": "ima_paged_audio_buffer_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_paged_audio_buffer_read_pcm_frames",
+      "gml": "ima_paged_audio_buffer_read_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_paged_audio_buffer_seek_to_pcm_frame",
+      "gml": "ima_paged_audio_buffer_seek_to_pcm_frame",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_paged_audio_buffer_uninit",
+      "gml": "ima_paged_audio_buffer_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_panner_config_init",
+      "gml": "ima_panner_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_panner_get_mode",
+      "gml": "ima_panner_get_mode",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_panner_get_pan",
+      "gml": "ima_panner_get_pan",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_panner_init",
+      "gml": "ima_panner_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_panner_process_pcm_frames",
+      "gml": "ima_panner_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_panner_set_mode",
+      "gml": "ima_panner_set_mode",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_panner_set_pan",
+      "gml": "ima_panner_set_pan",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_convert",
+      "gml": "ima_pcm_convert",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_f32_to_s16",
+      "gml": "ima_pcm_f32_to_s16",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_f32_to_s24",
+      "gml": "ima_pcm_f32_to_s24",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_f32_to_s32",
+      "gml": "ima_pcm_f32_to_s32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_f32_to_u8",
+      "gml": "ima_pcm_f32_to_u8",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_acquire_read",
+      "gml": "ima_pcm_rb_acquire_read",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_acquire_write",
+      "gml": "ima_pcm_rb_acquire_write",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_available_read",
+      "gml": "ima_pcm_rb_available_read",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_available_write",
+      "gml": "ima_pcm_rb_available_write",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_commit_read",
+      "gml": "ima_pcm_rb_commit_read",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_commit_write",
+      "gml": "ima_pcm_rb_commit_write",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_get_channels",
+      "gml": "ima_pcm_rb_get_channels",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_get_format",
+      "gml": "ima_pcm_rb_get_format",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_get_sample_rate",
+      "gml": "ima_pcm_rb_get_sample_rate",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_get_subbuffer_offset",
+      "gml": "ima_pcm_rb_get_subbuffer_offset",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_get_subbuffer_ptr",
+      "gml": "ima_pcm_rb_get_subbuffer_ptr",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_get_subbuffer_size",
+      "gml": "ima_pcm_rb_get_subbuffer_size",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_get_subbuffer_stride",
+      "gml": "ima_pcm_rb_get_subbuffer_stride",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_init",
+      "gml": "ima_pcm_rb_init",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_init_ex",
+      "gml": "ima_pcm_rb_init_ex",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_pointer_distance",
+      "gml": "ima_pcm_rb_pointer_distance",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_reset",
+      "gml": "ima_pcm_rb_reset",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_seek_read",
+      "gml": "ima_pcm_rb_seek_read",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_seek_write",
+      "gml": "ima_pcm_rb_seek_write",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_set_sample_rate",
+      "gml": "ima_pcm_rb_set_sample_rate",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_rb_uninit",
+      "gml": "ima_pcm_rb_uninit",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_s16_to_f32",
+      "gml": "ima_pcm_s16_to_f32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_s16_to_s24",
+      "gml": "ima_pcm_s16_to_s24",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_s16_to_s32",
+      "gml": "ima_pcm_s16_to_s32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_s16_to_u8",
+      "gml": "ima_pcm_s16_to_u8",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_s24_to_f32",
+      "gml": "ima_pcm_s24_to_f32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_s24_to_s16",
+      "gml": "ima_pcm_s24_to_s16",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_s24_to_s32",
+      "gml": "ima_pcm_s24_to_s32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_s24_to_u8",
+      "gml": "ima_pcm_s24_to_u8",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_s32_to_f32",
+      "gml": "ima_pcm_s32_to_f32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_s32_to_s16",
+      "gml": "ima_pcm_s32_to_s16",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_s32_to_s24",
+      "gml": "ima_pcm_s32_to_s24",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_s32_to_u8",
+      "gml": "ima_pcm_s32_to_u8",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_u8_to_f32",
+      "gml": "ima_pcm_u8_to_f32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_u8_to_s16",
+      "gml": "ima_pcm_u8_to_s16",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_u8_to_s24",
+      "gml": "ima_pcm_u8_to_s24",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pcm_u8_to_s32",
+      "gml": "ima_pcm_u8_to_s32",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_peak2_config_init",
+      "gml": "ima_peak2_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_peak2_get_heap_size",
+      "gml": "ima_peak2_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_peak2_get_latency",
+      "gml": "ima_peak2_get_latency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_peak2_init",
+      "gml": "ima_peak2_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_peak2_init_preallocated",
+      "gml": "ima_peak2_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_peak2_process_pcm_frames",
+      "gml": "ima_peak2_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_peak2_reinit",
+      "gml": "ima_peak2_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_peak2_uninit",
+      "gml": "ima_peak2_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_peak_node_config_init",
+      "gml": "ima_peak_node_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_peak_node_init",
+      "gml": "ima_peak_node_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_peak_node_reinit",
+      "gml": "ima_peak_node_reinit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_peak_node_uninit",
+      "gml": "ima_peak_node_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pulsewave_config_init",
+      "gml": "ima_pulsewave_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pulsewave_init",
+      "gml": "ima_pulsewave_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pulsewave_read_pcm_frames",
+      "gml": "ima_pulsewave_read_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pulsewave_seek_to_pcm_frame",
+      "gml": "ima_pulsewave_seek_to_pcm_frame",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pulsewave_set_amplitude",
+      "gml": "ima_pulsewave_set_amplitude",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pulsewave_set_duty_cycle",
+      "gml": "ima_pulsewave_set_duty_cycle",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pulsewave_set_frequency",
+      "gml": "ima_pulsewave_set_frequency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pulsewave_set_sample_rate",
+      "gml": "ima_pulsewave_set_sample_rate",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_pulsewave_uninit",
+      "gml": "ima_pulsewave_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_rb_acquire_read",
+      "gml": "ima_rb_acquire_read",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_rb_acquire_write",
+      "gml": "ima_rb_acquire_write",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_rb_available_read",
+      "gml": "ima_rb_available_read",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_rb_available_write",
+      "gml": "ima_rb_available_write",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_rb_commit_read",
+      "gml": "ima_rb_commit_read",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_rb_commit_write",
+      "gml": "ima_rb_commit_write",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_rb_get_subbuffer_offset",
+      "gml": "ima_rb_get_subbuffer_offset",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_rb_get_subbuffer_ptr",
+      "gml": "ima_rb_get_subbuffer_ptr",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_rb_get_subbuffer_size",
+      "gml": "ima_rb_get_subbuffer_size",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_rb_get_subbuffer_stride",
+      "gml": "ima_rb_get_subbuffer_stride",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_rb_init",
+      "gml": "ima_rb_init",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_rb_init_ex",
+      "gml": "ima_rb_init_ex",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_rb_pointer_distance",
+      "gml": "ima_rb_pointer_distance",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_rb_reset",
+      "gml": "ima_rb_reset",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_rb_seek_read",
+      "gml": "ima_rb_seek_read",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_rb_seek_write",
+      "gml": "ima_rb_seek_write",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_rb_uninit",
+      "gml": "ima_rb_uninit",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_realloc",
+      "gml": "ima_realloc",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resampler_config_init",
+      "gml": "ima_resampler_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resampler_get_expected_output_frame_count",
+      "gml": "ima_resampler_get_expected_output_frame_count",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resampler_get_heap_size",
+      "gml": "ima_resampler_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resampler_get_input_latency",
+      "gml": "ima_resampler_get_input_latency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resampler_get_output_latency",
+      "gml": "ima_resampler_get_output_latency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resampler_get_required_input_frame_count",
+      "gml": "ima_resampler_get_required_input_frame_count",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resampler_init",
+      "gml": "ima_resampler_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resampler_init_preallocated",
+      "gml": "ima_resampler_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resampler_process_pcm_frames",
+      "gml": "ima_resampler_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resampler_reset",
+      "gml": "ima_resampler_reset",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resampler_set_rate",
+      "gml": "ima_resampler_set_rate",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resampler_set_rate_ratio",
+      "gml": "ima_resampler_set_rate_ratio",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resampler_uninit",
+      "gml": "ima_resampler_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_config_init",
+      "gml": "ima_resource_manager_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_buffer_get_available_frames",
+      "gml": "ima_resource_manager_data_buffer_get_available_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_buffer_get_cursor_in_pcm_frames",
+      "gml": "ima_resource_manager_data_buffer_get_cursor_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_buffer_get_data_format",
+      "gml": "ima_resource_manager_data_buffer_get_data_format",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_buffer_get_length_in_pcm_frames",
+      "gml": "ima_resource_manager_data_buffer_get_length_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_buffer_init",
+      "gml": "ima_resource_manager_data_buffer_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_buffer_init_copy",
+      "gml": "ima_resource_manager_data_buffer_init_copy",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_buffer_init_ex",
+      "gml": "ima_resource_manager_data_buffer_init_ex",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_buffer_init_w",
+      "gml": "ima_resource_manager_data_buffer_init_w",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_buffer_is_looping",
+      "gml": "ima_resource_manager_data_buffer_is_looping",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_buffer_read_pcm_frames",
+      "gml": "ima_resource_manager_data_buffer_read_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_buffer_result",
+      "gml": "ima_resource_manager_data_buffer_result",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_buffer_seek_to_pcm_frame",
+      "gml": "ima_resource_manager_data_buffer_seek_to_pcm_frame",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_buffer_set_looping",
+      "gml": "ima_resource_manager_data_buffer_set_looping",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_buffer_uninit",
+      "gml": "ima_resource_manager_data_buffer_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_source_config_init",
+      "gml": "ima_resource_manager_data_source_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_source_get_available_frames",
+      "gml": "ima_resource_manager_data_source_get_available_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_source_get_cursor_in_pcm_frames",
+      "gml": "ima_resource_manager_data_source_get_cursor_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_source_get_data_format",
+      "gml": "ima_resource_manager_data_source_get_data_format",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_source_get_length_in_pcm_frames",
+      "gml": "ima_resource_manager_data_source_get_length_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_source_init",
+      "gml": "ima_resource_manager_data_source_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_source_init_copy",
+      "gml": "ima_resource_manager_data_source_init_copy",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_source_init_ex",
+      "gml": "ima_resource_manager_data_source_init_ex",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_source_init_w",
+      "gml": "ima_resource_manager_data_source_init_w",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_source_is_looping",
+      "gml": "ima_resource_manager_data_source_is_looping",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_source_read_pcm_frames",
+      "gml": "ima_resource_manager_data_source_read_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_source_result",
+      "gml": "ima_resource_manager_data_source_result",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_source_seek_to_pcm_frame",
+      "gml": "ima_resource_manager_data_source_seek_to_pcm_frame",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_source_set_looping",
+      "gml": "ima_resource_manager_data_source_set_looping",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_source_uninit",
+      "gml": "ima_resource_manager_data_source_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_stream_get_available_frames",
+      "gml": "ima_resource_manager_data_stream_get_available_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_stream_get_cursor_in_pcm_frames",
+      "gml": "ima_resource_manager_data_stream_get_cursor_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_stream_get_data_format",
+      "gml": "ima_resource_manager_data_stream_get_data_format",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_stream_get_length_in_pcm_frames",
+      "gml": "ima_resource_manager_data_stream_get_length_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_stream_init",
+      "gml": "ima_resource_manager_data_stream_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_stream_init_ex",
+      "gml": "ima_resource_manager_data_stream_init_ex",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_stream_init_w",
+      "gml": "ima_resource_manager_data_stream_init_w",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_stream_is_looping",
+      "gml": "ima_resource_manager_data_stream_is_looping",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_stream_read_pcm_frames",
+      "gml": "ima_resource_manager_data_stream_read_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_stream_result",
+      "gml": "ima_resource_manager_data_stream_result",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_stream_seek_to_pcm_frame",
+      "gml": "ima_resource_manager_data_stream_seek_to_pcm_frame",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_stream_set_looping",
+      "gml": "ima_resource_manager_data_stream_set_looping",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_data_stream_uninit",
+      "gml": "ima_resource_manager_data_stream_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_get_log",
+      "gml": "ima_resource_manager_get_log",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_init",
+      "gml": "ima_resource_manager_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_next_job",
+      "gml": "ima_resource_manager_next_job",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_pipeline_notifications_init",
+      "gml": "ima_resource_manager_pipeline_notifications_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_post_job",
+      "gml": "ima_resource_manager_post_job",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_post_job_quit",
+      "gml": "ima_resource_manager_post_job_quit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_process_job",
+      "gml": "ima_resource_manager_process_job",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_process_next_job",
+      "gml": "ima_resource_manager_process_next_job",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_register_decoded_data",
+      "gml": "ima_resource_manager_register_decoded_data",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_register_decoded_data_w",
+      "gml": "ima_resource_manager_register_decoded_data_w",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_register_encoded_data",
+      "gml": "ima_resource_manager_register_encoded_data",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_register_encoded_data_w",
+      "gml": "ima_resource_manager_register_encoded_data_w",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_register_file",
+      "gml": "ima_resource_manager_register_file",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_register_file_w",
+      "gml": "ima_resource_manager_register_file_w",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_uninit",
+      "gml": "ima_resource_manager_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_unregister_data",
+      "gml": "ima_resource_manager_unregister_data",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_unregister_data_w",
+      "gml": "ima_resource_manager_unregister_data_w",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_unregister_file",
+      "gml": "ima_resource_manager_unregister_file",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_resource_manager_unregister_file_w",
+      "gml": "ima_resource_manager_unregister_file_w",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_result_description",
+      "gml": "ima_result_description",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_semaphore_init",
+      "gml": "ima_semaphore_init",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_semaphore_release",
+      "gml": "ima_semaphore_release",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_semaphore_uninit",
+      "gml": "ima_semaphore_uninit",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_semaphore_wait",
+      "gml": "ima_semaphore_wait",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_silence_pcm_frames",
+      "gml": "ima_silence_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_slot_allocator_alloc",
+      "gml": "ima_slot_allocator_alloc",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_slot_allocator_config_init",
+      "gml": "ima_slot_allocator_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_slot_allocator_free",
+      "gml": "ima_slot_allocator_free",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_slot_allocator_get_heap_size",
+      "gml": "ima_slot_allocator_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_slot_allocator_init",
+      "gml": "ima_slot_allocator_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_slot_allocator_init_preallocated",
+      "gml": "ima_slot_allocator_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_slot_allocator_uninit",
+      "gml": "ima_slot_allocator_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_at_end",
+      "gml": "ima_sound_at_end",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_config_init",
+      "gml": "ima_sound_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_config_init_2",
+      "gml": "ima_sound_config_init_2",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_attenuation_model",
+      "gml": "ima_sound_get_attenuation_model",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_cone",
+      "gml": "ima_sound_get_cone",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_current_fade_volume",
+      "gml": "ima_sound_get_current_fade_volume",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_cursor_in_pcm_frames",
+      "gml": "ima_sound_get_cursor_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_cursor_in_seconds",
+      "gml": "ima_sound_get_cursor_in_seconds",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_data_format",
+      "gml": "ima_sound_get_data_format",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_data_source",
+      "gml": "ima_sound_get_data_source",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_direction",
+      "gml": "ima_sound_get_direction",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_direction_to_listener",
+      "gml": "ima_sound_get_direction_to_listener",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_directional_attenuation_factor",
+      "gml": "ima_sound_get_directional_attenuation_factor",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_doppler_factor",
+      "gml": "ima_sound_get_doppler_factor",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_engine",
+      "gml": "ima_sound_get_engine",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_length_in_pcm_frames",
+      "gml": "ima_sound_get_length_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_length_in_seconds",
+      "gml": "ima_sound_get_length_in_seconds",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_listener_index",
+      "gml": "ima_sound_get_listener_index",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_max_distance",
+      "gml": "ima_sound_get_max_distance",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_max_gain",
+      "gml": "ima_sound_get_max_gain",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_min_distance",
+      "gml": "ima_sound_get_min_distance",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_min_gain",
+      "gml": "ima_sound_get_min_gain",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_pan",
+      "gml": "ima_sound_get_pan",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_pan_mode",
+      "gml": "ima_sound_get_pan_mode",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_pinned_listener_index",
+      "gml": "ima_sound_get_pinned_listener_index",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_pitch",
+      "gml": "ima_sound_get_pitch",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_position",
+      "gml": "ima_sound_get_position",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_positioning",
+      "gml": "ima_sound_get_positioning",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_rolloff",
+      "gml": "ima_sound_get_rolloff",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_time_in_milliseconds",
+      "gml": "ima_sound_get_time_in_milliseconds",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_time_in_pcm_frames",
+      "gml": "ima_sound_get_time_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_velocity",
+      "gml": "ima_sound_get_velocity",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_get_volume",
+      "gml": "ima_sound_get_volume",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_config_init",
+      "gml": "ima_sound_group_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_config_init_2",
+      "gml": "ima_sound_group_config_init_2",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_attenuation_model",
+      "gml": "ima_sound_group_get_attenuation_model",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_cone",
+      "gml": "ima_sound_group_get_cone",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_current_fade_volume",
+      "gml": "ima_sound_group_get_current_fade_volume",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_direction",
+      "gml": "ima_sound_group_get_direction",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_direction_to_listener",
+      "gml": "ima_sound_group_get_direction_to_listener",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_directional_attenuation_factor",
+      "gml": "ima_sound_group_get_directional_attenuation_factor",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_doppler_factor",
+      "gml": "ima_sound_group_get_doppler_factor",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_engine",
+      "gml": "ima_sound_group_get_engine",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_listener_index",
+      "gml": "ima_sound_group_get_listener_index",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_max_distance",
+      "gml": "ima_sound_group_get_max_distance",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_max_gain",
+      "gml": "ima_sound_group_get_max_gain",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_min_distance",
+      "gml": "ima_sound_group_get_min_distance",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_min_gain",
+      "gml": "ima_sound_group_get_min_gain",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_pan",
+      "gml": "ima_sound_group_get_pan",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_pan_mode",
+      "gml": "ima_sound_group_get_pan_mode",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_pinned_listener_index",
+      "gml": "ima_sound_group_get_pinned_listener_index",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_pitch",
+      "gml": "ima_sound_group_get_pitch",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_position",
+      "gml": "ima_sound_group_get_position",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_positioning",
+      "gml": "ima_sound_group_get_positioning",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_rolloff",
+      "gml": "ima_sound_group_get_rolloff",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_time_in_pcm_frames",
+      "gml": "ima_sound_group_get_time_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_velocity",
+      "gml": "ima_sound_group_get_velocity",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_get_volume",
+      "gml": "ima_sound_group_get_volume",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_init",
+      "gml": "ima_sound_group_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_init_ex",
+      "gml": "ima_sound_group_init_ex",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_is_playing",
+      "gml": "ima_sound_group_is_playing",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_is_spatialization_enabled",
+      "gml": "ima_sound_group_is_spatialization_enabled",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_attenuation_model",
+      "gml": "ima_sound_group_set_attenuation_model",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_cone",
+      "gml": "ima_sound_group_set_cone",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_direction",
+      "gml": "ima_sound_group_set_direction",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_directional_attenuation_factor",
+      "gml": "ima_sound_group_set_directional_attenuation_factor",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_doppler_factor",
+      "gml": "ima_sound_group_set_doppler_factor",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_fade_in_milliseconds",
+      "gml": "ima_sound_group_set_fade_in_milliseconds",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_fade_in_pcm_frames",
+      "gml": "ima_sound_group_set_fade_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_max_distance",
+      "gml": "ima_sound_group_set_max_distance",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_max_gain",
+      "gml": "ima_sound_group_set_max_gain",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_min_distance",
+      "gml": "ima_sound_group_set_min_distance",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_min_gain",
+      "gml": "ima_sound_group_set_min_gain",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_pan",
+      "gml": "ima_sound_group_set_pan",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_pan_mode",
+      "gml": "ima_sound_group_set_pan_mode",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_pinned_listener_index",
+      "gml": "ima_sound_group_set_pinned_listener_index",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_pitch",
+      "gml": "ima_sound_group_set_pitch",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_position",
+      "gml": "ima_sound_group_set_position",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_positioning",
+      "gml": "ima_sound_group_set_positioning",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_rolloff",
+      "gml": "ima_sound_group_set_rolloff",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_spatialization_enabled",
+      "gml": "ima_sound_group_set_spatialization_enabled",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_start_time_in_milliseconds",
+      "gml": "ima_sound_group_set_start_time_in_milliseconds",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_start_time_in_pcm_frames",
+      "gml": "ima_sound_group_set_start_time_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_stop_time_in_milliseconds",
+      "gml": "ima_sound_group_set_stop_time_in_milliseconds",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_stop_time_in_pcm_frames",
+      "gml": "ima_sound_group_set_stop_time_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_velocity",
+      "gml": "ima_sound_group_set_velocity",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_set_volume",
+      "gml": "ima_sound_group_set_volume",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_start",
+      "gml": "ima_sound_group_start",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_stop",
+      "gml": "ima_sound_group_stop",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_group_uninit",
+      "gml": "ima_sound_group_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_init_copy",
+      "gml": "ima_sound_init_copy",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_init_ex",
+      "gml": "ima_sound_init_ex",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_init_from_data_source",
+      "gml": "ima_sound_init_from_data_source",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_init_from_file",
+      "gml": "ima_sound_init_from_file",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_init_from_file_w",
+      "gml": "ima_sound_init_from_file_w",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_is_looping",
+      "gml": "ima_sound_is_looping",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_is_playing",
+      "gml": "ima_sound_is_playing",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_is_spatialization_enabled",
+      "gml": "ima_sound_is_spatialization_enabled",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_reset_fade",
+      "gml": "ima_sound_reset_fade",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_reset_start_time",
+      "gml": "ima_sound_reset_start_time",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_reset_stop_time",
+      "gml": "ima_sound_reset_stop_time",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_reset_stop_time_and_fade",
+      "gml": "ima_sound_reset_stop_time_and_fade",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_seek_to_pcm_frame",
+      "gml": "ima_sound_seek_to_pcm_frame",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_seek_to_second",
+      "gml": "ima_sound_seek_to_second",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_attenuation_model",
+      "gml": "ima_sound_set_attenuation_model",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_cone",
+      "gml": "ima_sound_set_cone",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_direction",
+      "gml": "ima_sound_set_direction",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_directional_attenuation_factor",
+      "gml": "ima_sound_set_directional_attenuation_factor",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_doppler_factor",
+      "gml": "ima_sound_set_doppler_factor",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_end_callback",
+      "gml": "ima_sound_set_end_callback",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_fade_in_milliseconds",
+      "gml": "ima_sound_set_fade_in_milliseconds",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_fade_in_pcm_frames",
+      "gml": "ima_sound_set_fade_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_fade_start_in_milliseconds",
+      "gml": "ima_sound_set_fade_start_in_milliseconds",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_fade_start_in_pcm_frames",
+      "gml": "ima_sound_set_fade_start_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_looping",
+      "gml": "ima_sound_set_looping",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_max_distance",
+      "gml": "ima_sound_set_max_distance",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_max_gain",
+      "gml": "ima_sound_set_max_gain",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_min_distance",
+      "gml": "ima_sound_set_min_distance",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_min_gain",
+      "gml": "ima_sound_set_min_gain",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_pan",
+      "gml": "ima_sound_set_pan",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_pan_mode",
+      "gml": "ima_sound_set_pan_mode",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_pinned_listener_index",
+      "gml": "ima_sound_set_pinned_listener_index",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_pitch",
+      "gml": "ima_sound_set_pitch",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_position",
+      "gml": "ima_sound_set_position",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_positioning",
+      "gml": "ima_sound_set_positioning",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_rolloff",
+      "gml": "ima_sound_set_rolloff",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_spatialization_enabled",
+      "gml": "ima_sound_set_spatialization_enabled",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_start_time_in_milliseconds",
+      "gml": "ima_sound_set_start_time_in_milliseconds",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_start_time_in_pcm_frames",
+      "gml": "ima_sound_set_start_time_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_stop_time_in_milliseconds",
+      "gml": "ima_sound_set_stop_time_in_milliseconds",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_stop_time_in_pcm_frames",
+      "gml": "ima_sound_set_stop_time_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_stop_time_with_fade_in_milliseconds",
+      "gml": "ima_sound_set_stop_time_with_fade_in_milliseconds",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_stop_time_with_fade_in_pcm_frames",
+      "gml": "ima_sound_set_stop_time_with_fade_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_velocity",
+      "gml": "ima_sound_set_velocity",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_set_volume",
+      "gml": "ima_sound_set_volume",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_start",
+      "gml": "ima_sound_start",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_stop",
+      "gml": "ima_sound_stop",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_stop_with_fade_in_milliseconds",
+      "gml": "ima_sound_stop_with_fade_in_milliseconds",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_stop_with_fade_in_pcm_frames",
+      "gml": "ima_sound_stop_with_fade_in_pcm_frames",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_sound_uninit",
+      "gml": "ima_sound_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_config_init",
+      "gml": "ima_spatializer_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_get_attenuation_model",
+      "gml": "ima_spatializer_get_attenuation_model",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_get_cone",
+      "gml": "ima_spatializer_get_cone",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_get_direction",
+      "gml": "ima_spatializer_get_direction",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_get_directional_attenuation_factor",
+      "gml": "ima_spatializer_get_directional_attenuation_factor",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_get_doppler_factor",
+      "gml": "ima_spatializer_get_doppler_factor",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_get_heap_size",
+      "gml": "ima_spatializer_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_get_input_channels",
+      "gml": "ima_spatializer_get_input_channels",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_get_master_volume",
+      "gml": "ima_spatializer_get_master_volume",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_get_max_distance",
+      "gml": "ima_spatializer_get_max_distance",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_get_max_gain",
+      "gml": "ima_spatializer_get_max_gain",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_get_min_distance",
+      "gml": "ima_spatializer_get_min_distance",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_get_min_gain",
+      "gml": "ima_spatializer_get_min_gain",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_get_output_channels",
+      "gml": "ima_spatializer_get_output_channels",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_get_position",
+      "gml": "ima_spatializer_get_position",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_get_positioning",
+      "gml": "ima_spatializer_get_positioning",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_get_relative_position_and_direction",
+      "gml": "ima_spatializer_get_relative_position_and_direction",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_get_rolloff",
+      "gml": "ima_spatializer_get_rolloff",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_get_velocity",
+      "gml": "ima_spatializer_get_velocity",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_init",
+      "gml": "ima_spatializer_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_init_preallocated",
+      "gml": "ima_spatializer_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_listener_config_init",
+      "gml": "ima_spatializer_listener_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_listener_get_channel_map",
+      "gml": "ima_spatializer_listener_get_channel_map",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_listener_get_cone",
+      "gml": "ima_spatializer_listener_get_cone",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_listener_get_direction",
+      "gml": "ima_spatializer_listener_get_direction",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_listener_get_heap_size",
+      "gml": "ima_spatializer_listener_get_heap_size",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_listener_get_position",
+      "gml": "ima_spatializer_listener_get_position",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_listener_get_speed_of_sound",
+      "gml": "ima_spatializer_listener_get_speed_of_sound",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_listener_get_velocity",
+      "gml": "ima_spatializer_listener_get_velocity",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_listener_get_world_up",
+      "gml": "ima_spatializer_listener_get_world_up",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_listener_init",
+      "gml": "ima_spatializer_listener_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_listener_init_preallocated",
+      "gml": "ima_spatializer_listener_init_preallocated",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_listener_is_enabled",
+      "gml": "ima_spatializer_listener_is_enabled",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_listener_set_cone",
+      "gml": "ima_spatializer_listener_set_cone",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_listener_set_direction",
+      "gml": "ima_spatializer_listener_set_direction",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_listener_set_enabled",
+      "gml": "ima_spatializer_listener_set_enabled",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_listener_set_position",
+      "gml": "ima_spatializer_listener_set_position",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_listener_set_speed_of_sound",
+      "gml": "ima_spatializer_listener_set_speed_of_sound",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_listener_set_velocity",
+      "gml": "ima_spatializer_listener_set_velocity",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_listener_set_world_up",
+      "gml": "ima_spatializer_listener_set_world_up",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_listener_uninit",
+      "gml": "ima_spatializer_listener_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_process_pcm_frames",
+      "gml": "ima_spatializer_process_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_set_attenuation_model",
+      "gml": "ima_spatializer_set_attenuation_model",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_set_cone",
+      "gml": "ima_spatializer_set_cone",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_set_direction",
+      "gml": "ima_spatializer_set_direction",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_set_directional_attenuation_factor",
+      "gml": "ima_spatializer_set_directional_attenuation_factor",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_set_doppler_factor",
+      "gml": "ima_spatializer_set_doppler_factor",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_set_master_volume",
+      "gml": "ima_spatializer_set_master_volume",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_set_max_distance",
+      "gml": "ima_spatializer_set_max_distance",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_set_max_gain",
+      "gml": "ima_spatializer_set_max_gain",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_set_min_distance",
+      "gml": "ima_spatializer_set_min_distance",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_set_min_gain",
+      "gml": "ima_spatializer_set_min_gain",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_set_position",
+      "gml": "ima_spatializer_set_position",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_set_positioning",
+      "gml": "ima_spatializer_set_positioning",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_set_rolloff",
+      "gml": "ima_spatializer_set_rolloff",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_set_velocity",
+      "gml": "ima_spatializer_set_velocity",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spatializer_uninit",
+      "gml": "ima_spatializer_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spinlock_lock",
+      "gml": "ima_spinlock_lock",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spinlock_lock_noyield",
+      "gml": "ima_spinlock_lock_noyield",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_spinlock_unlock",
+      "gml": "ima_spinlock_unlock",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_splitter_node_config_init",
+      "gml": "ima_splitter_node_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_splitter_node_init",
+      "gml": "ima_splitter_node_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_splitter_node_uninit",
+      "gml": "ima_splitter_node_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_version",
+      "gml": "ima_version",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_version_string",
+      "gml": "ima_version_string",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_vfs_close",
+      "gml": "ima_vfs_close",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_vfs_info",
+      "gml": "ima_vfs_info",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_vfs_open",
+      "gml": "ima_vfs_open",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_vfs_open_and_read_file",
+      "gml": "ima_vfs_open_and_read_file",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_vfs_open_w",
+      "gml": "ima_vfs_open_w",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_vfs_read",
+      "gml": "ima_vfs_read",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_vfs_seek",
+      "gml": "ima_vfs_seek",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_vfs_tell",
+      "gml": "ima_vfs_tell",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_vfs_write",
+      "gml": "ima_vfs_write",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_volume_db_to_linear",
+      "gml": "ima_volume_db_to_linear",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_volume_linear_to_db",
+      "gml": "ima_volume_linear_to_db",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_waveform_config_init",
+      "gml": "ima_waveform_config_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_waveform_init",
+      "gml": "ima_waveform_init",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_waveform_read_pcm_frames",
+      "gml": "ima_waveform_read_pcm_frames",
+      "state": "implemented",
+      "adapter": "manual",
+      "reason": null
+    },
+    {
+      "upstream": "ma_waveform_seek_to_pcm_frame",
+      "gml": "ima_waveform_seek_to_pcm_frame",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_waveform_set_amplitude",
+      "gml": "ima_waveform_set_amplitude",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_waveform_set_frequency",
+      "gml": "ima_waveform_set_frequency",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_waveform_set_sample_rate",
+      "gml": "ima_waveform_set_sample_rate",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_waveform_set_type",
+      "gml": "ima_waveform_set_type",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    },
+    {
+      "upstream": "ma_waveform_uninit",
+      "gml": "ima_waveform_uninit",
+      "state": "implemented",
+      "adapter": "generated",
+      "reason": null
+    }
+  ]
+}

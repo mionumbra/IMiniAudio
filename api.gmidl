@@ -1,0 +1,11 @@
+[gml_api]
+module IMiniAudio;
+
+[global, bind = typed_gml]
+function ima_native_call(name : string, args : gmval, [type_hint = `buffer`] buffer : gmval, capacity : uint32) : gmval;
+
+[global, bind = typed_gml]
+function ima_native_shutdown() : unit;
+
+[global, bind = typed_gml]
+function ima_native_copy([type_hint = `buffer`] source : gmval, [type_hint = `buffer`] destination : gmval, sourceOffset : uint32, destinationOffset : uint32, bytes : uint32) : int32;

@@ -2,12 +2,15 @@
   "mcpServers": {
     "gamemaker-resource-tool": {
       "type": "stdio",
-      "command": "cmd",
+      "command": "python",
       "args": [
-        "/c",
-        "npx @gamemaker/gm-cli@latest resourcetool mcp"
+        "../tools/gm.py",
+        "resourcetool",
+        "mcp"
       ],
-      "env": {}
+      "env": {
+        "PYTHONUTF8": "1"
+      }
     }
   }
 }

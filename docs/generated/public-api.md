@@ -1,0 +1,936 @@
+# Public API
+
+Generated from pinned miniaudio 0.11.26 declarations. Use ima_buffer(buffer, byteOffset) for PCM and encoded bytes.
+
+Status-only calls preserve ma_result; output calls return a struct with result and named fields. Allocator arguments use the library default. Synchronous callbacks require native providers.
+
+- `ima_aligned_free(memory)`
+- `ima_aligned_malloc(bytes, alignment)`
+- `ima_apply_volume_factor_f32(samples, sampleCount, factor)`
+- `ima_apply_volume_factor_pcm_frames(frames, frameCount, format, channels, factor)`
+- `ima_apply_volume_factor_pcm_frames_f32(frames, frameCount, channels, factor)`
+- `ima_apply_volume_factor_pcm_frames_s16(frames, frameCount, channels, factor)`
+- `ima_apply_volume_factor_pcm_frames_s24(frames, frameCount, channels, factor)`
+- `ima_apply_volume_factor_pcm_frames_s32(frames, frameCount, channels, factor)`
+- `ima_apply_volume_factor_pcm_frames_u8(frames, frameCount, channels, factor)`
+- `ima_apply_volume_factor_s16(samples, sampleCount, factor)`
+- `ima_apply_volume_factor_s24(samples, sampleCount, factor)`
+- `ima_apply_volume_factor_s32(samples, sampleCount, factor)`
+- `ima_apply_volume_factor_u8(samples, sampleCount, factor)`
+- `ima_async_notification_event_init()`
+- `ima_async_notification_event_signal(notificationEvent)`
+- `ima_async_notification_event_uninit(notificationEvent)`
+- `ima_async_notification_event_wait(notificationEvent)`
+- `ima_async_notification_poll_init()`
+- `ima_async_notification_poll_is_signalled(notificationPoll)`
+- `ima_async_notification_signal(notification)`
+- `ima_audio_buffer_alloc_and_init(config)`
+- `ima_audio_buffer_at_end(audioBuffer)`
+- `ima_audio_buffer_get_available_frames(audioBuffer)`
+- `ima_audio_buffer_get_cursor_in_pcm_frames(audioBuffer)`
+- `ima_audio_buffer_get_length_in_pcm_frames(audioBuffer)`
+- `ima_audio_buffer_init(config)`
+- `ima_audio_buffer_init_copy(config)`
+- `ima_audio_buffer_map(audioBuffer, frameCount)`
+- `ima_audio_buffer_read_pcm_frames(source, framesOut, frameCount, loop)`
+- `ima_audio_buffer_ref_at_end(audioBufferRef)`
+- `ima_audio_buffer_ref_get_available_frames(audioBufferRef)`
+- `ima_audio_buffer_ref_get_cursor_in_pcm_frames(audioBufferRef)`
+- `ima_audio_buffer_ref_get_length_in_pcm_frames(audioBufferRef)`
+- `ima_audio_buffer_ref_init(format, channels, data, sizeInFrames)`
+- `ima_audio_buffer_ref_map(audioBufferRef, frameCount)`
+- `ima_audio_buffer_ref_read_pcm_frames(source, framesOut, frameCount, loop)`
+- `ima_audio_buffer_ref_seek_to_pcm_frame(audioBufferRef, frameIndex)`
+- `ima_audio_buffer_ref_set_data(audioBufferRef, data, sizeInFrames)`
+- `ima_audio_buffer_ref_uninit(audioBufferRef)`
+- `ima_audio_buffer_ref_unmap(audioBufferRef, frameCount)`
+- `ima_audio_buffer_seek_to_pcm_frame(audioBuffer, frameIndex)`
+- `ima_audio_buffer_uninit(audioBuffer)`
+- `ima_audio_buffer_uninit_and_free(audioBuffer)`
+- `ima_audio_buffer_unmap(audioBuffer, frameCount)`
+- `ima_biquad_clear_cache(bQ)`
+- `ima_biquad_config_init(format, channels, b0, b1, b2, a0, a1, a2)`
+- `ima_biquad_get_heap_size(config)`
+- `ima_biquad_get_latency(bQ)`
+- `ima_biquad_init(config)`
+- `ima_biquad_init_preallocated(config, heap)`
+- `ima_biquad_node_config_init(channels, b0, b1, b2, a0, a1, a2)`
+- `ima_biquad_node_init(nodeGraph, config)`
+- `ima_biquad_node_reinit(config, node)`
+- `ima_biquad_node_uninit(node)`
+- `ima_biquad_process_pcm_frames(processor, framesOut, framesIn, frameCount)`
+- `ima_biquad_reinit(config, bQ)`
+- `ima_biquad_uninit(bQ)`
+- `ima_blend_f32(out, inA, inB, factor, channels)`
+- `ima_bpf2_config_init(format, channels, sampleRate, cutoffFrequency, q)`
+- `ima_bpf2_get_heap_size(config)`
+- `ima_bpf2_get_latency(bPF)`
+- `ima_bpf2_init(config)`
+- `ima_bpf2_init_preallocated(config, heap)`
+- `ima_bpf2_process_pcm_frames(processor, framesOut, framesIn, frameCount)`
+- `ima_bpf2_reinit(config, bPF)`
+- `ima_bpf2_uninit(bPF)`
+- `ima_bpf_config_init(format, channels, sampleRate, cutoffFrequency, order)`
+- `ima_bpf_get_heap_size(config)`
+- `ima_bpf_get_latency(bPF)`
+- `ima_bpf_init(config)`
+- `ima_bpf_init_preallocated(config, heap)`
+- `ima_bpf_node_config_init(channels, sampleRate, cutoffFrequency, order)`
+- `ima_bpf_node_init(nodeGraph, config)`
+- `ima_bpf_node_reinit(config, node)`
+- `ima_bpf_node_uninit(node)`
+- `ima_bpf_process_pcm_frames(processor, framesOut, framesIn, frameCount)`
+- `ima_bpf_reinit(config, bPF)`
+- `ima_bpf_uninit(bPF)`
+- `ima_calculate_buffer_size_in_frames_from_descriptor(descriptor, nativeSampleRate, performanceProfile)`
+- `ima_calculate_buffer_size_in_frames_from_milliseconds(bufferSizeInMilliseconds, sampleRate)`
+- `ima_calculate_buffer_size_in_milliseconds_from_frames(bufferSizeInFrames, sampleRate)`
+- `ima_calloc(count, bytesEach)`
+- `ima_channel_converter_config_init(format, channelsIn, channelMapIn, channelsOut, channelMapOut, mixingMode)`
+- `ima_channel_converter_get_heap_size(config)`
+- `ima_channel_converter_get_input_channel_map(converter)`
+- `ima_channel_converter_get_output_channel_map(converter)`
+- `ima_channel_converter_init(config)`
+- `ima_channel_converter_init_preallocated(config, heap)`
+- `ima_channel_converter_process_pcm_frames(processor, framesOut, framesIn, frameCount)`
+- `ima_channel_converter_uninit(converter)`
+- `ima_channel_map_contains_channel_position(channels, channelMap, channelPosition)`
+- `ima_channel_map_copy(in, channels)`
+- `ima_channel_map_copy_or_default(in, channels)`
+- `ima_channel_map_find_channel_position(channels, channelMap, channelPosition)`
+- `ima_channel_map_get_channel(channelMap, channelCount, channelIndex)`
+- `ima_channel_map_init_blank(channels)`
+- `ima_channel_map_init_standard(standardChannelMap, channels)`
+- `ima_channel_map_is_blank(channelMap, channels)`
+- `ima_channel_map_is_equal(channelMapA, channelMapB, channels)`
+- `ima_channel_map_is_valid(channelMap, channels)`
+- `ima_channel_map_to_string(channelMap, channels)`
+- `ima_channel_position_to_string(channel)`
+- `ima_clip_pcm_frames(dst, src, frameCount, format, channels)`
+- `ima_clip_samples_f32(dst, src, count)`
+- `ima_clip_samples_s16(dst, src, count)`
+- `ima_clip_samples_s24(dst, src, count)`
+- `ima_clip_samples_s32(dst, src, count)`
+- `ima_clip_samples_u8(dst, src, count)`
+- `ima_context_config_init()`
+- `ima_context_enumerate_devices(context, callback, userData)`
+- `ima_context_get_device_info(context, deviceType, deviceID, deviceInfo)`
+- `ima_context_get_devices(context, offset, limit)`
+- `ima_context_get_log(context)`
+- `ima_context_init(backends, config)`
+- `ima_context_is_loopback_supported(context)`
+- `ima_context_sizeof()`
+- `ima_context_uninit(context)`
+- `ima_convert_frames(out, frameCountOut, formatOut, channelsOut, sampleRateOut, in, frameCountIn, formatIn, channelsIn, sampleRateIn)`
+- `ima_convert_frames_ex(out, frameCountOut, in, frameCountIn, config)`
+- `ima_convert_pcm_frames_format(out, formatOut, in, formatIn, frameCount, channels, ditherMode)`
+- `ima_copy_and_apply_volume_and_clip_pcm_frames(dst, src, frameCount, format, channels, volume)`
+- `ima_copy_and_apply_volume_and_clip_samples_f32(dst, src, count, volume)`
+- `ima_copy_and_apply_volume_and_clip_samples_s16(dst, src, count, volume)`
+- `ima_copy_and_apply_volume_and_clip_samples_s24(dst, src, count, volume)`
+- `ima_copy_and_apply_volume_and_clip_samples_s32(dst, src, count, volume)`
+- `ima_copy_and_apply_volume_and_clip_samples_u8(dst, src, count, volume)`
+- `ima_copy_and_apply_volume_factor_f32(samplesOut, samplesIn, sampleCount, factor)`
+- `ima_copy_and_apply_volume_factor_pcm_frames(framesOut, framesIn, frameCount, format, channels, factor)`
+- `ima_copy_and_apply_volume_factor_pcm_frames_f32(framesOut, framesIn, frameCount, channels, factor)`
+- `ima_copy_and_apply_volume_factor_pcm_frames_s16(framesOut, framesIn, frameCount, channels, factor)`
+- `ima_copy_and_apply_volume_factor_pcm_frames_s24(framesOut, framesIn, frameCount, channels, factor)`
+- `ima_copy_and_apply_volume_factor_pcm_frames_s32(framesOut, framesIn, frameCount, channels, factor)`
+- `ima_copy_and_apply_volume_factor_pcm_frames_u8(framesOut, framesIn, frameCount, channels, factor)`
+- `ima_copy_and_apply_volume_factor_per_channel_f32(framesOut, framesIn, frameCount, channels, channelGains)`
+- `ima_copy_and_apply_volume_factor_s16(samplesOut, samplesIn, sampleCount, factor)`
+- `ima_copy_and_apply_volume_factor_s24(samplesOut, samplesIn, sampleCount, factor)`
+- `ima_copy_and_apply_volume_factor_s32(samplesOut, samplesIn, sampleCount, factor)`
+- `ima_copy_and_apply_volume_factor_u8(samplesOut, samplesIn, sampleCount, factor)`
+- `ima_copy_pcm_frames(destination, source, frameCount, format, channels)`
+- `ima_data_converter_config_init(formatIn, formatOut, channelsIn, channelsOut, sampleRateIn, sampleRateOut)`
+- `ima_data_converter_config_init_default()`
+- `ima_data_converter_get_expected_output_frame_count(converter, inputFrameCount)`
+- `ima_data_converter_get_heap_size(config)`
+- `ima_data_converter_get_input_channel_map(converter)`
+- `ima_data_converter_get_input_latency(converter)`
+- `ima_data_converter_get_output_channel_map(converter)`
+- `ima_data_converter_get_output_latency(converter)`
+- `ima_data_converter_get_required_input_frame_count(converter, outputFrameCount)`
+- `ima_data_converter_init(config)`
+- `ima_data_converter_init_preallocated(config, heap)`
+- `ima_data_converter_process_pcm_frames(converter, framesIn, frameCountIn, framesOut, frameCountOut)`
+- `ima_data_converter_reset(converter)`
+- `ima_data_converter_set_rate(converter, sampleRateIn, sampleRateOut)`
+- `ima_data_converter_set_rate_ratio(converter, ratioInOut)`
+- `ima_data_converter_uninit(converter)`
+- `ima_data_source_config_init()`
+- `ima_data_source_get_current(dataSource)`
+- `ima_data_source_get_cursor_in_pcm_frames(dataSource)`
+- `ima_data_source_get_cursor_in_seconds(dataSource)`
+- `ima_data_source_get_data_format(object)`
+- `ima_data_source_get_length_in_pcm_frames(dataSource)`
+- `ima_data_source_get_length_in_seconds(dataSource)`
+- `ima_data_source_get_loop_point_in_pcm_frames(dataSource)`
+- `ima_data_source_get_next(dataSource)`
+- `ima_data_source_get_next_callback(dataSource)`
+- `ima_data_source_get_range_in_pcm_frames(dataSource)`
+- `ima_data_source_init(config)`
+- `ima_data_source_is_looping(dataSource)`
+- `ima_data_source_node_config_init(dataSource)`
+- `ima_data_source_node_init(nodeGraph, config)`
+- `ima_data_source_node_is_looping(dataSourceNode)`
+- `ima_data_source_node_set_looping(dataSourceNode, isLooping)`
+- `ima_data_source_node_uninit(dataSourceNode)`
+- `ima_data_source_read_pcm_frames(dataSource, framesOut, frameCount)`
+- `ima_data_source_seek_pcm_frames(dataSource, frameCount)`
+- `ima_data_source_seek_seconds(dataSource, secondCount)`
+- `ima_data_source_seek_to_pcm_frame(dataSource, frameIndex)`
+- `ima_data_source_seek_to_second(dataSource, seekPointInSeconds)`
+- `ima_data_source_set_current(dataSource, currentDataSource)`
+- `ima_data_source_set_loop_point_in_pcm_frames(dataSource, loopBegInFrames, loopEndInFrames)`
+- `ima_data_source_set_looping(dataSource, isLooping)`
+- `ima_data_source_set_next(dataSource, nextDataSource)`
+- `ima_data_source_set_next_callback(dataSource, onGetNext)`
+- `ima_data_source_set_range_in_pcm_frames(dataSource, rangeBegInFrames, rangeEndInFrames)`
+- `ima_data_source_uninit(dataSource)`
+- `ima_decode_file(filePath, config)`
+- `ima_decode_from_vfs(vfs, filePath, config)`
+- `ima_decode_memory(data, dataSize, config)`
+- `ima_decoder_config_init(outputFormat, outputChannels, outputSampleRate)`
+- `ima_decoder_config_init_default()`
+- `ima_decoder_get_available_frames(decoder)`
+- `ima_decoder_get_cursor_in_pcm_frames(decoder)`
+- `ima_decoder_get_data_format(object)`
+- `ima_decoder_get_length_in_pcm_frames(decoder)`
+- `ima_decoder_init(onRead, onSeek, userData, config)`
+- `ima_decoder_init_file(filePath, config)`
+- `ima_decoder_init_file_w(filePath, config)`
+- `ima_decoder_init_memory(data, dataSize, config)`
+- `ima_decoder_init_vfs(vFS, filePath, config)`
+- `ima_decoder_init_vfs_w(vFS, filePath, config)`
+- `ima_decoder_read_pcm_frames(decoder, framesOut, frameCount)`
+- `ima_decoder_seek_to_pcm_frame(decoder, frameIndex)`
+- `ima_decoder_uninit(decoder)`
+- `ima_decoding_backend_config_init(preferredFormat, seekPointCount)`
+- `ima_default_vfs_init()`
+- `ima_deinterleave_pcm_frames(format, channels, frameCount, interleavedPCMFrames, ppDeinterleavedPCMFrames)`
+- `ima_delay_config_init(channels, sampleRate, delayInFrames, decay)`
+- `ima_delay_get_decay(delay)`
+- `ima_delay_get_dry(delay)`
+- `ima_delay_get_wet(delay)`
+- `ima_delay_init(config)`
+- `ima_delay_node_config_init(channels, sampleRate, delayInFrames, decay)`
+- `ima_delay_node_get_decay(delayNode)`
+- `ima_delay_node_get_dry(delayNode)`
+- `ima_delay_node_get_wet(delayNode)`
+- `ima_delay_node_init(nodeGraph, config)`
+- `ima_delay_node_set_decay(delayNode, value)`
+- `ima_delay_node_set_dry(delayNode, value)`
+- `ima_delay_node_set_wet(delayNode, value)`
+- `ima_delay_node_uninit(delayNode)`
+- `ima_delay_process_pcm_frames(processor, framesOut, framesIn, frameCount)`
+- `ima_delay_set_decay(delay, value)`
+- `ima_delay_set_dry(delay, value)`
+- `ima_delay_set_wet(delay, value)`
+- `ima_delay_uninit(delay)`
+- `ima_device_config_init(deviceType)`
+- `ima_device_get_context(device)`
+- `ima_device_get_info(device, type)`
+- `ima_device_get_log(device)`
+- `ima_device_get_master_volume(device)`
+- `ima_device_get_master_volume_db(device)`
+- `ima_device_get_name(device, type)`
+- `ima_device_get_state(device)`
+- `ima_device_handle_backend_data_callback(device, output, input, frameCount)`
+- `ima_device_id_equal(a, b)`
+- `ima_device_init(context, config, playbackQueue, captureQueue)`
+- `ima_device_init_ex(backends, contextConfig, config)`
+- `ima_device_is_started(device)`
+- `ima_device_job_thread_config_init()`
+- `ima_device_job_thread_init(config)`
+- `ima_device_job_thread_next(jobThread, job)`
+- `ima_device_job_thread_post(jobThread, job)`
+- `ima_device_job_thread_uninit(jobThread)`
+- `ima_device_post_init(device, deviceType, playbackDescriptor, captureDescriptor)`
+- `ima_device_set_master_volume(device, volume)`
+- `ima_device_set_master_volume_db(device, gainDB)`
+- `ima_device_start(device)`
+- `ima_device_stop(device)`
+- `ima_device_uninit(device)`
+- `ima_duplex_rb_init(captureFormat, captureChannels, sampleRate, captureInternalSampleRate, captureInternalPeriodSizeInFrames)`
+- `ima_duplex_rb_uninit(rB)`
+- `ima_encoder_config_init(encodingFormat, format, channels, sampleRate)`
+- `ima_encoder_init(onWrite, onSeek, userData, config)`
+- `ima_encoder_init_file(filePath, config)`
+- `ima_encoder_init_file_w(filePath, config)`
+- `ima_encoder_init_vfs(vFS, filePath, config)`
+- `ima_encoder_init_vfs_w(vFS, filePath, config)`
+- `ima_encoder_uninit(encoder)`
+- `ima_encoder_write_pcm_frames(encoder, framesIn, frameCount)`
+- `ima_engine_config_init()`
+- `ima_engine_find_closest_listener(engine, absolutePosX, absolutePosY, absolutePosZ)`
+- `ima_engine_get_channels(engine)`
+- `ima_engine_get_device(engine)`
+- `ima_engine_get_endpoint(engine)`
+- `ima_engine_get_gain_db(engine)`
+- `ima_engine_get_listener_count(engine)`
+- `ima_engine_get_log(engine)`
+- `ima_engine_get_node_graph(engine)`
+- `ima_engine_get_resource_manager(engine)`
+- `ima_engine_get_sample_rate(engine)`
+- `ima_engine_get_time(engine)`
+- `ima_engine_get_time_in_milliseconds(engine)`
+- `ima_engine_get_time_in_pcm_frames(engine)`
+- `ima_engine_get_volume(engine)`
+- `ima_engine_init(config)`
+- `ima_engine_listener_get_cone(engine, listenerIndex)`
+- `ima_engine_listener_get_direction(engine, listenerIndex)`
+- `ima_engine_listener_get_position(engine, listenerIndex)`
+- `ima_engine_listener_get_velocity(engine, listenerIndex)`
+- `ima_engine_listener_get_world_up(engine, listenerIndex)`
+- `ima_engine_listener_is_enabled(engine, listenerIndex)`
+- `ima_engine_listener_set_cone(engine, listenerIndex, innerAngleInRadians, outerAngleInRadians, outerGain)`
+- `ima_engine_listener_set_direction(engine, listenerIndex, x, y, z)`
+- `ima_engine_listener_set_enabled(engine, listenerIndex, isEnabled)`
+- `ima_engine_listener_set_position(engine, listenerIndex, x, y, z)`
+- `ima_engine_listener_set_velocity(engine, listenerIndex, x, y, z)`
+- `ima_engine_listener_set_world_up(engine, listenerIndex, x, y, z)`
+- `ima_engine_node_config_init(engine, type, flags)`
+- `ima_engine_node_get_heap_size(config)`
+- `ima_engine_node_init(config)`
+- `ima_engine_node_init_preallocated(config, heap)`
+- `ima_engine_node_uninit(engineNode)`
+- `ima_engine_play_sound(engine, filePath, group)`
+- `ima_engine_play_sound_ex(engine, filePath, node, nodeInputBusIndex)`
+- `ima_engine_read_pcm_frames(engine, framesOut, frameCount)`
+- `ima_engine_set_gain_db(engine, gainDB)`
+- `ima_engine_set_time(engine, globalTime)`
+- `ima_engine_set_time_in_milliseconds(engine, globalTime)`
+- `ima_engine_set_time_in_pcm_frames(engine, globalTime)`
+- `ima_engine_set_volume(engine, volume)`
+- `ima_engine_start(engine)`
+- `ima_engine_stop(engine)`
+- `ima_engine_uninit(engine)`
+- `ima_event_init()`
+- `ima_event_signal(object)`
+- `ima_event_uninit(object)`
+- `ima_event_wait(object)`
+- `ima_fader_config_init(format, channels, sampleRate)`
+- `ima_fader_get_current_volume(fader)`
+- `ima_fader_get_data_format(fader)`
+- `ima_fader_init(config)`
+- `ima_fader_process_pcm_frames(processor, framesOut, framesIn, frameCount)`
+- `ima_fader_set_fade(fader, volumeBeg, volumeEnd, lengthInFrames)`
+- `ima_fader_set_fade_ex(fader, volumeBeg, volumeEnd, lengthInFrames, startOffsetInFrames)`
+- `ima_fence_acquire(fence)`
+- `ima_fence_init()`
+- `ima_fence_release(fence)`
+- `ima_fence_uninit(fence)`
+- `ima_fence_wait(fence)`
+- `ima_free(memory)`
+- `ima_gainer_config_init(channels, smoothTimeInFrames)`
+- `ima_gainer_get_heap_size(config)`
+- `ima_gainer_get_master_volume(gainer)`
+- `ima_gainer_init(config)`
+- `ima_gainer_init_preallocated(config, heap)`
+- `ima_gainer_process_pcm_frames(processor, framesOut, framesIn, frameCount)`
+- `ima_gainer_set_gain(gainer, newGain)`
+- `ima_gainer_set_gains(gainer, gains)`
+- `ima_gainer_set_master_volume(gainer, volume)`
+- `ima_gainer_uninit(gainer)`
+- `ima_get_backend_from_name(backendName)`
+- `ima_get_backend_name(backend)`
+- `ima_get_bytes_per_sample(format)`
+- `ima_get_enabled_backends()`
+- `ima_get_format_name(format)`
+- `ima_hishelf2_config_init(format, channels, sampleRate, gainDB, shelfSlope, frequency)`
+- `ima_hishelf2_get_heap_size(config)`
+- `ima_hishelf2_get_latency(filter)`
+- `ima_hishelf2_init(config)`
+- `ima_hishelf2_init_preallocated(config, heap)`
+- `ima_hishelf2_process_pcm_frames(processor, framesOut, framesIn, frameCount)`
+- `ima_hishelf2_reinit(config, filter)`
+- `ima_hishelf2_uninit(filter)`
+- `ima_hishelf_node_config_init(channels, sampleRate, gainDB, q, frequency)`
+- `ima_hishelf_node_init(nodeGraph, config)`
+- `ima_hishelf_node_reinit(config, node)`
+- `ima_hishelf_node_uninit(node)`
+- `ima_hpf1_config_init(format, channels, sampleRate, cutoffFrequency)`
+- `ima_hpf1_get_heap_size(config)`
+- `ima_hpf1_get_latency(hPF)`
+- `ima_hpf1_init(config)`
+- `ima_hpf1_init_preallocated(config, heap)`
+- `ima_hpf1_process_pcm_frames(processor, framesOut, framesIn, frameCount)`
+- `ima_hpf1_reinit(config, hPF)`
+- `ima_hpf1_uninit(hPF)`
+- `ima_hpf2_config_init(format, channels, sampleRate, cutoffFrequency, q)`
+- `ima_hpf2_get_heap_size(config)`
+- `ima_hpf2_get_latency(hPF)`
+- `ima_hpf2_init(config)`
+- `ima_hpf2_init_preallocated(config, heap)`
+- `ima_hpf2_process_pcm_frames(processor, framesOut, framesIn, frameCount)`
+- `ima_hpf2_reinit(config, hPF)`
+- `ima_hpf2_uninit(hPF)`
+- `ima_hpf_config_init(format, channels, sampleRate, cutoffFrequency, order)`
+- `ima_hpf_get_heap_size(config)`
+- `ima_hpf_get_latency(hPF)`
+- `ima_hpf_init(config)`
+- `ima_hpf_init_preallocated(config, heap)`
+- `ima_hpf_node_config_init(channels, sampleRate, cutoffFrequency, order)`
+- `ima_hpf_node_init(nodeGraph, config)`
+- `ima_hpf_node_reinit(config, node)`
+- `ima_hpf_node_uninit(node)`
+- `ima_hpf_process_pcm_frames(processor, framesOut, framesIn, frameCount)`
+- `ima_hpf_reinit(config, hPF)`
+- `ima_hpf_uninit(hPF)`
+- `ima_interleave_pcm_frames(format, channels, frameCount, ppDeinterleavedPCMFrames, interleavedPCMFrames)`
+- `ima_is_backend_enabled(backend)`
+- `ima_is_loopback_supported(backend)`
+- `ima_job_init(code)`
+- `ima_job_process(job)`
+- `ima_job_queue_config_init(flags, capacity)`
+- `ima_job_queue_get_heap_size(config)`
+- `ima_job_queue_init(config)`
+- `ima_job_queue_init_preallocated(config, heap)`
+- `ima_job_queue_next(queue)`
+- `ima_job_queue_post(queue, job)`
+- `ima_job_queue_uninit(queue)`
+- `ima_linear_resampler_config_init(format, channels, sampleRateIn, sampleRateOut)`
+- `ima_linear_resampler_get_expected_output_frame_count(resampler, inputFrameCount)`
+- `ima_linear_resampler_get_heap_size(config)`
+- `ima_linear_resampler_get_input_latency(resampler)`
+- `ima_linear_resampler_get_output_latency(resampler)`
+- `ima_linear_resampler_get_required_input_frame_count(resampler, outputFrameCount)`
+- `ima_linear_resampler_init(config)`
+- `ima_linear_resampler_init_preallocated(config, heap)`
+- `ima_linear_resampler_process_pcm_frames(converter, framesIn, frameCountIn, framesOut, frameCountOut)`
+- `ima_linear_resampler_reset(resampler)`
+- `ima_linear_resampler_set_rate(resampler, sampleRateIn, sampleRateOut)`
+- `ima_linear_resampler_set_rate_ratio(resampler, ratioInOut)`
+- `ima_linear_resampler_uninit(resampler)`
+- `ima_log_callback_init(callback, userData)`
+- `ima_log_init()`
+- `ima_log_level_to_string(logLevel)`
+- `ima_log_post(log, level, message)`
+- `ima_log_postf(log, level, format, values)`
+- `ima_log_postv(log, level, format, nativeVaListProvider)`
+- `ima_log_register_callback(log, callback)`
+- `ima_log_uninit(log)`
+- `ima_log_unregister_callback(log, callback)`
+- `ima_loshelf2_config_init(format, channels, sampleRate, gainDB, shelfSlope, frequency)`
+- `ima_loshelf2_get_heap_size(config)`
+- `ima_loshelf2_get_latency(filter)`
+- `ima_loshelf2_init(config)`
+- `ima_loshelf2_init_preallocated(config, heap)`
+- `ima_loshelf2_process_pcm_frames(processor, framesOut, framesIn, frameCount)`
+- `ima_loshelf2_reinit(config, filter)`
+- `ima_loshelf2_uninit(filter)`
+- `ima_loshelf_node_config_init(channels, sampleRate, gainDB, q, frequency)`
+- `ima_loshelf_node_init(nodeGraph, config)`
+- `ima_loshelf_node_reinit(config, node)`
+- `ima_loshelf_node_uninit(node)`
+- `ima_lpf1_clear_cache(lPF)`
+- `ima_lpf1_config_init(format, channels, sampleRate, cutoffFrequency)`
+- `ima_lpf1_get_heap_size(config)`
+- `ima_lpf1_get_latency(lPF)`
+- `ima_lpf1_init(config)`
+- `ima_lpf1_init_preallocated(config, heap)`
+- `ima_lpf1_process_pcm_frames(processor, framesOut, framesIn, frameCount)`
+- `ima_lpf1_reinit(config, lPF)`
+- `ima_lpf1_uninit(lPF)`
+- `ima_lpf2_clear_cache(lPF)`
+- `ima_lpf2_config_init(format, channels, sampleRate, cutoffFrequency, q)`
+- `ima_lpf2_get_heap_size(config)`
+- `ima_lpf2_get_latency(lPF)`
+- `ima_lpf2_init(config)`
+- `ima_lpf2_init_preallocated(config, heap)`
+- `ima_lpf2_process_pcm_frames(processor, framesOut, framesIn, frameCount)`
+- `ima_lpf2_reinit(config, lPF)`
+- `ima_lpf2_uninit(lPF)`
+- `ima_lpf_clear_cache(lPF)`
+- `ima_lpf_config_init(format, channels, sampleRate, cutoffFrequency, order)`
+- `ima_lpf_get_heap_size(config)`
+- `ima_lpf_get_latency(lPF)`
+- `ima_lpf_init(config)`
+- `ima_lpf_init_preallocated(config, heap)`
+- `ima_lpf_node_config_init(channels, sampleRate, cutoffFrequency, order)`
+- `ima_lpf_node_init(nodeGraph, config)`
+- `ima_lpf_node_reinit(config, node)`
+- `ima_lpf_node_uninit(node)`
+- `ima_lpf_process_pcm_frames(processor, framesOut, framesIn, frameCount)`
+- `ima_lpf_reinit(config, lPF)`
+- `ima_lpf_uninit(lPF)`
+- `ima_malloc(bytes)`
+- `ima_mix_pcm_frames_f32(dst, src, frameCount, channels, volume)`
+- `ima_mutex_init()`
+- `ima_mutex_lock(object)`
+- `ima_mutex_uninit(object)`
+- `ima_mutex_unlock(object)`
+- `ima_node_attach_output_bus(node, outputBusIndex, otherNode, otherNodeInputBusIndex)`
+- `ima_node_config_init()`
+- `ima_node_detach_all_output_buses(node)`
+- `ima_node_detach_output_bus(node, outputBusIndex)`
+- `ima_node_get_heap_size(nodeGraph, config)`
+- `ima_node_get_input_bus_count(node)`
+- `ima_node_get_input_channels(node, inputBusIndex)`
+- `ima_node_get_node_graph(node)`
+- `ima_node_get_output_bus_count(node)`
+- `ima_node_get_output_bus_volume(node, outputBusIndex)`
+- `ima_node_get_output_channels(node, outputBusIndex)`
+- `ima_node_get_state(node)`
+- `ima_node_get_state_by_time(node, globalTime)`
+- `ima_node_get_state_by_time_range(node, globalTimeBeg, globalTimeEnd)`
+- `ima_node_get_state_time(node, state)`
+- `ima_node_get_time(node)`
+- `ima_node_graph_config_init(channels)`
+- `ima_node_graph_get_channels(nodeGraph)`
+- `ima_node_graph_get_endpoint(nodeGraph)`
+- `ima_node_graph_get_processing_size_in_frames(nodeGraph)`
+- `ima_node_graph_get_time(nodeGraph)`
+- `ima_node_graph_init(config)`
+- `ima_node_graph_read_pcm_frames(nodeGraph, framesOut, frameCount)`
+- `ima_node_graph_set_time(nodeGraph, globalTime)`
+- `ima_node_graph_uninit(nodeGraph)`
+- `ima_node_init(nodeGraph, config)`
+- `ima_node_init_preallocated(nodegraph, config, heap)`
+- `ima_node_set_output_bus_volume(node, outputBusIndex, volume)`
+- `ima_node_set_state(node, state)`
+- `ima_node_set_state_time(node, state, globalTime)`
+- `ima_node_set_time(node, localTime)`
+- `ima_node_uninit(node)`
+- `ima_noise_config_init(format, channels, type, seed, amplitude)`
+- `ima_noise_get_heap_size(config)`
+- `ima_noise_init(config)`
+- `ima_noise_init_preallocated(config, heap)`
+- `ima_noise_read_pcm_frames(noise, framesOut, frameCount)`
+- `ima_noise_set_amplitude(noise, amplitude)`
+- `ima_noise_set_seed(noise, seed)`
+- `ima_noise_set_type(noise, type)`
+- `ima_noise_uninit(noise)`
+- `ima_notch2_config_init(format, channels, sampleRate, q, frequency)`
+- `ima_notch2_get_heap_size(config)`
+- `ima_notch2_get_latency(filter)`
+- `ima_notch2_init(config)`
+- `ima_notch2_init_preallocated(config, heap)`
+- `ima_notch2_process_pcm_frames(processor, framesOut, framesIn, frameCount)`
+- `ima_notch2_reinit(config, filter)`
+- `ima_notch2_uninit(filter)`
+- `ima_notch_node_config_init(channels, sampleRate, q, frequency)`
+- `ima_notch_node_init(nodeGraph, config)`
+- `ima_notch_node_reinit(config, node)`
+- `ima_notch_node_uninit(node)`
+- `ima_offset_pcm_frames_const_ptr(memory, offsetInFrames, format, channels)`
+- `ima_offset_pcm_frames_ptr(memory, offsetInFrames, format, channels)`
+- `ima_paged_audio_buffer_config_init(data)`
+- `ima_paged_audio_buffer_data_allocate_and_append_page(data, pageSizeInFrames, initialData)`
+- `ima_paged_audio_buffer_data_allocate_page(data, pageSizeInFrames, initialData)`
+- `ima_paged_audio_buffer_data_append_page(data, page)`
+- `ima_paged_audio_buffer_data_free_page(data, page)`
+- `ima_paged_audio_buffer_data_get_head(data)`
+- `ima_paged_audio_buffer_data_get_length_in_pcm_frames(data)`
+- `ima_paged_audio_buffer_data_get_tail(data)`
+- `ima_paged_audio_buffer_data_init(format, channels)`
+- `ima_paged_audio_buffer_data_uninit(data)`
+- `ima_paged_audio_buffer_get_cursor_in_pcm_frames(pagedAudioBuffer)`
+- `ima_paged_audio_buffer_get_length_in_pcm_frames(pagedAudioBuffer)`
+- `ima_paged_audio_buffer_init(config)`
+- `ima_paged_audio_buffer_read_pcm_frames(source, framesOut, frameCount)`
+- `ima_paged_audio_buffer_seek_to_pcm_frame(pagedAudioBuffer, frameIndex)`
+- `ima_paged_audio_buffer_uninit(pagedAudioBuffer)`
+- `ima_panner_config_init(format, channels)`
+- `ima_panner_get_mode(panner)`
+- `ima_panner_get_pan(panner)`
+- `ima_panner_init(config)`
+- `ima_panner_process_pcm_frames(processor, framesOut, framesIn, frameCount)`
+- `ima_panner_set_mode(panner, mode)`
+- `ima_panner_set_pan(panner, pan)`
+- `ima_pcm_convert(out, formatOut, input, formatIn, sampleCount, ditherMode)`
+- `ima_pcm_f32_to_s16(out, input, sampleCount, ditherMode)`
+- `ima_pcm_f32_to_s24(out, input, sampleCount, ditherMode)`
+- `ima_pcm_f32_to_s32(out, input, sampleCount, ditherMode)`
+- `ima_pcm_f32_to_u8(out, input, sampleCount, ditherMode)`
+- `ima_pcm_rb_acquire_read(ringBuffer, count)`
+- `ima_pcm_rb_acquire_write(ringBuffer, count)`
+- `ima_pcm_rb_available_read(ringBuffer)`
+- `ima_pcm_rb_available_write(ringBuffer)`
+- `ima_pcm_rb_commit_read(ringBuffer, count)`
+- `ima_pcm_rb_commit_write(ringBuffer, count)`
+- `ima_pcm_rb_get_channels(ringBuffer)`
+- `ima_pcm_rb_get_format(ringBuffer)`
+- `ima_pcm_rb_get_sample_rate(ringBuffer)`
+- `ima_pcm_rb_get_subbuffer_offset(ringBuffer, subbufferIndex)`
+- `ima_pcm_rb_get_subbuffer_ptr(ringBuffer, subbufferIndex, memory)`
+- `ima_pcm_rb_get_subbuffer_size(ringBuffer)`
+- `ima_pcm_rb_get_subbuffer_stride(ringBuffer)`
+- `ima_pcm_rb_init(format, channels, capacity, memory)`
+- `ima_pcm_rb_init_ex(format, channels, subbufferSize, subbufferCount, subbufferStride, memory)`
+- `ima_pcm_rb_pointer_distance(ringBuffer)`
+- `ima_pcm_rb_reset(ringBuffer)`
+- `ima_pcm_rb_seek_read(ringBuffer, offsetInFrames)`
+- `ima_pcm_rb_seek_write(ringBuffer, offsetInFrames)`
+- `ima_pcm_rb_set_sample_rate(ringBuffer, sampleRate)`
+- `ima_pcm_rb_uninit(ringBuffer)`
+- `ima_pcm_s16_to_f32(out, input, sampleCount, ditherMode)`
+- `ima_pcm_s16_to_s24(out, input, sampleCount, ditherMode)`
+- `ima_pcm_s16_to_s32(out, input, sampleCount, ditherMode)`
+- `ima_pcm_s16_to_u8(out, input, sampleCount, ditherMode)`
+- `ima_pcm_s24_to_f32(out, input, sampleCount, ditherMode)`
+- `ima_pcm_s24_to_s16(out, input, sampleCount, ditherMode)`
+- `ima_pcm_s24_to_s32(out, input, sampleCount, ditherMode)`
+- `ima_pcm_s24_to_u8(out, input, sampleCount, ditherMode)`
+- `ima_pcm_s32_to_f32(out, input, sampleCount, ditherMode)`
+- `ima_pcm_s32_to_s16(out, input, sampleCount, ditherMode)`
+- `ima_pcm_s32_to_s24(out, input, sampleCount, ditherMode)`
+- `ima_pcm_s32_to_u8(out, input, sampleCount, ditherMode)`
+- `ima_pcm_u8_to_f32(out, input, sampleCount, ditherMode)`
+- `ima_pcm_u8_to_s16(out, input, sampleCount, ditherMode)`
+- `ima_pcm_u8_to_s24(out, input, sampleCount, ditherMode)`
+- `ima_pcm_u8_to_s32(out, input, sampleCount, ditherMode)`
+- `ima_peak2_config_init(format, channels, sampleRate, gainDB, q, frequency)`
+- `ima_peak2_get_heap_size(config)`
+- `ima_peak2_get_latency(filter)`
+- `ima_peak2_init(config)`
+- `ima_peak2_init_preallocated(config, heap)`
+- `ima_peak2_process_pcm_frames(processor, framesOut, framesIn, frameCount)`
+- `ima_peak2_reinit(config, filter)`
+- `ima_peak2_uninit(filter)`
+- `ima_peak_node_config_init(channels, sampleRate, gainDB, q, frequency)`
+- `ima_peak_node_init(nodeGraph, config)`
+- `ima_peak_node_reinit(config, node)`
+- `ima_peak_node_uninit(node)`
+- `ima_pulsewave_config_init(format, channels, sampleRate, dutyCycle, amplitude, frequency)`
+- `ima_pulsewave_init(config)`
+- `ima_pulsewave_read_pcm_frames(source, framesOut, frameCount)`
+- `ima_pulsewave_seek_to_pcm_frame(waveform, frameIndex)`
+- `ima_pulsewave_set_amplitude(waveform, amplitude)`
+- `ima_pulsewave_set_duty_cycle(waveform, dutyCycle)`
+- `ima_pulsewave_set_frequency(waveform, frequency)`
+- `ima_pulsewave_set_sample_rate(waveform, sampleRate)`
+- `ima_pulsewave_uninit(waveform)`
+- `ima_rb_acquire_read(ringBuffer, count)`
+- `ima_rb_acquire_write(ringBuffer, count)`
+- `ima_rb_available_read(ringBuffer)`
+- `ima_rb_available_write(ringBuffer)`
+- `ima_rb_commit_read(ringBuffer, count)`
+- `ima_rb_commit_write(ringBuffer, count)`
+- `ima_rb_get_subbuffer_offset(ringBuffer, subbufferIndex)`
+- `ima_rb_get_subbuffer_ptr(ringBuffer, subbufferIndex, memory)`
+- `ima_rb_get_subbuffer_size(ringBuffer)`
+- `ima_rb_get_subbuffer_stride(ringBuffer)`
+- `ima_rb_init(capacity, memory)`
+- `ima_rb_init_ex(subbufferSize, subbufferCount, subbufferStride, memory)`
+- `ima_rb_pointer_distance(ringBuffer)`
+- `ima_rb_reset(ringBuffer)`
+- `ima_rb_seek_read(ringBuffer, offsetInBytes)`
+- `ima_rb_seek_write(ringBuffer, offsetInBytes)`
+- `ima_rb_uninit(ringBuffer)`
+- `ima_realloc(memory, bytes)`
+- `ima_resampler_config_init(format, channels, sampleRateIn, sampleRateOut, algorithm)`
+- `ima_resampler_get_expected_output_frame_count(resampler, inputFrameCount)`
+- `ima_resampler_get_heap_size(config)`
+- `ima_resampler_get_input_latency(resampler)`
+- `ima_resampler_get_output_latency(resampler)`
+- `ima_resampler_get_required_input_frame_count(resampler, outputFrameCount)`
+- `ima_resampler_init(config)`
+- `ima_resampler_init_preallocated(config, heap)`
+- `ima_resampler_process_pcm_frames(converter, framesIn, frameCountIn, framesOut, frameCountOut)`
+- `ima_resampler_reset(resampler)`
+- `ima_resampler_set_rate(resampler, sampleRateIn, sampleRateOut)`
+- `ima_resampler_set_rate_ratio(resampler, ratio)`
+- `ima_resampler_uninit(resampler)`
+- `ima_resource_manager_config_init()`
+- `ima_resource_manager_data_buffer_get_available_frames(dataBuffer)`
+- `ima_resource_manager_data_buffer_get_cursor_in_pcm_frames(dataBuffer)`
+- `ima_resource_manager_data_buffer_get_data_format(object)`
+- `ima_resource_manager_data_buffer_get_length_in_pcm_frames(dataBuffer)`
+- `ima_resource_manager_data_buffer_init(resourceManager, filePath, flags, notifications)`
+- `ima_resource_manager_data_buffer_init_copy(resourceManager, existingDataBuffer)`
+- `ima_resource_manager_data_buffer_init_ex(resourceManager, config)`
+- `ima_resource_manager_data_buffer_init_w(resourceManager, filePath, flags, notifications)`
+- `ima_resource_manager_data_buffer_is_looping(dataBuffer)`
+- `ima_resource_manager_data_buffer_read_pcm_frames(source, framesOut, frameCount)`
+- `ima_resource_manager_data_buffer_result(dataBuffer)`
+- `ima_resource_manager_data_buffer_seek_to_pcm_frame(dataBuffer, frameIndex)`
+- `ima_resource_manager_data_buffer_set_looping(dataBuffer, isLooping)`
+- `ima_resource_manager_data_buffer_uninit(dataBuffer)`
+- `ima_resource_manager_data_source_config_init()`
+- `ima_resource_manager_data_source_get_available_frames(dataSource)`
+- `ima_resource_manager_data_source_get_cursor_in_pcm_frames(dataSource)`
+- `ima_resource_manager_data_source_get_data_format(object)`
+- `ima_resource_manager_data_source_get_length_in_pcm_frames(dataSource)`
+- `ima_resource_manager_data_source_init(resourceManager, name, flags, notifications)`
+- `ima_resource_manager_data_source_init_copy(resourceManager, existingDataSource)`
+- `ima_resource_manager_data_source_init_ex(resourceManager, config)`
+- `ima_resource_manager_data_source_init_w(resourceManager, name, flags, notifications)`
+- `ima_resource_manager_data_source_is_looping(dataSource)`
+- `ima_resource_manager_data_source_read_pcm_frames(source, framesOut, frameCount)`
+- `ima_resource_manager_data_source_result(dataSource)`
+- `ima_resource_manager_data_source_seek_to_pcm_frame(dataSource, frameIndex)`
+- `ima_resource_manager_data_source_set_looping(dataSource, isLooping)`
+- `ima_resource_manager_data_source_uninit(dataSource)`
+- `ima_resource_manager_data_stream_get_available_frames(dataStream)`
+- `ima_resource_manager_data_stream_get_cursor_in_pcm_frames(dataStream)`
+- `ima_resource_manager_data_stream_get_data_format(object)`
+- `ima_resource_manager_data_stream_get_length_in_pcm_frames(dataStream)`
+- `ima_resource_manager_data_stream_init(resourceManager, filePath, flags, notifications)`
+- `ima_resource_manager_data_stream_init_ex(resourceManager, config)`
+- `ima_resource_manager_data_stream_init_w(resourceManager, filePath, flags, notifications)`
+- `ima_resource_manager_data_stream_is_looping(dataStream)`
+- `ima_resource_manager_data_stream_read_pcm_frames(source, framesOut, frameCount)`
+- `ima_resource_manager_data_stream_result(dataStream)`
+- `ima_resource_manager_data_stream_seek_to_pcm_frame(dataStream, frameIndex)`
+- `ima_resource_manager_data_stream_set_looping(dataStream, isLooping)`
+- `ima_resource_manager_data_stream_uninit(dataStream)`
+- `ima_resource_manager_get_log(resourceManager)`
+- `ima_resource_manager_init(config)`
+- `ima_resource_manager_next_job(resourceManager, job)`
+- `ima_resource_manager_pipeline_notifications_init()`
+- `ima_resource_manager_post_job(resourceManager, job)`
+- `ima_resource_manager_post_job_quit(resourceManager)`
+- `ima_resource_manager_process_job(resourceManager, job)`
+- `ima_resource_manager_process_next_job(resourceManager)`
+- `ima_resource_manager_register_decoded_data(resourceManager, name, data, frameCount, format, channels, sampleRate)`
+- `ima_resource_manager_register_decoded_data_w(resourceManager, name, data, frameCount, format, channels, sampleRate)`
+- `ima_resource_manager_register_encoded_data(resourceManager, name, data, sizeInBytes)`
+- `ima_resource_manager_register_encoded_data_w(resourceManager, name, data, sizeInBytes)`
+- `ima_resource_manager_register_file(resourceManager, filePath, flags)`
+- `ima_resource_manager_register_file_w(resourceManager, filePath, flags)`
+- `ima_resource_manager_uninit(resourceManager)`
+- `ima_resource_manager_unregister_data(resourceManager, name)`
+- `ima_resource_manager_unregister_data_w(resourceManager, name)`
+- `ima_resource_manager_unregister_file(resourceManager, filePath)`
+- `ima_resource_manager_unregister_file_w(resourceManager, filePath)`
+- `ima_result_description(result)`
+- `ima_semaphore_init(initialValue)`
+- `ima_semaphore_release(object)`
+- `ima_semaphore_uninit(object)`
+- `ima_semaphore_wait(object)`
+- `ima_silence_pcm_frames(output, frameCount, format, channels)`
+- `ima_slot_allocator_alloc(allocator)`
+- `ima_slot_allocator_config_init(capacity)`
+- `ima_slot_allocator_free(allocator, slot)`
+- `ima_slot_allocator_get_heap_size(config)`
+- `ima_slot_allocator_init(config)`
+- `ima_slot_allocator_init_preallocated(config, heap)`
+- `ima_slot_allocator_uninit(allocator)`
+- `ima_sound_at_end(sound)`
+- `ima_sound_config_init()`
+- `ima_sound_config_init_2(engine)`
+- `ima_sound_get_attenuation_model(sound)`
+- `ima_sound_get_cone(sound)`
+- `ima_sound_get_current_fade_volume(sound)`
+- `ima_sound_get_cursor_in_pcm_frames(sound)`
+- `ima_sound_get_cursor_in_seconds(sound)`
+- `ima_sound_get_data_format(object)`
+- `ima_sound_get_data_source(sound)`
+- `ima_sound_get_direction(sound)`
+- `ima_sound_get_direction_to_listener(sound)`
+- `ima_sound_get_directional_attenuation_factor(sound)`
+- `ima_sound_get_doppler_factor(sound)`
+- `ima_sound_get_engine(sound)`
+- `ima_sound_get_length_in_pcm_frames(sound)`
+- `ima_sound_get_length_in_seconds(sound)`
+- `ima_sound_get_listener_index(sound)`
+- `ima_sound_get_max_distance(sound)`
+- `ima_sound_get_max_gain(sound)`
+- `ima_sound_get_min_distance(sound)`
+- `ima_sound_get_min_gain(sound)`
+- `ima_sound_get_pan(sound)`
+- `ima_sound_get_pan_mode(sound)`
+- `ima_sound_get_pinned_listener_index(sound)`
+- `ima_sound_get_pitch(sound)`
+- `ima_sound_get_position(sound)`
+- `ima_sound_get_positioning(sound)`
+- `ima_sound_get_rolloff(sound)`
+- `ima_sound_get_time_in_milliseconds(sound)`
+- `ima_sound_get_time_in_pcm_frames(sound)`
+- `ima_sound_get_velocity(sound)`
+- `ima_sound_get_volume(sound)`
+- `ima_sound_group_config_init()`
+- `ima_sound_group_config_init_2(engine)`
+- `ima_sound_group_get_attenuation_model(group)`
+- `ima_sound_group_get_cone(group)`
+- `ima_sound_group_get_current_fade_volume(group)`
+- `ima_sound_group_get_direction(group)`
+- `ima_sound_group_get_direction_to_listener(group)`
+- `ima_sound_group_get_directional_attenuation_factor(group)`
+- `ima_sound_group_get_doppler_factor(group)`
+- `ima_sound_group_get_engine(group)`
+- `ima_sound_group_get_listener_index(group)`
+- `ima_sound_group_get_max_distance(group)`
+- `ima_sound_group_get_max_gain(group)`
+- `ima_sound_group_get_min_distance(group)`
+- `ima_sound_group_get_min_gain(group)`
+- `ima_sound_group_get_pan(group)`
+- `ima_sound_group_get_pan_mode(group)`
+- `ima_sound_group_get_pinned_listener_index(group)`
+- `ima_sound_group_get_pitch(group)`
+- `ima_sound_group_get_position(group)`
+- `ima_sound_group_get_positioning(group)`
+- `ima_sound_group_get_rolloff(group)`
+- `ima_sound_group_get_time_in_pcm_frames(group)`
+- `ima_sound_group_get_velocity(group)`
+- `ima_sound_group_get_volume(group)`
+- `ima_sound_group_init(engine, flags, parentGroup)`
+- `ima_sound_group_init_ex(engine, config)`
+- `ima_sound_group_is_playing(group)`
+- `ima_sound_group_is_spatialization_enabled(group)`
+- `ima_sound_group_set_attenuation_model(group, attenuationModel)`
+- `ima_sound_group_set_cone(group, innerAngleInRadians, outerAngleInRadians, outerGain)`
+- `ima_sound_group_set_direction(group, x, y, z)`
+- `ima_sound_group_set_directional_attenuation_factor(group, directionalAttenuationFactor)`
+- `ima_sound_group_set_doppler_factor(group, dopplerFactor)`
+- `ima_sound_group_set_fade_in_milliseconds(group, volumeBeg, volumeEnd, fadeLengthInMilliseconds)`
+- `ima_sound_group_set_fade_in_pcm_frames(group, volumeBeg, volumeEnd, fadeLengthInFrames)`
+- `ima_sound_group_set_max_distance(group, maxDistance)`
+- `ima_sound_group_set_max_gain(group, maxGain)`
+- `ima_sound_group_set_min_distance(group, minDistance)`
+- `ima_sound_group_set_min_gain(group, minGain)`
+- `ima_sound_group_set_pan(group, pan)`
+- `ima_sound_group_set_pan_mode(group, panMode)`
+- `ima_sound_group_set_pinned_listener_index(group, listenerIndex)`
+- `ima_sound_group_set_pitch(group, pitch)`
+- `ima_sound_group_set_position(group, x, y, z)`
+- `ima_sound_group_set_positioning(group, positioning)`
+- `ima_sound_group_set_rolloff(group, rolloff)`
+- `ima_sound_group_set_spatialization_enabled(group, enabled)`
+- `ima_sound_group_set_start_time_in_milliseconds(group, absoluteGlobalTimeInMilliseconds)`
+- `ima_sound_group_set_start_time_in_pcm_frames(group, absoluteGlobalTimeInFrames)`
+- `ima_sound_group_set_stop_time_in_milliseconds(group, absoluteGlobalTimeInMilliseconds)`
+- `ima_sound_group_set_stop_time_in_pcm_frames(group, absoluteGlobalTimeInFrames)`
+- `ima_sound_group_set_velocity(group, x, y, z)`
+- `ima_sound_group_set_volume(group, volume)`
+- `ima_sound_group_start(group)`
+- `ima_sound_group_stop(group)`
+- `ima_sound_group_uninit(group)`
+- `ima_sound_init_copy(engine, existingSound, flags, group)`
+- `ima_sound_init_ex(engine, config)`
+- `ima_sound_init_from_data_source(engine, dataSource, flags, group)`
+- `ima_sound_init_from_file(engine, filePath, flags, group, doneFence)`
+- `ima_sound_init_from_file_w(engine, filePath, flags, group, doneFence)`
+- `ima_sound_is_looping(sound)`
+- `ima_sound_is_playing(sound)`
+- `ima_sound_is_spatialization_enabled(sound)`
+- `ima_sound_reset_fade(sound)`
+- `ima_sound_reset_start_time(sound)`
+- `ima_sound_reset_stop_time(sound)`
+- `ima_sound_reset_stop_time_and_fade(sound)`
+- `ima_sound_seek_to_pcm_frame(sound, frameIndex)`
+- `ima_sound_seek_to_second(sound, seekPointInSeconds)`
+- `ima_sound_set_attenuation_model(sound, attenuationModel)`
+- `ima_sound_set_cone(sound, innerAngleInRadians, outerAngleInRadians, outerGain)`
+- `ima_sound_set_direction(sound, x, y, z)`
+- `ima_sound_set_directional_attenuation_factor(sound, directionalAttenuationFactor)`
+- `ima_sound_set_doppler_factor(sound, dopplerFactor)`
+- `ima_sound_set_end_callback(sound, token)`
+- `ima_sound_set_fade_in_milliseconds(sound, volumeBeg, volumeEnd, fadeLengthInMilliseconds)`
+- `ima_sound_set_fade_in_pcm_frames(sound, volumeBeg, volumeEnd, fadeLengthInFrames)`
+- `ima_sound_set_fade_start_in_milliseconds(sound, volumeBeg, volumeEnd, fadeLengthInMilliseconds, absoluteGlobalTimeInMilliseconds)`
+- `ima_sound_set_fade_start_in_pcm_frames(sound, volumeBeg, volumeEnd, fadeLengthInFrames, absoluteGlobalTimeInFrames)`
+- `ima_sound_set_looping(sound, isLooping)`
+- `ima_sound_set_max_distance(sound, maxDistance)`
+- `ima_sound_set_max_gain(sound, maxGain)`
+- `ima_sound_set_min_distance(sound, minDistance)`
+- `ima_sound_set_min_gain(sound, minGain)`
+- `ima_sound_set_pan(sound, pan)`
+- `ima_sound_set_pan_mode(sound, panMode)`
+- `ima_sound_set_pinned_listener_index(sound, listenerIndex)`
+- `ima_sound_set_pitch(sound, pitch)`
+- `ima_sound_set_position(sound, x, y, z)`
+- `ima_sound_set_positioning(sound, positioning)`
+- `ima_sound_set_rolloff(sound, rolloff)`
+- `ima_sound_set_spatialization_enabled(sound, enabled)`
+- `ima_sound_set_start_time_in_milliseconds(sound, absoluteGlobalTimeInMilliseconds)`
+- `ima_sound_set_start_time_in_pcm_frames(sound, absoluteGlobalTimeInFrames)`
+- `ima_sound_set_stop_time_in_milliseconds(sound, absoluteGlobalTimeInMilliseconds)`
+- `ima_sound_set_stop_time_in_pcm_frames(sound, absoluteGlobalTimeInFrames)`
+- `ima_sound_set_stop_time_with_fade_in_milliseconds(sound, stopAbsoluteGlobalTimeInMilliseconds, fadeLengthInMilliseconds)`
+- `ima_sound_set_stop_time_with_fade_in_pcm_frames(sound, stopAbsoluteGlobalTimeInFrames, fadeLengthInFrames)`
+- `ima_sound_set_velocity(sound, x, y, z)`
+- `ima_sound_set_volume(sound, volume)`
+- `ima_sound_start(sound)`
+- `ima_sound_stop(sound)`
+- `ima_sound_stop_with_fade_in_milliseconds(sound, fadeLengthInFrames)`
+- `ima_sound_stop_with_fade_in_pcm_frames(sound, fadeLengthInFrames)`
+- `ima_sound_uninit(sound)`
+- `ima_spatializer_config_init(channelsIn, channelsOut)`
+- `ima_spatializer_get_attenuation_model(spatializer)`
+- `ima_spatializer_get_cone(spatializer)`
+- `ima_spatializer_get_direction(spatializer)`
+- `ima_spatializer_get_directional_attenuation_factor(spatializer)`
+- `ima_spatializer_get_doppler_factor(spatializer)`
+- `ima_spatializer_get_heap_size(config)`
+- `ima_spatializer_get_input_channels(spatializer)`
+- `ima_spatializer_get_master_volume(spatializer)`
+- `ima_spatializer_get_max_distance(spatializer)`
+- `ima_spatializer_get_max_gain(spatializer)`
+- `ima_spatializer_get_min_distance(spatializer)`
+- `ima_spatializer_get_min_gain(spatializer)`
+- `ima_spatializer_get_output_channels(spatializer)`
+- `ima_spatializer_get_position(spatializer)`
+- `ima_spatializer_get_positioning(spatializer)`
+- `ima_spatializer_get_relative_position_and_direction(spatializer, listener, relativePos, relativeDir)`
+- `ima_spatializer_get_rolloff(spatializer)`
+- `ima_spatializer_get_velocity(spatializer)`
+- `ima_spatializer_init(config)`
+- `ima_spatializer_init_preallocated(config, heap)`
+- `ima_spatializer_listener_config_init(channelsOut)`
+- `ima_spatializer_listener_get_channel_map(listener)`
+- `ima_spatializer_listener_get_cone(listener)`
+- `ima_spatializer_listener_get_direction(listener)`
+- `ima_spatializer_listener_get_heap_size(config)`
+- `ima_spatializer_listener_get_position(listener)`
+- `ima_spatializer_listener_get_speed_of_sound(listener)`
+- `ima_spatializer_listener_get_velocity(listener)`
+- `ima_spatializer_listener_get_world_up(listener)`
+- `ima_spatializer_listener_init(config)`
+- `ima_spatializer_listener_init_preallocated(config, heap)`
+- `ima_spatializer_listener_is_enabled(listener)`
+- `ima_spatializer_listener_set_cone(listener, innerAngleInRadians, outerAngleInRadians, outerGain)`
+- `ima_spatializer_listener_set_direction(listener, x, y, z)`
+- `ima_spatializer_listener_set_enabled(listener, isEnabled)`
+- `ima_spatializer_listener_set_position(listener, x, y, z)`
+- `ima_spatializer_listener_set_speed_of_sound(listener, speedOfSound)`
+- `ima_spatializer_listener_set_velocity(listener, x, y, z)`
+- `ima_spatializer_listener_set_world_up(listener, x, y, z)`
+- `ima_spatializer_listener_uninit(listener)`
+- `ima_spatializer_process_pcm_frames(spatializer, listener, framesOut, framesIn, frameCount)`
+- `ima_spatializer_set_attenuation_model(spatializer, attenuationModel)`
+- `ima_spatializer_set_cone(spatializer, innerAngleInRadians, outerAngleInRadians, outerGain)`
+- `ima_spatializer_set_direction(spatializer, x, y, z)`
+- `ima_spatializer_set_directional_attenuation_factor(spatializer, directionalAttenuationFactor)`
+- `ima_spatializer_set_doppler_factor(spatializer, dopplerFactor)`
+- `ima_spatializer_set_master_volume(spatializer, volume)`
+- `ima_spatializer_set_max_distance(spatializer, maxDistance)`
+- `ima_spatializer_set_max_gain(spatializer, maxGain)`
+- `ima_spatializer_set_min_distance(spatializer, minDistance)`
+- `ima_spatializer_set_min_gain(spatializer, minGain)`
+- `ima_spatializer_set_position(spatializer, x, y, z)`
+- `ima_spatializer_set_positioning(spatializer, positioning)`
+- `ima_spatializer_set_rolloff(spatializer, rolloff)`
+- `ima_spatializer_set_velocity(spatializer, x, y, z)`
+- `ima_spatializer_uninit(spatializer)`
+- `ima_spinlock_lock(spinlock)`
+- `ima_spinlock_lock_noyield(spinlock)`
+- `ima_spinlock_unlock(spinlock)`
+- `ima_splitter_node_config_init(channels)`
+- `ima_splitter_node_init(nodeGraph, config)`
+- `ima_splitter_node_uninit(splitterNode)`
+- `ima_version()`
+- `ima_version_string()`
+- `ima_vfs_close(vfs, file)`
+- `ima_vfs_info(vfs, file)`
+- `ima_vfs_open(vfs, filePath, mode)`
+- `ima_vfs_open_and_read_file(vfs, filePath)`
+- `ima_vfs_open_w(vfs, filePath, mode)`
+- `ima_vfs_read(vfs, file, output, bytes)`
+- `ima_vfs_seek(vfs, file, offset, origin)`
+- `ima_vfs_tell(vfs, file)`
+- `ima_vfs_write(vfs, file, input, bytes)`
+- `ima_volume_db_to_linear(gain)`
+- `ima_volume_linear_to_db(factor)`
+- `ima_waveform_config_init(format, channels, sampleRate, type, amplitude, frequency)`
+- `ima_waveform_init(config)`
+- `ima_waveform_read_pcm_frames(waveform, framesOut, frameCount)`
+- `ima_waveform_seek_to_pcm_frame(waveform, frameIndex)`
+- `ima_waveform_set_amplitude(waveform, amplitude)`
+- `ima_waveform_set_frequency(waveform, frequency)`
+- `ima_waveform_set_sample_rate(waveform, sampleRate)`
+- `ima_waveform_set_type(waveform, type)`
+- `ima_waveform_uninit(waveform)`

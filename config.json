@@ -1,39 +1,44 @@
 {
   "$schema": "./extgen.schema.json",
   "input": "./api.gmidl",
-  "root": "./",
+  "root": "./native",
   "profile": "Full",
   "gamemaker": {
     "wrappers": {
       "enabled": true,
-      "outputFile": "./project/scripts/IMiniAudio/IMiniAudio_API.gml"
+      "outputFile": "../project/scripts/IMiniAudio_Internal/IMiniAudio_Internal.gml"
     },
     "extension": {
       "enabled": true,
       "mode": "patch",
-      "outputFile": "./project/extensions/IMiniAudio/IMiniAudio.yy",
+      "outputFile": "../.artifacts/resource-staging/IMiniAudio/IMiniAudio.yy",
       "extensionName": "IMiniAudio",
       "extensionFileName": "IMiniAudio.ext",
       "patchFrameworks": true
     },
     "injectors": {
       "enabled": true,
-      "outputFolder": "./project/extensions/IMiniAudio/injectors"
+      "outputFolder": "../.artifacts/resource-staging/IMiniAudio/injectors"
     }
   },
   "targets": {
-    "sourceFolder": "./native",
+    "sourceFolder": "native",
     "sourceFile": "{0}_native",
     "windows": {
       "enabled": true,
-      "outputFolder": "./project/extensions/IMiniAudio"
+      "outputFolder": "../project/extensions/IMiniAudio"
+    },
+    "android": {
+      "enabled": true,
+      "mode": "jni",
+      "outputFolder": "../.artifacts/resource-staging/IMiniAudio/AndroidSource"
     }
   },
   "extras": {
     "docs": {
       "enabled": true,
       "outputFile": "api.md",
-      "outputFolder": "./docs",
+      "outputFolder": "../docs/extgen-transport.md",
       "overwrite": true
     }
   },
