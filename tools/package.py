@@ -9,7 +9,7 @@ def main():
     for folder in ('extensions/IMiniAudio','scripts/IMiniAudio_API','scripts/IMiniAudio_Internal'):
         for source in (stage/folder).rglob('*'):
             if source.is_file() and source.suffix not in ('.pdb','.ilk'):files[source.relative_to(stage).as_posix()]=source
-    for name in ('README.md','HANDOVER.md','third_party/miniaudio/LICENSE'):
+    for name in ('README.md','HANDOVER.md','AGENTS.md','project/AGENTS.md','third_party/miniaudio/LICENSE'):
         files[name]=ROOT/name
     # Preserve handover navigation and its linked topics in the review bundle.
     for folder in ('docs','examples'):
@@ -21,6 +21,9 @@ def main():
     with zipfile.ZipFile(output,'w',zipfile.ZIP_DEFLATED) as archive:
         for name,path in sorted(files.items()):archive.write(path,name)
         archive.writestr('sha256.json',json.dumps(manifest,indent=2)+'\n')
+    checksum=hashlib.sha256(output.read_bytes()).hexdigest()
+    output.with_suffix(output.suffix+'.sha256').write_text(checksum+'  '+output.name+'\n',encoding='utf-8',newline='\n')
     print('Review bundle:',output,'files',len(files))
+    print('SHA256:',checksum)
     print('This zip is a file bundle, not a .yymps package or evidence of Android device validation.')
 if __name__=='__main__':main()

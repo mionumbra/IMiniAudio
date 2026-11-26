@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-26T20:59:06+08:00",
+  "runtimeSourceRevision": "14bcfbd6a29eeda162c9872770ed79a945f96fe0",
+  "checkoutPolicyRevision": "8d0fede20af356bd8b743f54f3f40691d0df8c2d",
+  "sourceNote": "Native, GML and test sources are identical to runtimeSourceRevision; later changes concern packaging and documents.",
+  "tools": {
+    "cmake": "4.4.3",
+    "python": "3.14.7",
+    "node": "24.21.0",
+    "gmCli": "2.4.1",
+    "extgen": "v1.d8c68bd",
+    "visualStudio": "18 2026",
+    "msvc": "19.51",
+    "windowsSdk": "10.0.26100.0",
+    "gameMakerRunner": "2026.0.0.23",
+    "androidNdk": "30.0.15729638-beta2 (r30-beta2)",
+    "androidNativeApi": 26,
+    "androidAbi": "arm64-v8a",
+    "javac": "25.0.5",
+    "androidJavaApi": 35
+  },
+  "apiCoverage": {
+    "publicDeclarations": 931,
+    "generatedAdapters": 656,
+    "manualAdapters": 275,
+    "remainingAdapters": 0,
+    "meaning": "Entry coverage; individual API behavior is not fully verified."
+  },
+  "host": {
+    "Debug": {
+      "suitesPassed": 5,
+      "checks": {
+        "FOUNDATION": 37,
+        "RUNTIME": 40,
+        "ADVANCED": 35,
+        "CODECS": 19221,
+        "REVIEW": 27
+      },
+      "checksTotal": 19360,
+      "failures": 0
+    },
+    "Release": {
+      "suitesPassed": 5,
+      "checks": {
+        "FOUNDATION": 37,
+        "RUNTIME": 40,
+        "ADVANCED": 35,
+        "CODECS": 19221,
+        "REVIEW": 27
+      },
+      "checksTotal": 19360,
+      "failures": 0
+    },
+    "CleanDebug": {
+      "suitesPassed": 5,
+      "checks": {
+        "FOUNDATION": 37,
+        "RUNTIME": 40,
+        "ADVANCED": 35,
+        "CODECS": 19221,
+        "REVIEW": 27
+      },
+      "checksTotal": 19360,
+      "failures": 0
+    }
+  },
+  "pythonTests": 6,
+  "windowsRunner": {
+    "VM": {
+      "checks": 14,
+      "failures": 0,
+      "normalExit": true
+    },
+    "YYC": {
+      "checks": 14,
+      "failures": 0,
+      "normalExit": true
+    },
+    "binary": "Release",
+    "gmCliTransport": "tools/gm.py via current Windows system proxy"
+  },
+  "independentReview": {
+    "critical": 2,
+    "important": 3,
+    "failingCasesBeforeFix": 6,
+    "regressionChecksAfterFix": 27,
+    "fixPasses": 1
+  },
+  "android": {
+    "nativeCompileLink": "passed",
+    "javaContractCompile": "passed",
+    "javaStubs": [
+      "RunnerActivity",
+      "generated internal transport"
+    ],
+    "apk": "not built",
+    "emulatorRuntime": "not verified",
+    "armDeviceRuntime": "not verified"
+  },
+  "cleanReproduction": {
+    "archiveRevision": "14bcfbd",
+    "hostSuitesPassed": 5,
+    "generationStable": true,
+    "crlfCheckoutRevision": "8d0fede",
+    "crlfCheckoutGenerationStable": true
+  },
+  "artifacts": {
+    ".artifacts/bin/windows/Debug/IMiniAudio.dll": {
+      "bytes": 6538240,
+      "sha256": "c7a0311501618ea739acb40f3627e0f9828201a753a490b624aad38db74c6c84"
+    },
+    ".artifacts/bin/windows/Release/IMiniAudio.dll": {
+      "bytes": 2122240,
+      "sha256": "f66a3fa03232b54b248f1300afb7f0fab954a66a08c612aded58d1f7823b9715"
+    },
+    ".artifacts/bin/android/Release/libs/arm64-v8a/libIMiniAudio.so": {
+      "bytes": 36025808,
+      "sha256": "e09a31568ae4bcb8d7a8f7b25e5bddc93148b8d3c201e0cd249480317877b5dc"
+    }
+  },
+  "logs": {
+    ".artifacts/verify-final.log": {
+      "sha256": "48f7128fbf9d568b5d55f1e9e01ea74634965754c7dd2548db9636a57040ebec"
+    },
+    ".artifacts/host-debug-final.log": {
+      "sha256": "788cf7a6802ec9b8eed402a0ffe37d0c5bb867fd8b391d254979776d04b792f3"
+    },
+    ".artifacts/host-release-details.log": {
+      "sha256": "e47591d2541f86ed6461a3805d2998b072a67231ff7a1ca878c99dfe58c0b4ca"
+    },
+    ".artifacts/review-red.log": {
+      "sha256": "6a282385a88dc109e663e632f9456e653a9195a9188d28960f835d591d90aa07"
+    },
+    ".artifacts/review-green.log": {
+      "sha256": "6b63a6abddfadf5ca7eb0b768ec17efa37bd7b223c33e0e7d4109daa9d54048d"
+    },
+    ".artifacts/build-windows-final.log": {
+      "sha256": "d231aaea15dd90877f08f04285ec08fabd4d89b820ffe2e9ecd002499d558ce7"
+    },
+    ".artifacts/build-windows-debug-final.log": {
+      "sha256": "305dd34f2820a0f2a2ccc7fae5ef887ee15e4904e3d9ad3c05916a21385729d8"
+    },
+    ".artifacts/build-android-final.log": {
+      "sha256": "65f65eca015f24d7a65ff767f382bd710f24f8fba0b6d82171dfd127a2ddbfe5"
+    },
+    ".artifacts/runner-vm-final.log": {
+      "sha256": "716d814171e17332930f16be1f8a5367afcbb2b918ad6dec6adf33e257dff674"
+    },
+    ".artifacts/runner-yyc-final.log": {
+      "sha256": "54c5f443c5d76274ac7994fc531655b5f4a62d949776aab08cbcac74941b901d"
+    },
+    ".artifacts/clean-verify-final.log": {
+      "sha256": "c27d8eeea6b7df9325cc4823944727941407ea6c3874c6600b5daeb9b590b92e"
+    },
+    ".artifacts/clean-native-final.log": {
+      "sha256": "1dd10b2662fdb7a374fb4a5823132691ccc1c7a430c2bbe1d39d8f3798e16f19"
+    },
+    ".artifacts/clean-crlf-verify.log": {
+      "sha256": "f83f88b09fc4668c0ec54a2224bf96cf683f58c70737f4666cb0b3544fe7e5cf"
+    }
+  },
+  "formalExtensionMetadata": {
+    "applied": false,
+    "patch": ".artifacts/integration/IMiniAudio-extension.patch",
+    "reason": "Repository requires ResourceTool MCP; installed MCP cannot import extensionfunction list."
+  },
+  "limitations": [
+    "931 entries are not 931 independently executed tests.",
+    "No Android APK, emulator or ARM runtime validation.",
+    "Java contract compilation uses Activity and transport stubs.",
+    "Hardware audio output/capture and pending resource-manager-job teardown stress not separately validated.",
+    "Formal project metadata remains pending supported MCP or explicit user exception."
+  ]
+}

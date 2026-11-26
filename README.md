@@ -6,7 +6,7 @@
 
 ## 开发与验证
 
-需要 Windows、Python 3、CMake、C++17、extgen 和 GameMaker gm-cli。当前验证工具链为 VS 2026 / MSVC 19.51、extgen v1.d8c68bd、gm-cli 2.4.1、Runner 2026.0.0.23。Android 使用 NDK 30.0.15729638，最低 API 26。依赖源码已经入库，普通生成/构建不需要再次下载。类型 AST 元数据见 bindings/types.json。
+需要 Windows、Python 3、CMake、C++17、extgen 和 GameMaker gm-cli。当前验证工具链为 VS 2026 / MSVC 19.51、extgen v1.d8c68bd、gm-cli 2.4.1、Runner 2026.0.0.23。Android 使用 NDK r30-beta2（30.0.15729638），最低 API 26。依赖源码已经入库，普通生成/构建不需要再次下载。类型 AST 元数据见 bindings/types.json。
 
 ```powershell
 python tools/verify.py --check-generated
@@ -18,7 +18,7 @@ python tools/build.py --target android --config Release
 python tools/test_android_java.py
 ```
 
-SDK、NDK、Java、Ninja 与 VS 路径可用各脚本参数覆盖。构建输出为 `.artifacts/bin/<platform>/<configuration>`。`tools/vendor.py` 仅在需要重新下载锁定依赖时使用；提交前用 verify 检查 SHA256。
+SDK、NDK、Java、Ninja 与 VS 路径见各脚本参数及暂存工程配置；宿主测试当前固定使用 VS 2026。构建输出为 `.artifacts/bin/<platform>/<configuration>`。`tools/vendor.py` 仅在需要重新下载锁定依赖时使用；提交前用 verify 检查 SHA256。
 
 所有 gm-cli 命令必须使用 `python tools/gm.py`，包括 ResourceTool MCP。启动器每次读取 Windows 当前系统静态 HTTP(S) 代理，并设置 Node 网络环境；代理缺失或配置不支持时明确失败，不会退回直连。`.mcp.json` 已指向此启动器。
 
@@ -35,6 +35,16 @@ python tools/gm.py run .artifacts/runner-project/project.yyp --target windows --
 YYC 需在暂存工程 `gm-options.json` 配置 `gms2.windows.visualStudioSdk` 为本机 VsDevCmd.bat，或通过 gm-cli toolchain options 传入。脚本新增 smoke object/事件/room instance 也使用资源 MCP。通过标准为 `IMINIAUDIO_GML_RESULT checks=14 failures=0` **及正常退出**，不能仅依据进程退出码。
 
 Android Java/JNI 打包资源在暂存扩展 AndroidSource 中，含 RECORD_AUDIO 权限。Java 编译检查只验证生命周期代码及真实 Runner 接口；设备验证、完整 APK 安装和听音需要单独执行。Android 初始化、权限、焦点与资源释放说明见 [接口契约](docs/api-contract.md)。
+
+## 交付文件包
+
+```powershell
+python tools/package.py
+```
+
+默认输出 `.artifacts/dist/IMiniAudio-0.1.0.zip`，包含暂存扩展、Windows DLL、Android arm64 so、两个 Script 资源、示例和完整交接文档。压缩包内 `sha256.json` 校验各文件，旁边的 `.zip.sha256` 校验压缩包本身。这是资源文件包，尚未生成 `.yymps`；正式工程的扩展声明接入仍受上面的 MCP 限制。
+
+最新验证收据见 [2026-11-26 验证记录](docs/handover/records/2026-11-26-validation.md)。
 
 ## 目录与交接
 
