@@ -16,15 +16,18 @@ python tools/test_native.py --config Release
 python tools/build.py --target windows --config Release
 python tools/build.py --target android --config Release
 python tools/test_android_java.py
+python tools/sync_project.py --config Release
 ```
 
-SDK、NDK、Java、Ninja 与 VS 路径见各脚本参数及暂存工程配置；宿主测试当前固定使用 VS 2026。构建输出为 `.artifacts/bin/<platform>/<configuration>`。`tools/vendor.py` 仅在需要重新下载锁定依赖时使用；提交前用 verify 检查 SHA256。
+SDK、NDK、Java、Ninja 与 VS 路径见各脚本参数及暂存工程配置；宿主测试当前固定使用 VS 2026。构建输出为 `.artifacts/bin/<platform>/<configuration>`。`sync_project.py` 将构建库与 Android Java 源同步至正式扩展目录，并逐文件校验 SHA256；可用 `--platform windows` 或 `--platform android` 单独同步。DLL/so 不入库，干净检出后须先构建并同步；同步脚本不修改 .yy/.yyp。`tools/vendor.py` 仅在需要重新下载锁定依赖时使用；提交前用 verify 检查 SHA256。
 
 所有 gm-cli 命令必须使用 `python tools/gm.py`，包括 ResourceTool MCP。启动器每次读取 Windows 当前系统静态 HTTP(S) 代理，并设置 Node 网络环境；代理缺失或配置不支持时明确失败，不会退回直连。`.mcp.json` 已指向此启动器。
 
-## 暂存 Runner 工程
+## 正式工程与 Runner 回归
 
-正式项目资源遵循 [project/AGENTS.md](project/AGENTS.md)：.yy/.yyp 通过 gamemaker-resource-tool MCP 修改。当前 ResourceTool 无法创建扩展函数，正式 IMiniAudio.yy 的函数声明尚未导入。`stage.py` 将 extgen 声明、Java/JNI 资源和构建产物组合成独立生成工程，位于 `.artifacts/runner-project`，供回归及审阅。
+正式 `project/project.yyp` 已接入扩展声明、Windows DLL 与 Android 资源，并通过 Windows VM/YYC 编译。2026-11-26 用户明确许可将审阅过的生成声明写入单个 `IMiniAudio.yy`，解决当前 ResourceTool 无法创建 extensionfunction 的接入阻碍；详见 [接入记录](docs/handover/records/2026-11-26-integration.md)。其余正式 .yy/.yyp 仍遵循 [project/AGENTS.md](project/AGENTS.md)，通过 gamemaker-resource-tool MCP 修改。
+
+`stage.py` 将 extgen 声明、Java/JNI 资源和构建产物组合成独立生成工程，位于 `.artifacts/runner-project`，供回归及审阅。正式扩展目录与本次通过回归的暂存扩展逐文件一致。
 
 ```powershell
 python tools/stage.py --config Release --smoke
@@ -34,7 +37,7 @@ python tools/gm.py run .artifacts/runner-project/project.yyp --target windows --
 
 YYC 需在暂存工程 `gm-options.json` 配置 `gms2.windows.visualStudioSdk` 为本机 VsDevCmd.bat，或通过 gm-cli toolchain options 传入。脚本新增 smoke object/事件/room instance 也使用资源 MCP。通过标准为 `IMINIAUDIO_GML_RESULT checks=14 failures=0` **及正常退出**，不能仅依据进程退出码。
 
-Android Java/JNI 打包资源在暂存扩展 AndroidSource 中，含 RECORD_AUDIO 权限。Java 编译检查只验证生命周期代码及真实 Runner 接口；设备验证、完整 APK 安装和听音需要单独执行。Android 初始化、权限、焦点与资源释放说明见 [接口契约](docs/api-contract.md)。
+Android Java/JNI 打包资源已同步至正式扩展 AndroidSource，声明含 RECORD_AUDIO 权限。Java 编译检查只验证生命周期代码及真实 Runner 接口；设备验证、完整 APK 安装和听音需要单独执行。Android 初始化、权限、焦点与资源释放说明见 [接口契约](docs/api-contract.md)。
 
 ## 交付文件包
 
@@ -42,7 +45,7 @@ Android Java/JNI 打包资源在暂存扩展 AndroidSource 中，含 RECORD_AUDI
 python tools/package.py
 ```
 
-默认输出 `.artifacts/dist/IMiniAudio-0.1.0.zip`，包含暂存扩展、Windows DLL、Android arm64 so、两个 Script 资源、示例和完整交接文档。压缩包内 `sha256.json` 校验各文件，旁边的 `.zip.sha256` 校验压缩包本身。这是资源文件包，尚未生成 `.yymps`；正式工程的扩展声明接入仍受上面的 MCP 限制。
+默认输出 `.artifacts/dist/IMiniAudio-0.1.0.zip`，包含暂存扩展、Windows DLL、Android arm64 so、两个 Script 资源、示例和完整交接文档。压缩包内 `sha256.json` 校验各文件，旁边的 `.zip.sha256` 校验压缩包本身。这是资源文件包，尚未生成 `.yymps`。正式工程已完成本次声明接入。
 
 最新验证收据见 [2026-11-26 验证记录](docs/handover/records/2026-11-26-validation.md)。
 

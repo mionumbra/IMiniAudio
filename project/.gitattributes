@@ -7,3 +7,7 @@
 *.yy text eol=lf
 *.yyp text eol=lf
 *.json text eol=lf
+
+# Preserve reviewed/copied extension resources byte-for-byte for their SHA256 receipts.
+extensions/IMiniAudio/** -text !eol
+extensions/IMiniAudio/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

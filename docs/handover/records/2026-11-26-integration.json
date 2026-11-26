@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-26T21:11:45+08:00",
+  "baseRevision": "bbf6f912bda1559e0afd40ae428061b187292ebd",
+  "authorization": {
+    "userResponse": "允许。",
+    "scope": "Apply the reviewed generated declaration only to project/extensions/IMiniAudio/IMiniAudio.yy and synchronize verified platform assets.",
+    "futureMetadataPolicy": "ResourceTool MCP remains required outside this one-time exception."
+  },
+  "metadata": {
+    "path": "project/extensions/IMiniAudio/IMiniAudio.yy",
+    "source": ".artifacts/runner-project/extensions/IMiniAudio/IMiniAudio.yy",
+    "sha256": "b83c0d395d68b7a7b000fa77cb39bbae47f1b80e4b476edc1acc69c0a2ce0f59",
+    "previousSha256": "3c05b8329155c678c7836a5e97241cd2fcc6728f202eb91130d38d9f3db1744b",
+    "backup": ".artifacts/integration/before/IMiniAudio.yy",
+    "reviewedPatch": ".artifacts/integration/IMiniAudio-extension.patch",
+    "reviewedPatchSha256": "988a95ed261d4a5b1959f921225d21650fab445930040e2c3ae3ecb1fe8f6c95",
+    "transportFunctions": 4
+  },
+  "syncCommand": [
+    "python",
+    "tools/sync_project.py",
+    "--config",
+    "Release"
+  ],
+  "formalExtensionFiles": {
+    "IMiniAudio.dll": "f66a3fa03232b54b248f1300afb7f0fab954a66a08c612aded58d1f7823b9715",
+    "IMiniAudio.ext": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "IMiniAudio.yy": "b83c0d395d68b7a7b000fa77cb39bbae47f1b80e4b476edc1acc69c0a2ce0f59",
+    "AndroidSource/Java/IMiniAudio.java": "70d40e84c35dd808e9d30bce768c64d684d9e72b3750585712de9ee4e5940b19",
+    "AndroidSource/libs/arm64-v8a/libIMiniAudio.so": "e09a31568ae4bcb8d7a8f7b25e5bddc93148b8d3c201e0cd249480317877b5dc",
+    "AndroidSource/Java/code_gen/IMiniAudioBridge.java": "2a4510a459e3393740702eb35dbf8a2b0dae43b0a74edf5cae9ac9f9fc4592f8",
+    "AndroidSource/Java/code_gen/IMiniAudioInternal.java": "82ff5cdf769b9d7a53c33b95b4cf5d250b419c02242e8f87290dbc78dc952024",
+    "AndroidSource/Java/com/teammio/iminiaudio/IMiniAudioLifecycle.java": "fc2d6afb36a3356e92deb1e2b6907de5058e7186c69e0dbed0a7ee5f89a4e862"
+  },
+  "matchesRuntimeTestedStage": true,
+  "formalProjectCompilation": {
+    "vm": {
+      "command": [
+        "python",
+        "tools/gm.py",
+        "compile",
+        "project/project.yyp",
+        "--target",
+        "windows",
+        "--runtime",
+        "vm"
+      ],
+      "exitCode": 0,
+      "igorComplete": true
+    },
+    "yyc": {
+      "command": [
+        "python",
+        "tools/gm.py",
+        "compile",
+        "project/project.yyp",
+        "--target",
+        "windows",
+        "--runtime",
+        "native",
+        "--toolchain-options",
+        "{\"windows\": {\"visualStudioSdk\": \"D:/Program Files/Microsoft Visual Studio/18/Community/Common7/Tools/VsDevCmd.bat\"}}"
+      ],
+      "exitCode": 0,
+      "igorComplete": true
+    },
+    "scope": "Compilation only. The 14-check VM/YYC runtime evidence is from the identical staged extension."
+  },
+  "logs": {
+    ".artifacts/formal-vm-compile.log": {
+      "sha256": "10d39db34f04f8e9f9cfeb79ad9e54d19f53aab8a5be9d4da2c6bc6a07ba288a",
+      "bytes": 5162
+    },
+    ".artifacts/formal-yyc-compile.log": {
+      "sha256": "cbd22401948ef2ee7e8c8173719aed1a95b2a3c42845fb900be37d38e9094187",
+      "bytes": 23531
+    }
+  },
+  "limitations": [
+    "No Android APK or device runtime evidence added.",
+    "DLL/so are ignored by Git; build and synchronize after a clean checkout."
+  ],
+  "postIntegrationVerification": {
+    "pinnedInputs": "pass",
+    "publicDeclarations": 931,
+    "pythonTests": 6,
+    "generationStable": true,
+    "syncIdempotent": true,
+    "log": ".artifacts/verify-integration.log",
+    "logSha256": "f83f88b09fc4668c0ec54a2224bf96cf683f58c70737f4666cb0b3544fe7e5cf"
+  },
+  "checkoutPolicy": "project/.gitattributes: extensions/IMiniAudio/** -text !eol preserves copied resource bytes and recorded hashes."
+}

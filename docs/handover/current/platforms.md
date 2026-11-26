@@ -19,7 +19,9 @@
 
 宿主 Debug/Release 各 5/5 suites、19360 checks，WAV/FLAC/MP3/Ogg Vorbis 内存解码、PCM/事件队列、空后端设备生命周期、DSP、VFS、借用/映射及 provider 代表性路径通过。
 
-最终 Release DLL 在 GameMaker VM 和 YYC 各运行 14 项检查：结果标记 failures=0，并且 Igor complete / Game exited。代表性缓冲区、异常、枚举、设备分页及 uint64 传输通过，不据此推断 931 个入口均已逐项运行。
+最终 Release DLL 在暂存 GameMaker 工程的 VM 和 YYC 各运行 14 项检查：结果标记 failures=0，并且 Igor complete / Game exited。代表性缓冲区、异常、枚举、设备分页及 uint64 传输通过，不据此推断 931 个入口均已逐项运行。
+
+正式工程接入后，VM 与 YYC 又分别编译通过（退出码 0，Igor complete）；正式扩展目录和上述暂存扩展逐文件 SHA256 一致。本次正式工程检查为编译检查，运行回归证据来自暂存 smoke。
 
 Android arm64 的 JNI 编译链接和 Java 检查通过；尚未编译完整 APK、安装运行或听音。2026-11-26 adb 无连接设备，x86_64 模拟器与 ARM 真机均无本次证据。录音权限、focus/duck、前后台、设备变化、销毁交叠和重复进入退出仍需实机/模拟器专项验证。
 

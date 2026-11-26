@@ -161,15 +161,16 @@
     }
   },
   "formalExtensionMetadata": {
-    "applied": false,
+    "applied": true,
     "patch": ".artifacts/integration/IMiniAudio-extension.patch",
-    "reason": "Repository requires ResourceTool MCP; installed MCP cannot import extensionfunction list."
+    "reason": "User explicitly approved the reviewed single-file generated declaration integration on 2026-11-26.",
+    "sha256": "b83c0d395d68b7a7b000fa77cb39bbae47f1b80e4b476edc1acc69c0a2ce0f59",
+    "integrationReceipt": "docs/handover/records/2026-11-26-integration.json"
   },
   "limitations": [
     "931 entries are not 931 independently executed tests.",
     "No Android APK, emulator or ARM runtime validation.",
     "Java contract compilation uses Activity and transport stubs.",
-    "Hardware audio output/capture and pending resource-manager-job teardown stress not separately validated.",
-    "Formal project metadata remains pending supported MCP or explicit user exception."
+    "Hardware audio output/capture and pending resource-manager-job teardown stress not separately validated."
   ]
 }
