@@ -24,3 +24,7 @@
 extgen v1.d8c68bd 的 buffer[] 缺少 vector<GMBuffer> decoder，GMIDL 改为一个 GMBuffer 和动态值 envelope；多缓冲区分段由手写门面处理。pointer 返回类型解析、enum Value 构造、配置工厂 pointer 字段保留都已有回归。
 
 ResourceTool 2026.0.22 可以创建 Script/Object、事件和房间实例，但不能创建 extensionfunction，resource_set 不能把 JSON 字符串转换为扩展函数/文件 ResourceList。正式声明仍未导入；不要绕过仓库约定直接改正式 .yy。
+
+## 换行与干净重建
+
+Python 生成器显式输出 LF，`.gitattributes` 固定生成源、JSON、GML 和文档为 LF；上游源码按原始二进制字节保存，防止 Git 的 autocrlf 改变锁定哈希。普通生成及宿主构建不依赖未提交的工具缓存，首次干净提取的完整验证证据见 records。
