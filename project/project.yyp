@@ -25,6 +25,7 @@
     {"id":{"name":"ExtensionCore","path":"extensions/ExtensionCore/ExtensionCore.yy",},},
     {"id":{"name":"IMiniAudio","path":"extensions/IMiniAudio/IMiniAudio.yy",},},
     {"id":{"name":"ExtensionCore_readme","path":"notes/ExtensionCore_readme/ExtensionCore_readme.yy",},},
+    {"id":{"name":"Object","path":"objects/Object/Object.yy",},},
     {"id":{"name":"Room","path":"rooms/Room/Room.yy",},},
     {"id":{"name":"ExtensionCore_api","path":"scripts/ExtensionCore_api/ExtensionCore_api.yy",},},
     {"id":{"name":"ExtensionCore_exports","path":"scripts/ExtensionCore_exports/ExtensionCore_exports.yy",},},
