@@ -1,10 +1,10 @@
 # 当前状态
 
-更新时间：2026-11-26（Asia/Shanghai）。
+更新时间：2026-11-28（Asia/Shanghai）。
 
 ## 已实现
 
-- 根 Git main 已初始化，骨架基线 `64da094`；实现 `12756d1`、生成稳定性 `14bcfbd`、换行策略 `8d0fede` 已本地提交，未发布远程。
+- 根 Git main 已发布至 GitHub 私有仓库 [mionumbra/IMiniAudio](https://github.com/mionumbra/IMiniAudio)，origin/main 已建立跟踪。骨架基线 `64da094`、实现 `12756d1`、生成稳定性 `14bcfbd`、换行策略 `8d0fede`、正式接入 `9669a02` 及试听工程 `34db9b9` 均包含在推送历史中。
 - 所有 gm-cli 和资源 MCP 通过 `tools/gm.py`，每次读取当前 Windows 系统静态代理，无代理时失败。
 - miniaudio 0.11.26 + 同 tag Vorbis 固定入库，SHA256 锁定；931 条公开声明对应 656 条生成适配及 275 条专用适配，0 条待适配。这里是入口覆盖，不是逐函数运行验收。
 - 受管类型/代际句柄、依赖、借用、对齐原生内存、PCM/事件队列、provider ABI、wire 异常封装、公开 GML 门面已接通。
@@ -46,3 +46,7 @@
 - 设备权限、焦点与暂停恢复、实际输出/录音、Android APK 安装需设备证据；不据交叉编译推断通过。
 
 正式工程为 `project/project.yyp`；独立回归工程为 `.artifacts/runner-project/project.yyp`，可用 stage.py 重建。原审阅补丁、声明备份与接入摘要保留在 `.artifacts/integration/`。正式声明 SHA256 与编译日志哈希已写入接入收据；DLL/so 被 Git 忽略，干净检出后需构建并同步。
+
+## GitHub 发布
+
+2026-11-28 已将完整源码、GameMaker 工程、固定依赖、测试、示例与交接文档推送到上述私有仓库；新增试听对象和用户现有工程设置一并保存。当前工程 VM 编译、6 项 Python 测试、固定依赖与生成稳定性再次通过。详细记录见 [GitHub 发布记录](../records/2026-11-28-github.md)。构建产物、二进制与 .artifacts 按既有规则忽略；干净检出后按 README 构建并同步。
