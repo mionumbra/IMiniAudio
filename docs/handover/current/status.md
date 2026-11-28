@@ -52,3 +52,9 @@
 2026-11-28 已将完整源码、GameMaker 工程、固定依赖、测试、示例与交接文档推送到上述公开仓库；新增试听对象和用户现有工程设置一并保存。当前工程 VM 编译、6 项 Python 测试、固定依赖与生成稳定性再次通过。详细记录见 [GitHub 发布记录](../records/2026-11-28-github.md)。构建产物、二进制与 .artifacts 按既有规则忽略；干净检出后按 README 构建并同步。
 
 用户随后明确要求 Public，并从 mionumbra/ISDLMixer 逐字复制仓库简介。GitHub 已回读确认 PUBLIC，简介为 `[Vibe Coding] Using by my own purpose.`。
+
+## 仓库首页与协作
+
+2026-11-28 用户澄清“简介”指 README：主 README 已改为英文，原中文说明保留为 README.zh-CN.md。补齐了构建起步、6 项资源依赖、最小调用、动态传输开销及平台证据边界；新增 CONTRIBUTING、Issue/PR 模板、10 个仓库主题标签和 Windows 基础 CI。CI 只检查依赖、声明、Python 测试和生成稳定性，不作为原生/Runner/设备证据。详见 [仓库完善记录](../records/2026-11-28-github-readme.md)。
+
+已明确当前 ZIP 不包含 ExtensionCore，迁入其他工程时须另带该扩展及两个脚本；正式工程依赖完整。打包依赖补齐可作为后续构建工具改进，本轮未改变打包行为。

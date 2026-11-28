@@ -1,0 +1,51 @@
+name: Bug report
+description: Report a reproducible IMiniAudio problem.
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Include the API call and expected behavior.
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: IMiniAudio commit
+      placeholder: Commit SHA or version
+    validations:
+      required: true
+  - type: input
+    id: gamemaker
+    attributes:
+      label: GameMaker IDE and runtime versions
+      placeholder: State both versions, or N/A for a native host test.
+    validations:
+      required: true
+  - type: dropdown
+    id: target
+    attributes:
+      label: Target
+      options:
+        - Windows x64 - VM
+        - Windows x64 - YYC
+        - Windows native host test
+        - Android arm64 - compilation
+        - Android arm64 - device
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include initialization, inputs, calls, and cleanup needed to reproduce the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Result codes and logs
+      description: Include exact errors, result codes, or test markers when available.
+      render: text

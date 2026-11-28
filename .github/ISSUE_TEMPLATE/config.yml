@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: API signatures and coverage
+    url: https://github.com/mionumbra/IMiniAudio/blob/main/docs/generated/public-api.md
+    about: Check the current binding signatures before opening an issue.
+  - name: Setup and usage
+    url: https://github.com/mionumbra/IMiniAudio#readme
+    about: Read the build steps, ExtensionCore dependencies, and validation scope.

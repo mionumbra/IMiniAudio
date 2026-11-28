@@ -1,33 +1,131 @@
 # IMiniAudio
 
-为 GameMaker 提供 miniaudio 公共 API 的原生绑定。固定 miniaudio **0.11.26**，包含同版本 Vorbis，目标为 Windows x64 与 Android arm64。931 个公开函数已有适配入口；验证仍按宿主、VM、YYC、Android 编译和设备分别记录，见 [HANDOVER.md](HANDOVER.md)。
+Native miniaudio bindings for GameMaker, targeting Windows x64 and Android arm64.
 
-公共名称为 `ima_*`。原生对象使用带类型、代次及依赖校验的句柄，PCM 通过 GameMaker buffer 传输；同步自定义处理需要编译进扩展的原生 provider。请先读 [接口契约](docs/api-contract.md)、[API 签名](docs/generated/public-api.md) 和 [覆盖表](docs/generated/coverage.md)。
+[![Checks](https://github.com/mionumbra/IMiniAudio/actions/workflows/checks.yml/badge.svg)](https://github.com/mionumbra/IMiniAudio/actions/workflows/checks.yml)
 
-## 开发与验证
+English | [简体中文](README.zh-CN.md)
 
-需要 Windows、Python 3、CMake、C++17、extgen 和 GameMaker gm-cli。当前验证工具链为 VS 2026 / MSVC 19.51、extgen v1.d8c68bd、gm-cli 2.4.1、Runner 2026.0.0.23。Android 使用 NDK r30-beta2（30.0.15729638），最低 API 26。依赖源码已经入库，普通生成/构建不需要再次下载。类型 AST 元数据见 bindings/types.json。
+IMiniAudio exposes miniaudio **0.11.26** through `ima_*` functions, managed native handles, GameMaker buffers, and native providers for synchronous callbacks. The pinned upstream sources, including the matching Vorbis decoder, are included in this repository.
+
+**Status:** all 931 public upstream functions have adapter entry points. This is an API inventory, not a claim that every function or platform path has been tested. Windows host tests and GameMaker VM/YYC smoke tests have passed; Android currently has native and Java compilation evidence only.
+
+## Features
+
+- Engine, sound, sound groups, streaming, fades, scheduling, and spatial audio.
+- Device enumeration, playback/capture queues, and duplex audio.
+- Data sources, VFS, resource management, and WAV/FLAC/MP3/Ogg Vorbis decoding.
+- PCM and channel conversion, resampling, filters, waveforms, noise, and node graphs.
+- Typed handles with generation checks, ownership tracking, borrowed views, and dependency validation.
+- Android permission helpers and native lifecycle/focus handling; device behavior still needs validation.
+
+## Start on Windows
+
+The repository contains a GameMaker project and generated source. DLLs, shared libraries, and build caches are not committed, so build the extension before running the project.
+
+The locally validated toolchain is Windows x64, Python 3.14, CMake 4.4, Visual Studio 2026 / MSVC 19.51, and GameMaker Runner 2026.0.0.23. The default native build and test scripts use Visual Studio 2026. extgen is needed when regenerating platform bindings; it is not needed to build the checked-in generated source.
+
+```powershell
+git clone https://github.com/mionumbra/IMiniAudio.git
+cd IMiniAudio
+python tools/verify.py --check-generated
+python tools/build.py --target windows --config Release
+python tools/sync_project.py --config Release --platform windows
+```
+
+Open [`project/project.yyp`](project/project.yyp) in GameMaker. The included sample object opens a file picker and plays the selected audio file on a loop. You can also compile through the CLI:
+
+```powershell
+python tools/gm.py compile project/project.yyp --target windows --runtime vm
+```
+
+All gm-cli commands, including the resource MCP, must go through `tools/gm.py`. It reads the current Windows system HTTP(S) proxy and fails if the proxy is unavailable. It never falls back to a direct connection or a hardcoded proxy port. The pinned dependency checks, Python tests, and adapter regeneration do not invoke gm-cli.
+
+## Use in your own project
+
+Bring these resources together, including each extension's files:
+
+| Resource type | Names |
+| --- | --- |
+| Extensions | `IMiniAudio`, `ExtensionCore` |
+| Scripts | `IMiniAudio_API`, `IMiniAudio_Internal`, `ExtensionCore_api`, `ExtensionCore_exports` |
+
+**ExtensionCore is required.** The generated transport uses its buffers and value codecs. Copying only the IMiniAudio DLL or its two scripts is not sufficient.
+
+Add [`examples/play_file.gml`](examples/play_file.gml) as a Script Asset for this small usage example.
+
+Create event:
+
+```gml
+_imaPlayer = undefined;
+_imaPlayer = (iminAudioExamplePlayFile("C:/Audio/music.ogg"));
+ima_sound_set_volume((_imaPlayer.sound), 0.7);
+```
+
+Step event:
+
+```gml
+var _notifications = (ima_update());
+```
+
+Clean Up event:
+
+```gml
+if (!is_undefined(_imaPlayer)) {
+	ima_sound_uninit(_imaPlayer.sound);
+	ima_engine_uninit(_imaPlayer.engine);
+	_imaPlayer = undefined;
+};
+```
+
+Replace the example path with a file accessible to the native filesystem. A GameMaker Sound Asset ID is not a native file path. Release sounds before their engine; dependent resources keep their parents alive and prevent invalid destruction.
+
+See the [API signatures](docs/generated/public-api.md), [interface contract](docs/api-contract.md), and [examples](examples/README.md) for other entry points. Some technical and handover documents are currently in Chinese.
+
+## API conventions
+
+- Upstream `ma_xxx` functions map to `ima_xxx`; for example, `ma_engine_init` becomes `ima_engine_init`.
+- Initializers with output parameters return named fields, such as `{ result, engine }`. Check `result == IMA_SUCCESS` before using the handle. Status-only calls return the upstream result code; pure queries return their value directly.
+- Configuration factories return mutable structs. Native objects use opaque managed handles, not raw pointers or GameMaker audio instance IDs.
+- Use `ima_buffer(buffer, byteOffset)` for PCM and encoded-byte arguments. Frame counts, sample counts, and byte counts are distinct.
+- Poll `ima_update()` on the GML thread for queued notifications. Audio callbacks run natively; synchronous custom callbacks require a compiled [native provider](docs/providers.md).
+- The current GML facade uses a shared dynamic `__ima_call` transport and native name dispatch. It has marshaling and dispatch overhead; no per-function direct-binding performance claim is made.
+
+## Build and validate
+
+Build outputs are written below `.artifacts/bin/<platform>/<configuration>`. `sync_project.py` copies the built libraries and Android Java sources into the formal extension directory, verifies their hashes, and leaves `.yy/.yyp` metadata unchanged.
+
+### Source checks and host tests
 
 ```powershell
 python tools/verify.py --check-generated
-python tools/generate_all.py --extgen D:/GM-ExtensionGenerator/extgen.exe
 python tools/test_native.py --config Debug
 python tools/test_native.py --config Release
-python tools/build.py --target windows --config Release
-python tools/build.py --target android --config Release
-python tools/test_android_java.py
-python tools/sync_project.py --config Release
 ```
 
-SDK、NDK、Java、Ninja 与 VS 路径见各脚本参数及暂存工程配置；宿主测试当前固定使用 VS 2026。构建输出为 `.artifacts/bin/<platform>/<configuration>`。`sync_project.py` 将构建库与 Android Java 源同步至正式扩展目录，并逐文件校验 SHA256；可用 `--platform windows` 或 `--platform android` 单独同步。DLL/so 不入库，干净检出后须先构建并同步；同步脚本不修改 .yy/.yyp。`tools/vendor.py` 仅在需要重新下载锁定依赖时使用；提交前用 verify 检查 SHA256。
+The GitHub Actions workflow runs dependency digest checks, the declaration inventory, Python tests, and generated-source stability on Windows. It does not run GameMaker, native audio tests, or Android device tests.
 
-所有 gm-cli 命令必须使用 `python tools/gm.py`，包括 ResourceTool MCP。启动器每次读取 Windows 当前系统静态 HTTP(S) 代理，并设置 Node 网络环境；代理缺失或配置不支持时明确失败，不会退回直连。`.mcp.json` 已指向此启动器。
+### Regenerate bindings
 
-## 正式工程与 Runner 回归
+```powershell
+python tools/generate_all.py --extgen D:/GM-ExtensionGenerator/extgen.exe
+```
 
-正式 `project/project.yyp` 已接入扩展声明、Windows DLL 与 Android 资源，并通过 Windows VM/YYC 编译。2026-11-26 用户明确许可将审阅过的生成声明写入单个 `IMiniAudio.yy`，解决当前 ResourceTool 无法创建 extensionfunction 的接入阻碍；详见 [接入记录](docs/handover/records/2026-11-26-integration.md)。其余正式 .yy/.yyp 仍遵循 [project/AGENTS.md](project/AGENTS.md)，通过 gamemaker-resource-tool MCP 修改。
+The validated generator is extgen `v1.d8c68bd`. Generated GML, C++, and platform glue must be regenerated from their source inputs. See [binding ownership](docs/handover/current/bindings.md) and [contributing](CONTRIBUTING.md).
 
-`stage.py` 将 extgen 声明、Java/JNI 资源和构建产物组合成独立生成工程，位于 `.artifacts/runner-project`，供回归及审阅。正式扩展目录与本次通过回归的暂存扩展逐文件一致。
+### Android arm64
+
+The validated native toolchain uses NDK r30-beta2 (`30.0.15729638-beta2`), API 26, and the static C++ runtime. SDK, NDK, Java, and Ninja paths can be supplied through the scripts' arguments. The Java contract check uses android-35 and real Runner interfaces, with Activity and transport stubs.
+
+```powershell
+python tools/build.py --target android --config Release
+python tools/test_android_java.py
+python tools/sync_project.py --config Release --platform android
+```
+
+The extension declares `RECORD_AUDIO`. Poll `ima_android_recording_permission()` and request permission with `ima_android_request_recording_permission()` before creating a capture device. APK installation, actual playback/capture, focus changes, and background/resume behavior still need device testing.
+
+### GameMaker regression project
 
 ```powershell
 python tools/stage.py --config Release --smoke
@@ -35,26 +133,41 @@ python tools/gm.py run .artifacts/runner-project/project.yyp --target windows --
 python tools/gm.py run .artifacts/runner-project/project.yyp --target windows --runtime native
 ```
 
-YYC 需在暂存工程 `gm-options.json` 配置 `gms2.windows.visualStudioSdk` 为本机 VsDevCmd.bat，或通过 gm-cli toolchain options 传入。脚本新增 smoke object/事件/room instance 也使用资源 MCP。通过标准为 `IMINIAUDIO_GML_RESULT checks=14 failures=0` **及正常退出**，不能仅依据进程退出码。
+Building the staged Windows/Android project requires the corresponding native libraries. YYC also requires the machine's `VsDevCmd.bat` through `gms2.windows.visualStudioSdk` in the staged `gm-options.json`, or a temporary toolchain option. A fresh staging copy includes the interactive sample, so it may also ask you to select an audio file. A successful smoke run requires `IMINIAUDIO_GML_RESULT checks=14 failures=0` and normal completion.
 
-Android Java/JNI 打包资源已同步至正式扩展 AndroidSource，声明含 RECORD_AUDIO 权限。Java 编译检查只验证生命周期代码及真实 Runner 接口；设备验证、完整 APK 安装和听音需要单独执行。Android 初始化、权限、焦点与资源释放说明见 [接口契约](docs/api-contract.md)。
-
-## 交付文件包
+### File bundle
 
 ```powershell
 python tools/package.py
 ```
 
-默认输出 `.artifacts/dist/IMiniAudio-0.1.0.zip`，包含暂存扩展、Windows DLL、Android arm64 so、两个 Script 资源、示例和完整交接文档。压缩包内 `sha256.json` 校验各文件，旁边的 `.zip.sha256` 校验压缩包本身。这是资源文件包，尚未生成 `.yymps`。正式工程已完成本次声明接入。
+This creates `.artifacts/dist/IMiniAudio-0.1.0.zip`, a resource file bundle with per-file SHA256 hashes and a sidecar archive checksum. It is not a `.yymps` package. **The current bundle does not include ExtensionCore**; supply that extension and its two scripts separately when moving to another project. The repository's GameMaker project includes those dependencies.
 
-最新验证收据见 [2026-11-26 验证记录](docs/handover/records/2026-11-26-validation.md)。
+## Validation scope
 
-## 目录与交接
+| Target | Recorded evidence |
+| --- | --- |
+| Windows native Debug / Release | 5 suites and 19,360 checks per configuration; all passed |
+| GameMaker Windows VM / YYC | 14 smoke checks each, using the Release DLL; normal exit |
+| Formal GameMaker project | VM and YYC compilation; the interactive sample was also compiled with VM |
+| Android arm64 | JNI build/link and Java contract compilation |
+| Android APK / emulator / ARM device | Not yet validated |
 
-- `gml/`：手写公共辅助门面；`project/scripts/IMiniAudio_API/`：生成的完整 API。
-- `native/src/iminiaudio/`：原生注册表、队列、适配、provider 和生命周期；`native/code_gen/`：extgen 产物。
-- `bindings/`：公开声明、类型、适配清单；`tools/`：代理、MCP、生成、构建、验证与暂存。
-- `tests/`、`examples/`：宿主、Runner 回归及使用示例。
-- `HANDOVER.md` → `docs/handover/current/status.md` → 当前专题 → 必要的 `records/`。
+The detailed [validation receipt](docs/handover/records/2026-11-26-validation.md) and [current status](docs/handover/current/status.md) record the dates, toolchains, limitations, and evidence. Hardware audio compatibility and pending resource-manager-job teardown stress are not covered by the table above.
 
-生成文件不手改。上游许可证保留于 third_party；本项目尚未单独选择发布许可证。
+## Project map
+
+| Path | Purpose |
+| --- | --- |
+| `gml/`, `project/scripts/` | Handwritten facade helpers and generated GameMaker bindings |
+| `native/src/iminiaudio/` | Managed runtime, providers, adapters, and lifecycle code |
+| `bindings/` | Pinned public API/type inventory and adapter metadata |
+| `tools/` | Generation, proxy, build, staging, sync, and verification scripts |
+| `tests/`, `examples/` | Native/GML checks and usage examples |
+| `third_party/` | Pinned upstream sources and licenses |
+
+Start maintenance with [HANDOVER.md](HANDOVER.md), then [current status](docs/handover/current/status.md), the relevant topic, and its evidence records. For fixes and feature requests, use [GitHub Issues](https://github.com/mionumbra/IMiniAudio/issues).
+
+## License
+
+A project-wide license has not been selected yet. Vendored dependencies retain their upstream licenses; see [`third_party/miniaudio/LICENSE`](third_party/miniaudio/LICENSE) and the notices in the vendored sources.
